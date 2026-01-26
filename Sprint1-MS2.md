@@ -1,6 +1,6 @@
 # Selected Problems
 
-1. University Map
+1. Campus interactive Map
 2. Parking
 3. Restaurants
 4. Marketplace
