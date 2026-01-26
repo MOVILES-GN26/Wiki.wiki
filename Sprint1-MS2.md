@@ -1,0 +1,17 @@
+# Selected Problems
+
+1. University Map
+2. Parking
+3. Restaurants
+4. Marketplace
+
+
+# Interviews and Insights
+
+|Member|Link to interview|
+|-|-|
+| Nicolás Murillo | [Interview University Map 1]() |
+| Adrina Rozo| [Interview University Map 2]() |
+| Santiago | [Interview Parking]()|
+| Juliana | [Interview Restaurants]() |
+| Angie | [Interview Marketplace]() |
