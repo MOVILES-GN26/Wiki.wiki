@@ -10,8 +10,8 @@
 
 |Member|Link to interview|
 |-|-|
-| Nicolás Murillo | [Interview University Map 1]() |
-| Adrina Rozo| [Interview University Map 2](https://github.com/MOVILES-GN26/Wiki/wiki/Interview-University-Map-1)|
+| Nicolás Murillo | [Interview: Campus interactive Map 1]() |
+| Adrina Rozo| [Interview: Campus Interactive Map 2]()|
 | Santiago | [Interview Parking]()|
 | Juliana | [Interview Restaurants]() |
 | Angie | [Interview Marketplace]() |
