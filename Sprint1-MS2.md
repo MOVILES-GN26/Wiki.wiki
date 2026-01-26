@@ -11,7 +11,7 @@
 |Member|Link to interview|
 |-|-|
 | Nicolás Murillo | [[Interview: Campus interactive Map 1]]|
-| Adrina Rozo| [Interview: Campus Interactive Map 2]()|
+| Adrina Rozo| [[Interview: Campus Interactive Map 2]]|
 | Santiago | [Interview Parking]()|
 | Juliana | [Interview Restaurants]() |
 | Angie | [Interview Marketplace]() |
