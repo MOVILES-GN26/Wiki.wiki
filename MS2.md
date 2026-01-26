@@ -15,3 +15,15 @@
 | Santiago | [Interview Parking]()|
 | Juliana | [Interview Restaurants]() |
 | Angie | [Interview Marketplace]() |
+
+# Audio Summary 
+
+# Journey Maps
+
+# Brainstorm Process and Solutions
+
+# Prototype Video
+
+
+
+
