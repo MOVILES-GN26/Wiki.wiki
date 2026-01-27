@@ -37,8 +37,18 @@
 
     Purpose: Identify other areas of improvement.
 
+### Interview Evidence
+- **Interviewee:** Tomás Rodríguez (Master's student)
+- [**Full Audio**](https://github.com/MOVILES-GN26/Wiki/blob/main/s1-interview-audios/sofrozo-interview.m4a)
+- [**Full Transcript**](https://github.com/MOVILES-GN26/Wiki/blob/main/s1-interview-transcripts/sofrozo-interview-transcript.pdf)
+
 ### Situations
 
+| Situation | What? | How? | Why? | Who? |
+|------------|--------|--------|--------|--------|
+| **1. Initial Orientation (Primiparo Experience)** | The user searched for campus maps online and frequently asked staff (monitos) and other students for directions to find classrooms. | He felt dependent on others and described the first weeks as *“difficult”* due to the large size of the university. | Static physical maps are insufficient for new students who need real-time, dynamic navigation support. | Undergraduate student in his first semester (historical profile of the interviewee). |
+| **2. Finding Study Spaces During Finals** | The user looks for a quiet place to study when the main library is full. | With frustration and difficulty; he must wander around campus searching for empty classrooms or alternative spaces. | There is no system that provides real-time occupancy data or recommends available study spaces outside the library. | Master’s student who spends the entire day on campus (9:30 AM – 6:00 PM). |
+| **3. Peak-Hour Transit Between Buildings** | The user needs to move between the Santo Domingo and Mario Laserna buildings between classes. | The journey can take up to 30 minutes due to heavy pedestrian congestion. | The absence of optimized routes and pedestrian flow information makes it difficult to reach classes on time. | Experienced student familiar with campus layout but affected by crowd congestion. |
+| **4. Validation of Visual Aids (Photos)** | The user evaluates whether photos of building entrances on the platform (Banner) would be useful. | He reacts skeptically, stating that photos alone are not very helpful. | He prefers a mobile or smartwatch-based solution that is more practical and meaningfully enhances daily life through technology. | Information Security Master’s student. |
 
 
-### Interview Audio and Transcript 
