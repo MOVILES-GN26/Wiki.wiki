@@ -1,10 +1,14 @@
-## Interview Structure:
+### Interview Structure:
 
 - Introduction and Rapport
 - Get to know the user
 - Understand the problem 
 - Validating Hypotheses (Confrontational Curiosity)
 - Closing 
+
+### Purpose
+
+To validate hypotheses regarding the difficulties students face when navigating campus and searching for specific service areas like study spots or cafes.
 
 ### Questions:
 
