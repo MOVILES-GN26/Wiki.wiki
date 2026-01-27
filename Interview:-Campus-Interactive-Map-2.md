@@ -20,6 +20,10 @@
 
    Purpose: To obtain a descriptive perspective of the user's initial navigation experience and identify the primary pain points and tools used when they were unfamiliar with the campus.
 
+4. **You mentioned you ask security guards for directions. If you had a digital map that showed the 'best way' to a building from where you are standing right now, would that change how you move around?**
+
+    Purpose: To validate the hypothesis that a real-time "best route" feature is valuable.
+
 4. **Have you ever struggled to find a quiet place to study during finals week? Tell me about that experience:**
 
    Purpose: To explore the specific difficulty of finding study places based on availability or location. 
