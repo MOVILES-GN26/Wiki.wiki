@@ -8,7 +8,7 @@
 
 | Question | Purpose |
 |--------|---------|
-| Can you tell me a bit about your daily routine at the university? | Get to know the interviewee and understand their context |
+| Can you tell me about your daily routine at the university? | Get to know the interviewee and understand their context |
 | What do you usually do for breakfast, lunch, or snacks when you are on campus?| Understand current eating habits and frequency of food consumption around campus|
 | How do you usually choose where to eat near the university? | Identify what makes them choose a place (price, how far it is, recommendations) |
 | Can you describe the places you normally go to eat around the university? | Understand which food places they regularly go to. | 
