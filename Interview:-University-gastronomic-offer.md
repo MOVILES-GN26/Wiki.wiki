@@ -25,3 +25,9 @@
 
 ### What / How / Why Situations
 
+| Situation | What | How | Why |
+|-----------|------|-----|-----|
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
