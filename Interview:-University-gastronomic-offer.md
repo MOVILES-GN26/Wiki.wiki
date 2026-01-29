@@ -10,8 +10,7 @@
 |--------|---------|
 | Can you tell me about your daily routine at the university? | Get to know the interviewee and understand their context |
 | What do you usually do for breakfast, lunch, or snacks when you are on campus?| Understand current eating habits and frequency of food consumption around campus|
-| When you need to eat during the day at the university, how do you decide where to go? |. |
-| How do you usually choose where to eat near the university? | Identify what makes them choose a place (price, how far it is, recommendations) |
+| When you need to eat during the day at the university, how do you decide where to go? | Identify what makes them choose a place (price, how far it is, recommendations) |
 | Can you describe the places you normally go to eat around the university? | Understand which food places they regularly go to. | 
 | Can you tell me about the last time you tried to find a new place to eat near the university? |  |
 | Can you tell me about a time when you tried a place to eat near the university and the experience didn’t meet your expectations? | | 
