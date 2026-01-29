@@ -6,9 +6,9 @@ Explore using the side menu
 
 | Name | Code | E-mail | GitHub username | Technology | 
 | - | - | - | -| - |
-| Ximena |  | |  | 
-| María Juliana Ballesteros Estupiñán | 202313216 | mj.ballesteros@uniandes.edu.co | Julianaba7 | 
-| Santiago Pineda Quintero | 202023262 | s.pinedaq@uniandes.edu.co | santi-pine03 |
+| Ximena |  | |  | Kotlin | 
+| María Juliana Ballesteros Estupiñán | 202313216 | mj.ballesteros@uniandes.edu.co | Julianaba7 | Kotlin | 
+| Santiago Pineda Quintero | 202023262 | s.pinedaq@uniandes.edu.co | santi-pine03 | Kotlin | 
 | Adriana Sofía Rozo Cepeda| 202211498 | as.rozo@uniandes.edu.co | sofrozo | Flutter | 
-| Nicolás Miguel Murillo Cristancho | 202213891 | n.murilloc@uniandes.edu.co | nicolas23589 | 
+| Nicolás Miguel Murillo Cristancho | 202213891 | n.murilloc@uniandes.edu.co | nicolas23589 | Flutter | 
 
