@@ -14,7 +14,7 @@
 | Adrina Rozo| [[Interview: Campus Interactive Map 2]]|
 | Santiago Pineda| [[Interview: Los Andes parking lot]]|
 | Juliana | [[Interview: University gastronomic offer]] |
-| Angie | [Interview Marketplace]() |
+| Angie | [[Interview Marketplace]] |
 
 # Audio Summary 
 
