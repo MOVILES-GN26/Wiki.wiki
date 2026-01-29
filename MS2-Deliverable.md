@@ -12,7 +12,7 @@
 |-|-|
 | Nicolás Murillo | [[Interview: Campus interactive Map 1]]|
 | Adrina Rozo| [[Interview: Campus Interactive Map 2]]|
-| Santiago Pineda| [Interview Parking]()|
+| Santiago Pineda| [[Interview: Los Andes parking lot]]|
 | Juliana | [[Interview: University gastronomic offer]] |
 | Angie | [Interview Marketplace]() |
 
