@@ -16,8 +16,6 @@
 | Juliana | [[Interview: University gastronomic offer]] | | 
 | Angie | [[Interview Marketplace]] | |
 
-# Audio Summary 
-
 # Journey Maps
 
 # Brainstorm Process and Solutions
