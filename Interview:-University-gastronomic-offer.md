@@ -146,7 +146,7 @@ I think a review system with honest reviews not just positive ones would be very
 
 | Situation | What | How | Why |
 |-----------|------|-----|-----|
-| The student always goes to the same places | |   |  |
-| Does not where to go |  |  |  |
-| Prices are unknown |  |  |  |
-| Does not like the offer |  |  |  |
+| Difficulty finding a new place to eat | The student wants to try new places to eat, but he often ends up going to places he already knows. | This happens when they go out with friends who prefer familiar places or when there is no clear information about new restaurants (location, prices, quality)  | There is no information about new places so they rely on friend recommendations or social media |
+| Lack of information about prices | tehy dont know the prices of many restaurants before visiting them. | They often find out the cost only after visiting, which can lead to unexpected spending or choosing a different place last minute. | Many restaurants are small businesses without a website or app showing menus and prices, so students cannot check costs in advance. |
+| Need to eat quickly due to limited time | Students dont have a lot of time to eat between classes | When they only have 20–30 minutes, they choose fast-food places where they can eat while walking or without waiting long. | the lack of information about waiting times at restaurants forces him to choose quick and familiar options |
+| Lack of trust in the quality and safety of some places | Students are concerned that some restaurants may have hygiene or quality issues, preventing them from visiting them. | Theye learn about bad experiences through anonymous posts, social media comments, or other students’ recommendations, and avoids those places. | There is no reliable review system that shows both positive and negative experiences, making it hard to decide where to eat safely. |
