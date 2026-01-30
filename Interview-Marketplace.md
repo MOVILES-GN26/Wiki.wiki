@@ -8,6 +8,14 @@ This interview aims to deeply understand the experiences, emotions, and difficul
 
 ## Interview structure
 
+1. Introduction and Rapport
+2. Understanding the user context
+3. Exploring buying behaviors
+4. Exploring selling behaviors
+5. Exploring emotions, frustrations, and risks
+6. Deepening into critical situations
+7. Closing
+
 ### Questions
 
 | Question | Purpose |
