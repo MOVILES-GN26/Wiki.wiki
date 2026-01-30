@@ -32,6 +32,6 @@
 | Situation | What | How | Why |
 |-----------|------|-----|-----|
 | The student always goes to the same places | |   |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+| Does not where to go |  |  |  |
+| Prices are unknown |  |  |  |
+| Does not like the offer |  |  |  |
