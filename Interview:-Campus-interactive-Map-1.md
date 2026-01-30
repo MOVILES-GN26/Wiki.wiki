@@ -1,9 +1,14 @@
-###Interview context:
+### Interview context:
 
 The interview wants to evaluate the viability of creating an interactive map of the campus when old and specially new students can find easly their classroms locations, finding places to lunch or study and discovering paths to go from one point to another.
 
 ### Interviews Structure
-
+- Introduction and Rapport
+- Get to know the user
+- Understand the problem (General curiosity)
+- Confirm answers and expand questions (Focused curiosity)
+- Validating Hypotheses (Confrontational Curiosity)
+- Closing
 
 | No.|  Question | Purpose  |
 | -|-|-|
@@ -19,7 +24,7 @@ The interview wants to evaluate the viability of creating an interactive map of 
 
 ### Why this questions?
 
-This questions are oriented to test the posibility to get enough students that find usefuel the possible map, and...
+This questions are oriented to know how neccesary would be this app for the students, and build an idea of the posibility to get enough students that would use the possible map. At the same time, evaluate specific hypotesis about possible details of the app to know which specific features would be useful and which ones not (For ecample, if including details of equipments of the places, automatic routing, etc.)
 
 ### Insights Using the What? How? Why? Who? Method
 
@@ -31,9 +36,11 @@ This questions are oriented to test the posibility to get enough students that f
 |-|-| -| -|
 
 Summary: 
-(Audio file)
+(Audio file)[https://github.com/user-attachments/assets/d5f7d235-6a3c-4494-b37b-a4e09a520b0f]
+
 
 ### Complete Interview
 
-(Audio file)
+(Audio file) [https://github.com/user-attachments/assets/560a879f-d493-4651-ad6a-4392075f0c4c]
+
 
