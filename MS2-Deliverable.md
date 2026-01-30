@@ -1,8 +1,8 @@
 # Selected Problems
 
 1. Campus interactive Map
-2. Parking
-3. Restaurants
+2. Los Andes parking lot
+3. University gastronomic offer
 4. Marketplace
 
 
