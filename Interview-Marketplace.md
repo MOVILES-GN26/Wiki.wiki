@@ -12,9 +12,9 @@ This interview aims to understand the main difficulties students face when buyin
 
 | Question | Purpose |
 |--------|---------|
-|  |  |
-| | |
-|  |
+| Have you ever bought or sold products within the university community? How was your experience? | Understand prior experience and general perception of the process |
+| What platforms do you usually use to buy or sell products (Instagram, WhatsApp, Facebook, etc.)?| Identify current alternatives and tools |
+| Have you ever felt unsafe or insecure during a transaction? Can you describe what happened? | Detect security risks and emotional impact
 |  | 
 |  |  |
 |  | | 
