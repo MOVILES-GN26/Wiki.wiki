@@ -31,7 +31,7 @@
 
 | Situation | What | How | Why |
 |-----------|------|-----|-----|
-|  |  |  |  |
+| The student always goes to the same places | |   |  |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
