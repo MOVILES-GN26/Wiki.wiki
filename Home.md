@@ -6,7 +6,7 @@ Explore using the side menu
 
 | Name | Code | E-mail | GitHub username | Technology | 
 | - | - | - | -| - |
-| Ximena |  | |  | Kotlin | 
+| Angie Ximena Lopez Cruz | 202312848 | ax.lopez@uniandes.edu.co | ximelocru11 | Kotlin | 
 | María Juliana Ballesteros Estupiñán | 202313216 | mj.ballesteros@uniandes.edu.co | Julianaba7 | Kotlin | 
 | Santiago Pineda Quintero | 202023262 | s.pinedaq@uniandes.edu.co | santi-pine03 | Kotlin | 
 | Adriana Sofía Rozo Cepeda| 202211498 | as.rozo@uniandes.edu.co | sofrozo | Flutter | 
