@@ -1,5 +1,4 @@
-Interviewee: David Rincón (5 semester undergraduate student
-) 
+Interviewee: David Rincón (5 semester undergraduate student) 
 ### Interview context:
 
 The interview wants to evaluate the viability of creating an interactive map of the campus when old and specially new students can find easly their classroms locations, finding places to lunch or study and discovering paths to go from one point to another.
@@ -36,6 +35,20 @@ This questions are oriented to know how neccesary would be this app for the stud
 |-|-| -| -|
 |-|-| -| -|
 |-|-| -| -|
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Situation | What? | How? | Why? | Who?
+-- | -- | -- | -- | --
+1. New student trying to find a classroom for the first time | The student is walking around the university campus trying to locate a specific classroom during his first semesters. He is moving between buildings and reading signs. | He looks slightly confused and cautious, walking slowly and paying close attention to small signs. He seems uneasy and aware of time pressure, especially because it is a late class and there is no one around to ask for help. | The campus is very large and unfamiliar for beginners. There is a lack of clear signage and no people nearby to provide directions, which causes him to get lost and arrive late to class. | Male university student, first semester, unfamiliar with the campus layout, moderately confident but still inexperienced navigating large environments.
+2. Student choosing how to navigate the campus | The student is deciding how to navigate between buildings when he needs to reach a destination on campus. | He behaves calmly and pragmatically. He prefers asking people directly when possible, but switches to using physical maps or infrastructure tools when no one is available. He adapts easily to the context. | He values personal interaction and trusts human guidance more than digital tools, but understands the usefulness of maps when social help is not available. | Social, outgoing male student with previous campus experience, comfortable interacting with authority figures such as guards.
+3. Student looking for a place to study | The student is searching for an appropriate place on campus to study. | He is selective and deliberate, mentally filtering options. He focuses on practical requirements such as silence, desks, and power outlets. He rejects noisy or distracting environments. | He wants an efficient and productive study environment that supports concentration and academic work, not just a location. | University student with strong academic habits, values structure, silence, and functional infrastructure.
+4. Student imagining the use of a mobile interactive map | The student is imagining himself using a mobile interactive map app to navigate the campus. | He appears enthusiastic and confident about the idea. He describes frequent and proactive usage, especially to confirm routes, find shortcuts, and avoid getting lost. | Because the campus is large and complex, especially for first-semester students, an interactive map would reduce uncertainty, save time, and increase confidence when moving around. | First-semester university student or newcomer, possibly tech-aware but not fully dependent on digital tools, open to adopting helpful technology.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 ### Summary: 
 
