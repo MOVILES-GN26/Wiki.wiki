@@ -35,7 +35,7 @@
 ### Interview Evidence
 
 * Audio
-* ** Transcription **
+* **Transcription**
 
 Hi, good afternoon, my name is Santiago Pineda, I am a student taking the mobile development course, and the purpose of this interview is to learn about the experience of a student who has gone to park at the Universidad de los Andes parking lot in the Santo Domingo building.
 First of all, I would like to ask for your permission to know if I can record you.
