@@ -4,7 +4,7 @@
 
 ## Interview Context: 
 
-This interview aims to understand the main difficulties students face when buying and selling products inside the university. It focuses on problems such as lack of security, scams, slow communication, and the absence of a reliable platform restricted to university students. The purpose is to evaluate the need and feasibility of creating a mobile application that allows students to safely, quickly, and easily trade products within the campus community.
+This interview aims to deeply understand the experiences, emotions, and difficulties students face when buying and selling products within the university community. The objective is to empathize with users, explore their real needs, frustrations, and concerns, and identify pain points in the current process, without proposing or evaluating solutions.
 
 ## Interview structure
 
