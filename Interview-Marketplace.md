@@ -17,7 +17,6 @@ This interview aims to deeply understand the experiences, emotions, and difficul
 7. Closing
 
 ### Questions
-### Questions
 
 | Question | Purpose |
 |--------|---------|
@@ -29,9 +28,8 @@ This interview aims to deeply understand the experiences, emotions, and difficul
 | How do you usually feel when you are not sure if the person you are talking to is really a university student? | Explore emotions related to uncertainty and trust | 
 | Have you ever wanted to sell something but decided not to? What stopped you? | Identify emotional, social, and logistical barriers to selling |
 | How do you feel about meeting in person with someone you don’t know to complete a transaction? | Understand perceived risk, anxiety, and personal safety concerns.
-| |
-|  |
-|  |
+| Can you describe a time when you tried to find a product you needed (e.g., books or materials) but couldn’t find any available posts? What do you think was the main reason? | Identify discovery problems and determine whether the issue is low supply or low visibility.
+| What is the most frustrating or stressful part of buying or selling products within the university? | Identify the main pain points and emotional drivers of dissatisfaction
 
 ### Interview Evidence
 
