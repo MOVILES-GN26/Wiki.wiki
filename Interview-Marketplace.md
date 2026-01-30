@@ -20,10 +20,10 @@ This interview aims to deeply understand the experiences, emotions, and difficul
 
 | Question | Purpose |
 |--------|---------|
-| Have you ever bought or sold products within the university community? How was your experience? | Understand the interviewee’s previous experiences and general perception of buying and selling within the university context |
-| What platforms do you usually use to buy or sell products (Instagram, WhatsApp, Facebook, etc.)?| Identify the main tools currently used and understand how students manage transactions in the absence of an official platform |
-| Have you ever felt unsafe or insecure during a transaction? Can you describe what happened? | Explore emotional responses, perceived risks, and security concerns during buying and selling processes |
-| Have you or someone you know been scammed when buying or selling products? | Validate the existence of fraud cases and understand how common scams are within the student community
+| What do you study, which semester are you in, and how would you describe your life as a university student? | Understand the academic background, experience level, and general student profile of the interviewee |
+| Have you ever needed to buy something for your studies or personal use while being at the university?| Understand how frequent buying needs are in the university context|
+| Can you describe the last time you tried to buy a second-hand product from another student? | Explore a real and recent buying experience in detail |
+| Where do you usually look for products when you want to buy something second-hand? | dentify current channels and searching habits
 | What is the most frustrating part of buying or selling products through social media? | Identify the main pain points and inefficiencies of current informal solutions |
 | How long does it usually take you to complete a transaction? | Evaluate the efficiency of current processes and detect time-related friction | 
 |  |
