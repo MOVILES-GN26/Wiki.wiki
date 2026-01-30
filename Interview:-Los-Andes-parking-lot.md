@@ -38,6 +38,9 @@
 * Interview Audio
 
 
+https://github.com/user-attachments/assets/7d334842-e934-4337-89ef-d11e4a7bee0f
+
+
 * **Transcription (English Version)**
 
 Hi, good afternoon, my name is Santiago Pineda, I am a student taking the mobile development course, and the purpose of this interview is to learn about the experience of a student who has gone to park at the Universidad de los Andes parking lot in the Santo Domingo building.
