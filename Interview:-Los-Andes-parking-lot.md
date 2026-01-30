@@ -8,17 +8,21 @@
 
 | Question | Purpose |
 |--------|---------|
-|  |  |
-| | |
-|  |
-|  | 
-|  |  |
-|  | | 
-|  |
-|  |
-| |
-|  |
-|  |
+Can you tell me your name, what you do at the university, and which semester you are in? | Get to know the interviewee and establish basic context
+How has your experience at the university been and how often do you come here? | To understand general context
+What transportation method do you usually use to come to the university? | Identify preferred transportation methods
+Can you tell me about your experience coming to the university by car? | Get a general overview of the parking experience
+When you come by car, do you usually try to park in the university’s parking lot? Why? | To understand the preferred parking choice
+Can you describe what usually happens when you try to park in the Santo Domingo parking lot? | Identify common situations related to parking availability and waiting
+With the long waiting lines. Can you tell me more about that experience? | To go deeper into the waiting time and parking difficulties
+How long have you waited in line in the worst case, and how does that affect your classes? | Understand impact of waiting time on academic activities
+What do you usually do when you arrive and see that the parking lot is very full? | Identify alternatives when parking is unavailable
+Do you feel that parking conditions affect your overall experience at the university? | To know the impact of parking on user experience
+What kind of information do you think would improve your experience when coming by car? | Identify what kind of needs for information the user wants
+Do you think having information about parking availability or waiting time would help you make better decisions? | Explore the value of information about the parking that is provided
+Have you ever changed your plans or transportation method due to parking conditions? | Validate whether parking availability influences user behavior
+Is there any other type of information you think would be useful before arriving to the parking lot? | To get additional insights or needs not previously mentioned
+
 
 
 ### What / How / Why Situations
