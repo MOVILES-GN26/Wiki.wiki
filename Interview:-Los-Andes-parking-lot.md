@@ -38,15 +38,23 @@
 * Transcription
 Hi, good afternoon, my name is Santiago Pineda, I am a student taking the mobile development course, and the purpose of this interview is to learn about the experience of a student who has gone to park at the Universidad de los Andes parking lot in the Santo Domingo building.
 First of all, I would like to ask for your permission to know if I can record you.
-•	Sure, no problem
+
+• Sure, no problem
+
 Okay, so if you want, tell me your name, what you do here at the university, and which semester you are in.
+
 •	Well, my name is Juan Sebastián Maldonado Manrique, I am a seventh-semester student at Universidad de los Andes, and I have been studying here for several years now.
+
 So tell me, how has your experience at the university been and how often do you come here?
+
 •	Well, in general I always come all five business days of the week. When coming to the university, difficulties always arise such as traffic, both on the way to the university and upon arrival.
+
 Okay, so uh, in that regard, what transportation system do you normally use to come to the university?
 •	I normally come by car, but when the city collapses a lot, I use TransMilenio. But essentially, what I use the most is the car to get around.
 Alright then, tell me about your experience of coming to the university by car.
+
 •	Well, that depends a lot on the time, and since we are in a city that is highly congested in terms of vehicle traffic, if you arrive at the university very early, around 6 in the morning, between 5:30 and 6, everything is actually very good both for getting to the university and for parking in the Santo Domingo parking lot.
+
 Okay, would you say that normally when you come to the university you try to park in the parking lot here, not in another parking lot elsewhere, but the one that is exclusive to the university?
 •	That’s right, I try to come to Santo Domingo because it is the university’s parking lot and it is the simplest one when trying to leave, since the exit of that parking lot is the easiest to reach one of the main roads.
 Alright, tell me about your experience parking in that place or what usually happens when you try to park there.
