@@ -27,8 +27,8 @@ This interview aims to deeply understand the experiences, emotions, and difficul
 | Have you ever felt unsafe or insecure during a transaction? Can you describe what happened? | Explore emotional responses, perceived risks, and security concerns during buying and selling processes
 | Have you or someone you know been scammed when buying or selling products? | Validate the existence of fraud cases and understand how common scams are within the student community |
 | How do you usually feel when you are not sure if the person you are talking to is really a university student? | Explore emotions related to uncertainty and trust | 
-|  |
-|  | 
+| Have you ever wanted to sell something but decided not to? What stopped you? | Identify emotional, social, and logistical barriers to selling |
+| How do you feel about meeting in person with someone you don’t know to complete a transaction? | Understand perceived risk, anxiety, and personal safety concerns.
 | |
 |  |
 |  |
