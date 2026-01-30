@@ -1,6 +1,6 @@
 **Interviewer: Santiago Pineda Quintero**
 
-**Interviewee: Sebastian Maldonado**
+**Interviewee: Juan Sebastián Maldonado Manrique**
 
 ## Interview structure
 
