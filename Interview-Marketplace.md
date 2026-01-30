@@ -1,6 +1,6 @@
 **Interviewer: Angie Ximena Lopez Cruz**
 
-**Interviewee: **
+**Interviewee: Mariana Carrero, Seventh semester student of industrial engineering**
 
 ## Interview Context: 
 
