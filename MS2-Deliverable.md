@@ -20,6 +20,7 @@
 ![Journey Map](https://github.com/user-attachments/assets/b280568b-abfb-408e-ad43-40819402364f)
 
 # Brainstorm Process and Solutions
+[[Brainstorming detail]]
 
 # Prototype Video
 
