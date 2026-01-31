@@ -14,7 +14,11 @@
 | Adriana Rozo| [[Interview: Campus Interactive Map 2]]| [Summary](https://github.com/MOVILES-GN26/Wiki/blob/main/s1-interview-summaries/sofrozo-interview-summary.mp4) |
 | Santiago Pineda| [[Interview: Los Andes parking lot]]| [Summary](https://github.com/user-attachments/assets/1a364e36-aac1-4ffb-8277-d4f305197214)| 
 | Juliana Ballesteros | [[Interview: University gastronomic offer]] | [Summary](https://uniandes-my.sharepoint.com/:v:/g/personal/mj_ballesteros_uniandes_edu_co/IQCtl7CrHs9SRI614sAqqQINAbrprRPHXlzdHCgXArRIzqk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=d5zNi6) | 
-| Ximena Lopez | [[Interview Marketplace]] | |
+| Ximena Lopez | [[Interview Marketplace]] | [Summary](
+
+https://github.com/user-attachments/assets/793c10c7-1839-48a9-a23b-f54d5a727e55
+
+)|
 
 # Journey Maps
 **1. Campus interactive Map**
