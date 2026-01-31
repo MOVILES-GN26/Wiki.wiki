@@ -34,8 +34,10 @@ This interview aims to deeply understand the experiences, emotions, and difficul
 ### Interview Evidence
 
 * Audio
-[[audio](WhatsApp Audio 2026-01-30 at 8.39.41 PM.mp4)](https://github.com/MOVILES-GN26/Wiki/blob/00d03170e8322e39be88ee57ff054fa46a2c3410/WhatsApp%20Audio%202026-01-30%20at%208.39.41%20PM.mp4)
-### What / How / Why Situations
+
+https://github.com/user-attachments/assets/8df9473a-8064-46b3-9a4d-1b67604673ac
+
+
 
 | Situation | What | How | Why | Who |
 |-----------|------|-----|-----|-----|
