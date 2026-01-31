@@ -2,7 +2,7 @@
 
 **Interviewee: Juan Sebastián Maldonado Manrique**
 
-**Problem:** Parking availability at Universidad de los Andes, at the Santo Domingo parking lot, is a recurring problem for students who go by car. The parking lot has a limited number of spaces and has a large number of users, especially during peak hours. One bog problem is that they don't know how long they are going to wait or if there is any free parking space available.
+**Problem:** Parking availability at Universidad de los Andes, at the Santo Domingo parking lot, is a recurring problem for students who go by car. The parking lot has a limited number of spaces and has a large number of users, especially during peak hours. One big problem is that they don't know how long they are going to wait or if there is any free parking space available.
 
 ## Interview structure
 
