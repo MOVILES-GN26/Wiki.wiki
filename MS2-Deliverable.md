@@ -31,5 +31,9 @@
 # Prototype Video
 
 
+# Prototype Figma
+[Prototype](https://www.figma.com/design/dq4IbVwz3VYL5hiImQ1E2H/Entrega-Semana-3?node-id=0-1&t=KVetvxkVwPp9pfKA-1)
+
+
 
 
