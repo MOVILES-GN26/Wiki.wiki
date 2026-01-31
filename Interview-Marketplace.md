@@ -37,6 +37,10 @@ This interview aims to deeply understand the experiences, emotions, and difficul
 
 https://github.com/user-attachments/assets/8df9473a-8064-46b3-9a4d-1b67604673ac
 
+* Summary
+
+https://github.com/user-attachments/assets/54dce281-a89c-442d-aeea-b2c507f57fc3
+
 
 
 | Situation | What | How | Why | Who |
