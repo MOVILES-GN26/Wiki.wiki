@@ -2,6 +2,8 @@
 
 **Interviewee: Jose Rojas**
 
+**Problem context:** Around the university, there is a wide variety of places offering food options. However, there is no centralized place where students can easily discover and compare the different food options available. This limits the visibility of many establishments, leads students to repeatedly choose the same places, and makes it difficult for new or less-known businesses to grow. As a result, students mainly rely on word of mouth, advertisements, or location to decide where to eat.
+
 ## Interview structure
 
 ### Questions
