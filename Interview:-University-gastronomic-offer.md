@@ -26,6 +26,8 @@
 
 ### Interview Evidence
 
+* [Audio (spanish)](https://uniandes-my.sharepoint.com/:u:/g/personal/mj_ballesteros_uniandes_edu_co/IQCZmwfhEC0tQJRCz-m0LS8fAVp5XzTgl7vapau6zU1ZWKk?e=plaWBg)
+
 * Summary
 
 https://github.com/user-attachments/assets/91e666ff-8e6e-49c8-a024-7c7138ac31e5
