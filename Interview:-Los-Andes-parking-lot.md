@@ -8,7 +8,7 @@
 
 | Question | Purpose |
 |--------|---------|
-Can you tell me your name, what you do at the university, and which semester you are in? | Get to know the interviewee and to establish basic context
+Can you tell me your name, what you do at the university, and which semester you are in? | To get to know who the interviewee is and have some basic context
 How has your experience at the university been and how often do you come here? | To understand general context
 What transportation method do you usually use to come to the university? | Identify preferred transportation methods
 Can you tell me about your experience coming to the university by car? | Get a general overview of the parking experience
