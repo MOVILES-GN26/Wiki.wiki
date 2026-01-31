@@ -21,9 +21,7 @@
 ![Journey Map](https://github.com/user-attachments/assets/b280568b-abfb-408e-ad43-40819402364f)
 
 2. Marketplace
-![Journey Map2](
-<img width="1624" height="1058" alt="image" src="https://github.com/user-attachments/assets/fe7aa186-630b-43d5-ba19-896ab7b0929e" />
-)
+![Journey Map2](img width="1624" height="1058" alt="image" src="https://github.com/user-attachments/assets/fe7aa186-630b-43d5-ba19-896ab7b0929e" /)
 
 # Brainstorm Process and Solutions
 [[Brainstorming detail]]
