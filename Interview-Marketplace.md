@@ -38,9 +38,9 @@ This interview aims to deeply understand the experiences, emotions, and difficul
 
 ### What / How / Why Situations
 
-| Situation | What | How | Why |
-|-----------|------|-----|-----|
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+| Situation | What | How | Why | Who |
+|-----------|------|-----|-----|-----|
+| Student buying products through social media | The student searches for products through Instagram and WhatsApp accounts related to the university. | She feels anxious, cautious, and overwhelmed, especially when there are many sellers and messages. | There is no official or verified marketplace for students, forcing her to rely on informal and unreliable platforms. | Female undergraduate student, 7th semester, busy schedule, digitally active, and emotionally sensitive to uncertainty. |
+| Student feeling unsafe during online transactions |  |  |  |
+| Student avoiding selling unused products |  |  |  |
+| Student frustrated by slow and inefficient processes |  |  |  |
