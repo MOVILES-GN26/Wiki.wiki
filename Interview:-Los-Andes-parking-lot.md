@@ -21,7 +21,7 @@ Do you feel that parking conditions affect your overall experience at the univer
 What kind of information do you think would improve your experience when coming by car? | Identify what kind of needs for information the user wants
 Do you think having information about parking availability or waiting time would help you make better decisions? | Explore the value of information about the parking that is provided
 Have you ever changed your plans or transportation method due to parking conditions? | Validate whether parking availability influences user behavior
-Is there any other type of information you think would be useful before arriving to the parking lot? | To get additional insights or needs not previously mentioned
+Is there any other type of information you think would be useful before arriving to the parking lot? | To get additional information or needs that have not been mentioned
 
 
 
