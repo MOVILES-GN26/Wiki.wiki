@@ -54,7 +54,7 @@ First of all, I would like to ask for your permission to know if I can record yo
 
 Okay, so if you want, tell me your name, what you do here at the university, and which semester you are in.
 
-•	Well, my name is Juan Sebastián Maldonado Manrique, I am a seventh-semester student at Universidad de los Andes, and I have been studying here for several years now.
+•	Well, my name is Juan Sebastián Maldonado Manrique, I am a seventh semester student at Universidad de los Andes, and I have been studying here for several years now.
 
 So tell me, how has your experience at the university been and how often do you come here?
 
