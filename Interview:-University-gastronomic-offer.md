@@ -24,10 +24,6 @@
 
 ### Interview Evidence
 
-* Audio (Spanish)
-
-https://github.com/user-attachments/assets/a0b7d878-97f0-4cc1-bdf6-5072cbb23f5f
-
 * Summary
 
 https://github.com/user-attachments/assets/91e666ff-8e6e-49c8-a024-7c7138ac31e5
