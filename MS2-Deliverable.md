@@ -17,10 +17,12 @@
 | Ximena Lopez | [[Interview Marketplace]] | |
 
 # Journey Maps
-1. Campus interactive Map
+**1. Campus interactive Map**
+
 ![Journey Map](https://github.com/user-attachments/assets/b280568b-abfb-408e-ad43-40819402364f)
 
-2. Marketplace
+**2. Marketplace**
+
 ![Journey Map2](https://github.com/user-attachments/assets/fe7aa186-630b-43d5-ba19-896ab7b0929e)
 
 # Brainstorm Process and Solutions
