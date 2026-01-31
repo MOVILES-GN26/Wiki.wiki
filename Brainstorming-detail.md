@@ -28,6 +28,7 @@ After the brainstorming session ended, we moved to the next step: evaluating and
 - The Long Shot – Ambitious but potentially impactful ideas.
 
 (See Image 1 for the final board)
+<img width="1653" height="788" alt="image" src="https://github.com/user-attachments/assets/9f524044-9e98-4677-b2d9-dabf1bb03248" />
 
 ### 6. Thinking about similar apps
 To refine our concept, we researched existing marketplace apps to analyze their features, strengths, and weaknesses. This research helped us identify key features for our idea.
