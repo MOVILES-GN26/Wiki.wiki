@@ -7,8 +7,20 @@
 
 ## Empathy Maps
 
-### Empathy Map 1 
+| Author | Empathy Map |
+| - | - |
+| Sofia Rozo | [[Empathy Map 1]] |
+| | | 
+| | | 
+| | |
+| | | 
 
-- *Author:* Adriana Sofia Rozo Cepeda
+## Personas
 
-![Empathy Map for Student trying to buy a Valentine's day gift](https://github.com/MOVILES-GN26/Wiki/blob/main/s1-empathy-maps/empathy-map-valentine-gifts.png)
+### Persona 1 
+
+
+### Persona 2
+
+
+## Solution Description
