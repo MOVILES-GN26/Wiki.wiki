@@ -10,7 +10,7 @@
 | Author | Empathy Map |
 | - | - |
 | Sofia Rozo | [[Empathy Map 1]] |
-| | | 
+| Nicolás Murillo| [[Empathy Map 2]] | 
 | | | 
 | | |
 | | | 
