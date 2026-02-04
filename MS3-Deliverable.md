@@ -25,7 +25,7 @@
 
 ## Solution Description
 
-Our solution is centered on promoting a circular economy and easing the financial burden on students of our University. 
+Our solution is centered on promoting a circular economy and easing the financial burden on students of our University. Unlike other sales sites, this mobile application guarantees a safe and reliable environment by limiting access solely to members of the Uniandes community. This also makes transactions and interactions extremely fast and streamlined, all within a trusted environment, as they occur within the university.
 
 Key Features of the solution:
 
