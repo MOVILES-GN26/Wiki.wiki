@@ -12,7 +12,7 @@
 | Sofia Rozo | [[Empathy Map 1]] |
 | Nicolás Murillo| [[Empathy Map 2]] | 
 | María Juliana Ballesteros | [[Empathy Map 3]] | 
-| | |
+| Angie Ximena Lopez Cruz | |
 | | | 
 
 ## Personas
