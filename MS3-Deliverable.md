@@ -18,7 +18,7 @@
 ## Personas
 
 ### Persona 1 
-
+![Persona 1](https://github.com/user-attachments/assets/6a49edee-cd0a-449b-a3e8-075438f1f12d)
 
 ### Persona 2
 
