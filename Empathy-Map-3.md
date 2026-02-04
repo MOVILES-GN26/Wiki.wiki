@@ -1,2 +1,2 @@
 
-<img width="3000" height="2000" alt="Empathy map Template_2026-02-04_05-12-52" src="https://github.com/user-attachments/assets/92d6aa6d-1dfc-441b-939b-b2d1b87dbb17" />
+<img width="2500" height="2000" alt="Empathy map Template_2026-02-04_05-20-41" src="https://github.com/user-attachments/assets/1a22a958-cd3e-49e6-8bbf-2b33f100ad42" />
