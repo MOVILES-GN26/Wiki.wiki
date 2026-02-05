@@ -21,7 +21,7 @@
 ![Persona 1](https://github.com/user-attachments/assets/6a49edee-cd0a-449b-a3e8-075438f1f12d)
 
 ### Persona 2
-<img width="1000" height="1000" alt="persona2" src="https://github.com/user-attachments/assets/86c03922-e7c4-4d41-8f01-7676f0f10ee2" />
+![Persona 2](<img width="1521" height="1636" alt="Persona2 drawio" src="https://github.com/user-attachments/assets/0708ea40-a1f9-4492-b3c2-d67ab710ede4" />)
 
 
 ## Solution Description
