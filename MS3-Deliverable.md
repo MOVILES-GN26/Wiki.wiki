@@ -9,7 +9,7 @@ To transition from the initial brainstorming to the final design, we implemented
 
 The main strategy here was goingo into a process from divergence to convergence. The selection process was not merely about picking individual ideas but merging and refining several concepts to create more robust features. We prioritized functionalities that aligned directly with the pain points and needs identified during our Empathy Mapping, Journey Mapping, and peer interviews. By listening to our classmates' feedback, we ensured the app solves real-world campus problems, such as trust and transaction safety.
 
-Furthermore, we evaluated every idea through the lens of technical feasibility. This allowed us to focus on a high-impact MVP (Minimum Viable Product) that is realistic to develop within our current technical constraints while still providing a seamless user experience.
+Furthermore, we evaluated every idea through the lens of technical feasibility. This allowed us to focus on a high-impact product that is realistic to develop within our current technical constraints while still providing a seamless user experience.
 
 ## Empathy Maps
 
