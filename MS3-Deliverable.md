@@ -13,7 +13,7 @@
 | Nicolás Murillo| [[Empathy Map 2]] | 
 | María Juliana Ballesteros | [[Empathy Map 3]] | 
 | Angie Ximena Lopez Cruz | [[Empathy Map 4]] |
-| | | 
+| Santiago Pineda Quintero| [[Empathy Map 5]]| 
 
 ## Personas
 
