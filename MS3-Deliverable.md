@@ -3,7 +3,8 @@
 
 
 ## Decision Process
-![Untitled](https://github.com/user-attachments/assets/f26199c8-27f2-47d5-bf03-dd9c07cb4f1b)
+![Untitled (1)](https://github.com/user-attachments/assets/7de947fa-e8a6-4787-9988-a8147866ca69)
+
 
 To transition from the initial brainstorming to the final design, we implemented a structured convergence phase to distill our ideas into a viable product. This process involved synthesizing the 45 initial features into a cohesive set of core functionalities.
 
