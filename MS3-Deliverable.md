@@ -37,10 +37,31 @@ Furthermore, we evaluated every idea through the lens of technical feasibility. 
 
 Our solution is centered on promoting a circular economy and easing the financial burden on students of our University. Unlike other sales sites, this mobile application guarantees a safe and reliable environment by limiting access solely to members of the Uniandes community. This also makes transactions and interactions extremely fast and streamlined, all within a trusted environment, as they occur within the university.
 
-Key Features of the solution:
+### Key Features of the solution:
 
-- Registration requires a the Uniandes Id (it uses the NFC technology present in the id), ensuring that all transactions occur between trusted peers.
-- The app allows users to post items with detailed descriptions and easily find them using filters by program, subject, or keywords.
-- Inclusion of context aware fetures focused on our university, like automatic increase of products visibility depending of the week. For example, giving automatically more visibility to exam sheets and calculators in exams weeks.
+****1. Uniandes ID Registration (NFC Verification)****
+
+* Guarantees trusted peer-to-peer transactions.
+* Registration requires the Uniandes ID using NFC technology.
+* Confirms that all users belong to the university.
+
+****2. Product Posting****
+
+* Allows students to sell items easily within campus.
+* Users can post items with detailed descriptions.
+* Supports the exchange of academic and personal products between students.
+
+****3. Search and Filters****
+
+* Helps students quickly find relevant products.
+* Filters by program, subject, or keywords.
+
+****4. Context-Aware Visibility****
+
+* Adapts the marketplace to academic needs.
+* Automatic increase of product visibility depending on the academic week.
+* For example, exam sheets and calculators gain more visibility during exam weeks.
+
+
 
 This solution not only allows students to recoup part of their investment or acquire materials at a lower cost, but also positions the university as a leader in sustainable practices.
