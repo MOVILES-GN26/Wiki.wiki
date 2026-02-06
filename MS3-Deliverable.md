@@ -3,7 +3,8 @@
 
 
 ## Decision Process
-
+![Untitled](https://github.com/user-attachments/assets/f26199c8-27f2-47d5-bf03-dd9c07cb4f1b)
+Explanation:
 
 ## Empathy Maps
 
