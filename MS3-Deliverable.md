@@ -57,7 +57,7 @@ Our solution is centered on promoting a circular economy and easing the financia
 * Automatic increase of product visibility depending on the academic week.
 * For example, exam sheets and calculators gain more visibility during exam weeks.
 
-**6. Circular Economy Support:** Promotes sustainability and affordability for students.
+**5. Circular Economy Support:** Promotes sustainability and affordability for students.
 
 * Encourages reuse of materials within the university.
 * Helps students recover part of their investment or buy at lower cost.
