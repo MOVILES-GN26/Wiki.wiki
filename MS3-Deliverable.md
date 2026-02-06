@@ -1,8 +1,8 @@
 ## Brainstorming Process
 
-We followed the Ideation phase of Design Thinking, specifically applying the divergence stage to explore a broad range of ideas without judgment or early evaluation. During this process, we used the "How might be" technique to foster creativity and encourage us as team members to build upon each other’s proposals rather than dismissing them. 
+We followed the **Ideation phase of Design Thinking**, applying a divergence pattern to intentionally generate a large quantity and diversity of ideas without evaluating feasibility or quality at this stage. During the in-class session held on February 4th, we explicitly used the **"Yes, and..."** technique, to foster an open and creative environment. For us was perfect because we built upon existing ideas rather than rejecting them, reducing self-censorship and promoting collaborative creativity.
 
-All the ideas generated were documented on a collaborative whiteboard, which can be seen below. This technique allowed the team to visualize, organize, and expand on the different concepts in real time. This approach resulted in a diverse potential smart features that could enhance the user experience of the platform. 
+All the ideas were documented on a collaborative whiteboard, **which can be seen below**. This technique allowed the team to visualize, organize, and expand on the different concepts in real time. Thanks for that, we gather smart features that could enhance the user experience of the platform. 
 
 ## Decision Process
 ![Untitled (1)](https://github.com/user-attachments/assets/7de947fa-e8a6-4787-9988-a8147866ca69)
