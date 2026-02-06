@@ -39,29 +39,27 @@ Our solution is centered on promoting a circular economy and easing the financia
 
 ### Key Features of the solution:
 
-****1. Uniandes ID Registration (NFC Verification)****
+****1. Uniandes ID Registration (NFC Verification):**** Guarantees trusted peer-to-peer transactions.
 
-* Guarantees trusted peer-to-peer transactions.
 * Registration requires the Uniandes ID using NFC technology.
 * Confirms that all users belong to the university.
 
-****2. Product Posting****
+****2. Product Posting:**** Allows students to sell items easily within campus.
 
-* Allows students to sell items easily within campus.
 * Users can post items with detailed descriptions.
 * Supports the exchange of academic and personal products between students.
 
-****3. Search and Filters****
-
-* Helps students quickly find relevant products.
+****3. Search and Filters:**** Helps students quickly find relevant products.
 * Filters by program, subject, or keywords.
 
-****4. Context-Aware Visibility****
+****4. Context-Aware Visibility:**** Adapts the marketplace to academic needs.
 
-* Adapts the marketplace to academic needs.
 * Automatic increase of product visibility depending on the academic week.
 * For example, exam sheets and calculators gain more visibility during exam weeks.
 
+**6. Circular Economy Support:** Promotes sustainability and affordability for students.
 
+* Encourages reuse of materials within the university.
+* Helps students recover part of their investment or buy at lower cost.
 
 This solution not only allows students to recoup part of their investment or acquire materials at a lower cost, but also positions the university as a leader in sustainable practices.
