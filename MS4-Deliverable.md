@@ -1,8 +1,8 @@
 ## Problem and solution description
 
-# Problem description:
+**Problem description:**
 
-# Solution description: 
+**Solution description: **
 
 ## Analytics persona
 
