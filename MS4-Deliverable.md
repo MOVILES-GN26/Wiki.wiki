@@ -2,7 +2,7 @@
 
 **Problem description:**
 
-**Solution description: **
+**Solution description:**
 
 ## Analytics persona
 
