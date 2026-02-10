@@ -12,7 +12,7 @@ Our marketplace app provides a secure, exclusive ecosystem designed specifically
 
 | Problem | Alternative | Solution |
 |---|---|---|
-|  |  |  |
+| 1. |  |  |
 ||||
 ||||
 ||||
