@@ -14,7 +14,7 @@ Our marketplace app provides a secure, exclusive ecosystem designed specifically
 |---|---|---|
 | 1. |  |  |
 ||||
-| Students face high costs when purchasing new textbooks and academic materials they need for their courses | They buy brand-new materials, or spend time asking around in social media groups. ||
+| Students face high costs when purchasing new textbooks and academic materials they need for their courses | They buy brand-new materials, or spend time asking around in social media groups. | A centralized app where students can easily search, find, and buy used academic materials from people in their university community. |
 ||||
 ||||
 ||||
