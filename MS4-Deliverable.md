@@ -10,7 +10,7 @@ Our marketplace app provides a secure, exclusive ecosystem designed specifically
 
 ## PAS
 
-| Problem | Alternatives | Solutions |
+| Problem | Alternative | Solution |
 |---|---|---|
 |  |  |  |
 ||||
