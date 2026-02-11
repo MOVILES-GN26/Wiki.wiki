@@ -45,6 +45,10 @@ Our marketplace app provides a secure, exclusive ecosystem designed specifically
 
 **Type 4:** 
 
+- How many potential buyers ultimately completed the purchase of the product they initially showed interest in?
+
 **Type 5:** 
+
+- How do the amounts of each purchase behave according to the categories? (Combine Type 1 to track telemetry data on money spent in the app and Type 4 to benefit from data that discriminates and compares earnings in different categories to properly focus future efforts.)
 
 ## VD Map
