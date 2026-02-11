@@ -28,10 +28,11 @@ Our marketplace app provides a secure, exclusive ecosystem designed specifically
 
 ## Business Questions
 
-**Type 1** 
-**Type 2** 
-**Type 3** 
-**Type 4** 
-**Type 5** 
+**Type 1: ** 
+
+**Type 2: ** 
+**Type 3: ** 
+**Type 4: ** 
+**Type 5: ** 
 
 ## VD Map
