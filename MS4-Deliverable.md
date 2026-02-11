@@ -25,6 +25,7 @@ Our marketplace app provides a secure, exclusive ecosystem designed specifically
 
 
 ## Context canvas
+![contextCanvas](https://github.com/user-attachments/assets/032e4528-5c8d-474f-b840-51e47fc24ba3)
 
 ## Business Questions
 
@@ -41,6 +42,7 @@ Our marketplace app provides a secure, exclusive ecosystem designed specifically
 - How many users are entering to a product from the seller profile in comparison to the catalog or search bar?
 
 **Type 4:** 
+
 **Type 5:** 
 
 ## VD Map
