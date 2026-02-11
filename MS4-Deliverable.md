@@ -37,6 +37,9 @@ Our marketplace app provides a secure, exclusive ecosystem designed specifically
 -For a user who has posted a product, how many days have passed since the last interaction (view or message) with that product?
 
 **Type 3:** 
+
+- How many users are entering to a product from the seller profile in comparison to the catalog or search bar?
+
 **Type 4:** 
 **Type 5:** 
 
