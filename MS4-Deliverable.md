@@ -16,7 +16,7 @@ Our marketplace app provides a secure, exclusive ecosystem designed specifically
 | Students fear being scammed when buying or selling items through social media like instagram or whatsApp groups |||
 |Students looking to buy items within the university community struggle to quickly find products that match their needs, as information is scattered and poorly organized across informal channels| They scroll through multiple posts in social media groups or ask around among classmates, spending time and effort without certainty of finding what they are looking for | A platform with a structured product catalog where students can browse, search, and save items to their favorites, making it easier to discover relevant products within the university community |
 | In student-to-student transactions, there is no clear way to know who the buyer or seller is, which creates distrust and reduces users’ willingness to complete transactions | Students rely on unknown social media profiles or phone numbers, or decide not to proceed with the transaction due to uncertainty about the other party | A system of verified user profiles where each student can display their listed products and activity within the platform, increasing trust between buyers and sellers |
-||||
+|Students who want to sell used items or personal products within the university do not have a specific or reliable channel to reach potential buyers in their university community.|They post in Instagram stories, WhatsApp groups, Facebook marketplace, or ask their friends to share their posts.|A university exclusive marketplace where student sellers can list products in a dedicated space, categorize them, and reach a targeted audience of verified students actively looking to buy.|
 ||||
 ||||
 ||||
@@ -32,9 +32,9 @@ Our marketplace app provides a secure, exclusive ecosystem designed specifically
 
 **Type 2:** 
 
--For a posted product, how many total views has it received, and how many of those views resulted in a contact with the seller?
+- For a posted product, how many total views has it received, and how many of those views resulted in a contact with the seller?
 
--For a user who has posted a product, how many days have passed since the last interaction (view or message) with that product?
+- For a user who has posted a product, how many days have passed since the last interaction (view or message) with that product?
 
 **Type 3:** 
 
