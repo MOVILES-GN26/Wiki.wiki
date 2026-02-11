@@ -14,8 +14,8 @@ Our marketplace app provides a secure, exclusive ecosystem designed specifically
 |---|---|---|
 |  Students face high costs when purchasing new textbooks and academic materials they need for their courses | They buy brand-new materials, or spend time asking around in social media groups | A centralized app where students can easily search, find, and buy used academic materials from people in their university community |
 | Students fear being scammed when buying or selling items through social media like instagram or whatsApp groups |||
-||||
-||||
+|Students looking to buy items within the university community struggle to quickly find products that match their needs, as information is scattered and poorly organized across informal channels| They scroll through multiple posts in social media groups or ask around among classmates, spending time and effort without certainty of finding what they are looking for | A platform with a structured product catalog where students can browse, search, and save items to their favorites, making it easier to discover relevant products within the university community |
+| In student-to-student transactions, there is no clear way to know who the buyer or seller is, which creates distrust and reduces users’ willingness to complete transactions | Students rely on unknown social media profiles or phone numbers, or decide not to proceed with the transaction due to uncertainty about the other party | A system of verified user profiles where each student can display their listed products and activity within the platform, increasing trust between buyers and sellers |
 ||||
 ||||
 ||||
