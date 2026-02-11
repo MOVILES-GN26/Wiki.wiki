@@ -41,6 +41,8 @@ Our marketplace app provides a secure, exclusive ecosystem designed specifically
 
 - How many users are entering to a product from the seller profile in comparison to the catalog or search bar?
 
+- What percentage of purchases completed in the last 30 days had at least one direct contact between buyer and seller prior to the purchase?
+
 **Type 4:** 
 
 **Type 5:** 
