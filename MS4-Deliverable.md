@@ -31,6 +31,10 @@ Our marketplace app provides a secure, exclusive ecosystem designed specifically
 **Type 1:** 
 
 **Type 2:** 
+
+-For an authenticated student, how many days have passed since their last interaction with a saved (favorite) product that is still available?
+-For a user who has posted a product, how many days have passed since the last interaction (view or message) with that product?
+
 **Type 3:** 
 **Type 4:** 
 **Type 5:** 
