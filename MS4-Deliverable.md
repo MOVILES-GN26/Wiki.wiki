@@ -32,7 +32,7 @@ Our marketplace app provides a secure, exclusive ecosystem designed specifically
 
 **Type 2:** 
 
--For an authenticated student, how many days have passed since their last interaction with a saved (favorite) product that is still available?
+-For a posted product, how many total views has it received, and how many of those views resulted in a contact with the seller?
 
 -For a user who has posted a product, how many days have passed since the last interaction (view or message) with that product?
 
