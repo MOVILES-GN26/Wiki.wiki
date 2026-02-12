@@ -37,11 +37,15 @@ Our marketplace app provides a secure, exclusive ecosystem designed specifically
 
 - For a user who has posted a product, how many days have passed since the last interaction (view or message) with that product?
 
+- Which filters (price, condition, faculty, product type) are used most frequently by users?
+
 **Type 3:** 
 
 - How many users are entering to a product from the seller profile in comparison to the catalog or search bar?
 
 - What percentage of purchases completed in the last 30 days had at least one direct contact between buyer and seller prior to the purchase?
+
+- What percentage of users prefer NFC login over email authentication?
 
 **Type 4:** 
 
