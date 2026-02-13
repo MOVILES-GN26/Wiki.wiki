@@ -8,6 +8,9 @@ Our marketplace app provides a secure, exclusive ecosystem designed specifically
 
 ## Analytics persona
 
+<img width="1521" height="1636" alt="Analytics Persona drawio" src="https://github.com/user-attachments/assets/417d717e-2faf-4b35-b65c-45573af04892" />
+
+
 ## PAS
 
 | Problem | Alternative | Solution |
