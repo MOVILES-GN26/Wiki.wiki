@@ -31,7 +31,11 @@ Our marketplace app provides a secure, exclusive ecosystem designed specifically
 
 **Type 1:** 
 
+- What is the average latency (in milliseconds) for the receipt-based verification system to confirm a successful image upload?
+
 **Type 2:** 
+
+- What are the most frequent search terms that return zero results in the marketplace?
 
 - For a posted product, how many total views has it received, and how many of those views resulted in a contact with the seller?
 
