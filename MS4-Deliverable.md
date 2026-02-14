@@ -62,3 +62,5 @@ Our marketplace app provides a secure, exclusive ecosystem designed specifically
 - How do the amounts of each purchase behave according to the categories? (Combine Type 1 to track telemetry data on money spent in the app and Type 4 to benefit from data that discriminates and compares earnings in different categories to properly focus future efforts.)
 
 ## VD Map
+<img width="2500" height="700" alt="dvMap drawio" src="https://github.com/user-attachments/assets/3f1a6b79-df9c-42b6-a8d3-00daa51ae627" />
+
