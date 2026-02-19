@@ -82,24 +82,24 @@ Additionally, since transactions may be completed externally (e.g., via bank tra
 
 ## 4. Value proposal:
 
-### PAS:
+# PAS:
 
 
-### Context canvas: 
+# Context canvas: 
 
 
-### Personas:
+# Personas:
 
 
-### Empathy maps: 
+# Empathy maps: 
 
 
-### Business questions:
+# Business questions:
 
 
-### VD Map
+# VD Map
 
-### Functional scenarios
+# Functional scenarios
 
-### QS quality scenarios
+# QS quality scenarios
 
