@@ -83,7 +83,7 @@ Additionally, since transactions may be completed externally (e.g., via bank tra
 ## 4. Value proposal:
 
 # PAS:
-en este
+
 
 # Context canvas: 
 
@@ -100,6 +100,8 @@ en este
 # VD Map
 
 # Functional scenarios
+
+
 
 # QS quality scenarios
 
