@@ -1,3 +1,4 @@
+
 ## 1. Problem:
 
 At Universidad de los Andes, many students frecuently need to buy or sell useful items. These items may be either new or used, and they are often exchanged within the university community due to convince, affordability, and practicality. In many cases, some products are specific to particular courses or academic programs. For example, certain textbooks, lab materials, calculators, or specialized equipment are required only for one semester or a single subject. Once students complete the course, these items are no longer necessary, creating a natural opportunity to resell them to other students who will take the same class in future semesters. This generates a recurring cycle of supply and demand within the university.
@@ -80,3 +81,25 @@ This model ensures that:
 Additionally, since transactions may be completed externally (e.g., via bank transfer or direct payment between students), relying on commissions would be difficult to enforce. Therefore, an advertising-based model is more realistic and scalable for the initial stage of the platform.
 
 ## 4. Value proposal:
+
+### PAS:
+
+
+### Context canvas: 
+
+
+### Personas:
+
+
+### Empathy maps: 
+
+
+### Business questions:
+
+
+### VD Map
+
+### Functional scenarios
+
+### QS quality scenarios
+
