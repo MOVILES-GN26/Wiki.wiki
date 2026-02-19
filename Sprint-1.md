@@ -29,11 +29,11 @@ Unlike social media platforms, the app will include:
 
 * Product categories (Books, Electronics, Furniture, Supplies, etc.)
 
-* Filters  --------------------------------
+* Filters by subject, category, price range and major
 
 * Search bar to find specific items quickly
 
-* Tags for course-specific materials ---------------------------------
+* Tags for course-specific materials 
 
 This makes it much easier for buyers to find the exact item they need — especially products that are unique to certain courses and only useful for one semester. This eliminates the inefficiency of scrolling through unrelated posts or missing items in group chats.
 
@@ -54,5 +54,6 @@ This removes the need to constantly repost content and increases the probability
 The platform supports a continuous cycle of buying and reselling academic materials. Students who complete a course can easily sell their books or materials to others who will take the class in the future, promoting affordability, sustainability, and community collaboration.
 
 ## 3. Revenue model:
+
 
 ## 4. Value proposal:
