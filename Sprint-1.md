@@ -130,7 +130,7 @@ Additionally, since transactions may be completed externally (e.g., via bank tra
 
 # Functional scenarios
 
-**1.Functional scenario 1: Buying a second-hand Italian textbook**
+**1.Functional scenario: Buying a second-hand Italian textbook**
 - Persona Action: 
 
 Mariana opens the app at the beginning of the semester to find an affordable Italian textbook. She logs in using her Uniandes email, searches for “Italian Level 1”, and applies filters by subject (Italian) and price range. After finding a relevant listing, she opens it and messages the seller to ask about the book’s condition and availability. Once the seller responds, Mariana taps Buy to start the purchase flow. The app shows the seller’s payment details (e.g., bank account information) and Mariana completes the transfer outside the app. Then, she uploads the payment receipt as proof of payment. Finally, she waits for the seller’s confirmation and selects Edificio ML as the pickup location to complete the exchange.
@@ -143,19 +143,22 @@ The system verifies Mariana’s identity, retrieves and displays filtered listin
 Beginning of semester, High demand for academic materials, User connected via campus Wi-Fi, Payment is completed externally (bank transfer) and proof is uploaded to the app
 
 
-**2.Funtional scenario 2: Selling used academic materials**
+**2.Funtional scenario: Selling used academic materials**
 
 - Persona action: 
+
 After finishing her Microeconomics course, Mariana decides to sell her used textbook. She logs into the app using NFC authentication with her Uniandes student ID. She creates a new listing, uploads photos using her phone camera, writes a short description of the book’s condition, sets a price, and publishes the product.
 
 Later, a buyer contacts her through the in-app messaging system to ask about the book’s condition. After answering the questions, Mariana receives a purchase request. The app notifies her that the buyer has uploaded a payment receipt. Mariana reviews the receipt and confirms that she has received the transfer in her bank account. She then selects the preferred delivery method, in this case, an in-person exchange at Edificio ML, and agrees on a meeting time. Finally, she delivers the book and marks the transaction as completed in the app.
 
 - System Reaction: 
+
 The system verifies Mariana’s identity via NFC authentication and stores her product listing in the database. It processes and compresses uploaded images to optimize storage and publishes the listing in the marketplace.
 
 When a buyer sends a purchase request, the system creates a transaction record and notifies Mariana once the buyer uploads a payment receipt. The system stores the receipt securely and updates the transaction status to “Pending Seller Confirmation.” After Mariana confirms the payment, the system updates the status to “Confirmed,” enables delivery coordination, and records the selected delivery method and meeting location. Once Mariana marks the transaction as completed, the system updates the transaction log and archives the record.
 
 - Context: 
+
 She is at home using mobile data, Normal device performance, Stable internet connection, Payment is completed externally via bank transfer, Delivery is coordinated within campus
 
 
