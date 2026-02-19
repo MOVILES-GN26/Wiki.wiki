@@ -15,11 +15,44 @@ As a result, although there is a clear and continuous demand for peer-to-peer co
 
 To address the insecurity, inefficiency, and lack of structure in current peer-to-peer transactions, we propose the development of a secure and exclusive marketplace application designed specifically for Universidad de los Andes students. The platform will function as a centralized digital marketplace where students can safely buy and sell new or used products within their own university community.
 
-1. Secure and Verified Access
+ 1. Secure and Verified Access:
 
-The app will require authentication using a Uniandes institutional email address. This ensures that every user is a verified member of the university community. By restricting access exclusively to students, the platform significantly reduces the risk of scams, identity fraud, and unsafe interactions with strangers.
+The app will require authentication using a Uniandes institutional email address. This ensures that every user is a verified member of the university community. Additionally, the platform will offer the option to log in using NFC technology through the official Uniandes student ID card. By simply tapping their student card on their mobile device, users can securely access their accounts, adding an extra layer of convenience and identity validation.
 
-This directly solves the current problem of insecurity present in platforms like Instagram or WhatsApp.
+By restricting access exclusively to verified students through institutional email and NFC-based ID authentication, the platform significantly reduces the risk of scams, identity fraud, and unsafe interactions with strangers.
 
-3. Revenue model
-4. Value proposal
+This directly addresses and solves the current problem of insecurity present in platforms like Instagram or WhatsApp.
+
+ 2. Structured Marketplace with Smart Search:
+
+Unlike social media platforms, the app will include:
+
+* Product categories (Books, Electronics, Furniture, Supplies, etc.)
+
+* Filters  --------------------------------
+
+* Search bar to find specific items quickly
+
+* Tags for course-specific materials ---------------------------------
+
+This makes it much easier for buyers to find the exact item they need — especially products that are unique to certain courses and only useful for one semester. This eliminates the inefficiency of scrolling through unrelated posts or missing items in group chats.
+
+ 3. Improved Visibility for Sellers:
+
+Sellers will be able to:
+
+* Create structured product listings with images, descriptions, and price
+
+* Keep listings active until sold
+
+* Connect directly with the seller via WhatsApp
+  
+This removes the need to constantly repost content and increases the probability of successful transactions.
+
+ 4. Sustainable Academic Exchange Ecosystem
+
+The platform supports a continuous cycle of buying and reselling academic materials. Students who complete a course can easily sell their books or materials to others who will take the class in the future, promoting affordability, sustainability, and community collaboration.
+
+**3. Revenue model:**
+
+**4. Value proposal:**
