@@ -166,7 +166,7 @@ She is at home using mobile data, Normal device performance, Stable internet con
 
 # QS quality scenarios
 
-** Quality scenario 2: High traffic at semester start **
+**Quality scenario 2: High traffic at semester start**
  
 - Quality Attributes : 
 
@@ -175,5 +175,17 @@ She is at home using mobile data, Normal device performance, Stable internet con
    * Performance
 
    * Availability
+ 
+- App Status and Context: 
+  
+  At the beginning of the semester, hundreds of students simultaneously search for textbooks using the app.
+
+- Changes in the Context: 
+
+  The number of concurrent requests to the backend increases dramatically.
+
+- System Reaction: 
+
+  The backend automatically scales server instances to handle increased load and maintains response time below acceptable thresholds.
 
 
