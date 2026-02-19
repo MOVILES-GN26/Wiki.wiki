@@ -96,6 +96,35 @@ Additionally, since transactions may be completed externally (e.g., via bank tra
 
 # Business questions:
 
+**Type 1:** 
+
+- What is the average latency (in milliseconds) for the receipt-based verification system to confirm a successful image upload?
+
+**Type 2:** 
+
+- What are the most frequent search terms that return zero results in the marketplace?
+
+- For a posted product, how many total views has it received, and how many of those views resulted in a contact with the seller?
+
+- For a user who has posted a product, how many days have passed since the last interaction (view or message) with that product?
+
+- Which filters (price, condition, faculty, product type) are used most frequently by users?
+
+**Type 3:** 
+
+- How many users are entering to a product from the seller profile in comparison to the catalog or search bar?
+
+- What percentage of purchases completed in the last 30 days had at least one direct contact between buyer and seller prior to the purchase?
+
+- What percentage of users prefer NFC login over email authentication?
+
+**Type 4:** 
+
+- How many potential buyers ultimately completed the purchase of the product they initially showed interest in?
+
+**Type 5:** 
+
+- How do the amounts of each purchase behave according to the categories? (Combine Type 1 to track telemetry data on money spent in the app and Type 4 to benefit from data that discriminates and compares earnings in different categories to properly focus future efforts.)
 
 # VD Map
 
