@@ -6,9 +6,9 @@ However, students currently rely on general-purpose platforms such as Instagram 
 
 From the seller’s perspective, the process is also inefficient. In order for a product to be seen, students often need to repost multiple times, share in different group chats, or constantly bump their posts so that potential buyers can notice them. Even then, visibility is not guaranteed, and items can easily get lost in the flow of messages or stories.
 
-Additionally, these platforms lack verification mechanisms to confirm whether the other person involved in the transaction is actually an Andes student. This creates significant concerns regarding security, trust, and personal safety. Without institutional authentication or exclusive access control, students are exposed to risks such as scams, fraud, identity misrepresentation, or unsafe in-person meetings.
+Additionally, these platforms lack verification mechanisms to confirm whether the other person involved in the transaction is actually an Andes student. This creates significant concerns regarding security, trust, and personal safety. Without institutional authentication or exclusive access control, students are exposed to risks such as scams, fraud, identity misrepresentation, or unsafe in person meetings.
 
-As a result, although there is a clear and continuous demand for peer-to-peer commerce within the university community, the current solutions are inefficient, disorganized, and insecure. Students need a centralized, secure, and university-exclusive platform that simplifies the buying and selling process while fostering trust and safety.
+As a result, although there is a clear and continuous demand for peer-to-peer commerce within the university community, the current solutions are inefficient, disorganized, and insecure.
 
 
 2. Proposed solution
