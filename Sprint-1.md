@@ -166,3 +166,14 @@ She is at home using mobile data, Normal device performance, Stable internet con
 
 # QS quality scenarios
 
+** Quality scenario 2: High traffic at semester start **
+ 
+- Quality Attributes : 
+
+   * Scalability
+
+   * Performance
+
+   * Availability
+
+
