@@ -130,7 +130,7 @@ Additionally, since transactions may be completed externally (e.g., via bank tra
 
 # Functional scenarios
 
-**1.Functional scenario: Buying a second-hand Italian textbook**
+**1. Functional scenario: Buying a second-hand Italian textbook**
 - Persona Action: 
 
 Mariana opens the app at the beginning of the semester to find an affordable Italian textbook. She logs in using her Uniandes email, searches for “Italian Level 1”, and applies filters by subject (Italian) and price range. After finding a relevant listing, she opens it and messages the seller to ask about the book’s condition and availability. Once the seller responds, Mariana taps Buy to start the purchase flow. The app shows the seller’s payment details (e.g., bank account information) and Mariana completes the transfer outside the app. Then, she uploads the payment receipt as proof of payment. Finally, she waits for the seller’s confirmation and selects Edificio ML as the pickup location to complete the exchange.
@@ -144,7 +144,7 @@ The system verifies Mariana’s identity, retrieves and displays filtered listin
 Beginning of semester, High demand for academic materials, User connected via campus Wi-Fi, Payment is completed externally (bank transfer) and proof is uploaded to the app
 
 
-**2.Funtional scenario: Selling used academic materials**
+**2. Funtional scenario: Selling used academic materials**
 
 - Persona action: 
 
