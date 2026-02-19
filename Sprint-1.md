@@ -140,6 +140,7 @@ Mariana opens the app at the beginning of the semester to find an affordable Ita
 The system verifies Mariana’s identity, retrieves and displays filtered listings sorted by recency, and enables secure in-app messaging. When Mariana initiates the purchase, the system creates a transaction record, displays the seller’s payment information, and allows receipt upload. The system stores the receipt, notifies the seller to review it, and updates the transaction status once the seller confirms payment. Finally, the system records the selected pickup location (Edificio ML) and confirms the agreed exchange details for both users.
 
 - Context:
+
 Beginning of semester, High demand for academic materials, User connected via campus Wi-Fi, Payment is completed externally (bank transfer) and proof is uploaded to the app
 
 
