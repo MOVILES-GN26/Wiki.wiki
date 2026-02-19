@@ -11,7 +11,7 @@ Additionally, these platforms lack verification mechanisms to confirm whether th
 As a result, although there is a clear and continuous demand for peer-to-peer commerce within the university community, the current solutions are inefficient, disorganized, and insecure.
 
 
-##2. Proposed solution
+## 2. Proposed solution
 
 To address the insecurity, inefficiency, and lack of structure in current peer-to-peer transactions, we propose the development of a secure and exclusive marketplace application designed specifically for Universidad de los Andes students. The platform will function as a centralized digital marketplace where students can safely buy and sell new or used products within their own university community.
 
@@ -53,6 +53,6 @@ This removes the need to constantly repost content and increases the probability
 
 The platform supports a continuous cycle of buying and reselling academic materials. Students who complete a course can easily sell their books or materials to others who will take the class in the future, promoting affordability, sustainability, and community collaboration.
 
-##3. Revenue model:
+## 3. Revenue model:
 
-##4. Value proposal:
+## 4. Value proposal:
