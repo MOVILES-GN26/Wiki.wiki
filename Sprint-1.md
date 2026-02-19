@@ -55,5 +55,28 @@ The platform supports a continuous cycle of buying and reselling academic materi
 
 ## 3. Revenue model:
 
+The platform will operate under an advertising-based revenue model. Instead of charging students a commission per transaction, the app will remain free to use and generate revenue through targeted advertisements and strategic partnerships.
+
+Since the platform is exclusively designed for Universidad de los Andes students, it creates a highly specific and valuable audience segment. This makes it attractive for businesses that want to reach university students directly.
+
+* Revenue will be generated through:
+
+* Sponsored posts from student-oriented brands (cafeterias, bookstores, tutoring services, tech stores, etc.)
+
+* Banner advertisements within the app
+
+* Featured listings for student entrepreneurs or small businesses inside the university
+
+* Partnerships with campus-related services
+
+This model ensures that:
+
+- Students can use the platform without additional transaction costs.
+
+- The buying and selling process remains simple and frictionless.
+
+- The platform remains sustainable without requiring a payment gateway.
+
+Additionally, since transactions may be completed externally (e.g., via bank transfer or direct payment between students), relying on commissions would be difficult to enforce. Therefore, an advertising-based model is more realistic and scalable for the initial stage of the platform.
 
 ## 4. Value proposal:
