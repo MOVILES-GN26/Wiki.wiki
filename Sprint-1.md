@@ -83,7 +83,7 @@ Additionally, since transactions may be completed externally (e.g., via bank tra
 ## 4. Value proposal:
 
 # PAS:
-
+en este
 
 # Context canvas: 
 
