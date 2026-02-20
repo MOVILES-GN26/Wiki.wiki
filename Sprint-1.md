@@ -310,6 +310,19 @@ If the card is not recognized or the authentication fails, the system displays a
 
 User is on campus, quick access needed between classes, stable device performance, NFC-compatible smartphone, secure authentication required for exclusive access to the platform.
 
+****9. Functional Scenario: Editing an active listing****
+- Persona Action:
+
+Daniel posted a physics textbook last week but realized he made a typo in the price — he wrote $15.000 instead of $150.000. He opens the app, navigates to his profile, and finds the active listing. He taps "Edit," corrects the price, updates the photos with better quality images, and saves the changes.
+
+- System Reaction:
+
+The system validates the updated data, processes and compresses the new images, updates the record in the database, and reflects the changes immediately in the marketplace. The system sends Daniel a confirmation notification indicating that his listing has been successfully updated.
+
+- Context:
+
+User is at home with stable internet connection, post-publication correction needed, no active purchase process linked to the listing.
+
 
 # QS quality scenarios
 
