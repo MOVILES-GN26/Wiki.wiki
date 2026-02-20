@@ -103,6 +103,8 @@ For students in the Universidad de los Andes who need a practical and affordable
 
 # Context canvas: 
 
+![contextCanvas](https://github.com/user-attachments/assets/032e4528-5c8d-474f-b840-51e47fc24ba3)
+
 
 # Personas:
 
