@@ -82,7 +82,23 @@ Additionally, since transactions may be completed externally (e.g., via bank tra
 
 ## 4. Value proposal:
 
+For students in the Universidad de los Andes who need a practical and affordable way to acquire or dispose of academic materials. AndesHub is an exclusive, verified digital marketplace. Unlike unorganized and insecure WhatsApp or Instagram groups, our platform provides a structured, searchable ecosystem. We offer institutional security through NFC and email authentication, ensuring every transaction happens within a trusted community while keeping your preferences, inquires and purchase history organized in one place.
+
 # PAS:
+
+
+| Problem | Alternative | Solution |
+|---|---|---|
+|  Students face high costs when purchasing new textbooks and academic materials they need for their courses | They buy brand-new materials, or spend time asking around in social media groups | A centralized app where students can easily search, find, and buy used academic materials from people in their university community |
+| Students fear being scammed when buying or selling items through social media like instagram or whatsApp groups |They ask for a verbal guarantee at the moment of buying the product|A formal guarantee based on terms and conditions in the app markeplace that automatically protect every purchase with general guarantee for all products|
+|Students looking to buy items within the university community struggle to quickly find products that match their needs, as information is scattered and poorly organized across informal channels| They scroll through multiple posts in social media groups or ask around among classmates, spending time and effort without certainty of finding what they are looking for | A platform with a structured product catalog where students can browse, search, and save items to their favorites, making it easier to discover relevant products within the university community |
+| In student-to-student transactions, there is no clear way to know who the buyer or seller is, which creates distrust and reduces users’ willingness to complete transactions | Students rely on unknown social media profiles or phone numbers, or decide not to proceed with the transaction due to uncertainty about the other party | A system of verified user profiles where each student can display their listed products and activity within the platform, increasing trust between buyers and sellers |
+|Students who want to sell used items or personal products within the university do not have a specific or reliable channel to reach potential buyers in their university community.|They post in Instagram stories, WhatsApp groups, Facebook marketplace, or ask their friends to share their posts.|A university exclusive marketplace where student sellers can list products in a dedicated space, categorize them, and reach a targeted audience of verified students actively looking to buy.|
+|When students are interested in buying an item, they often find listings on social media that appear available, but when they contact the seller, the item has already been sold. This can be frustrating and could make them trust less in informal buying channels.|They message sellers to confirm availability or continue searching through multiple outdated posts, wasting time.|A university marketplace where items are automatically marked as sold once a transaction is completed, making sure that listings remain accurate and up to date.|
+|Many students buy academic materials that they only need for a single semester, and afterward these items remain unused, leading to wasted resources and unnecessary storage space.|Students often resort to searching for exchange or resale groups on social media, but these informal channels tend to be poorly organized and inconsistent.|A dedicated platform or mobile application for buying and selling academic materials, equipped with advanced filters and real-time notifications for newly listed items.|
+|Student sellers frequently struggle to connect with potential buyers in an efficient and targeted way.|They typically rely on social media posts or direct messaging, yet these approaches lack proper exposure and structured organization.|A centralized digital platform where sellers can publish listings with detailed descriptions, images, and integrated communication features for direct interaction with buyers.|
+|Students often experience "ghosting" or last-minute cancellations after agreeing on a price, leading to wasted time and missed opportunities to sell to other interested parties.| They try to manage multiple chats simultaneously and hope the first person to show up is serious about the purchase.| A dedicated transaction workflow that loks the item status and requires a formal receip upload, discuraging flaky behavior and ensuring commitment from both parties.|
+| Without a history of succesful trades, it is difficult for honest students to build a reputation, making it hard for them to compete with more "popular" or well-known students in social circles.| They rely on mutual friends to vouch for them or post screenshots of previous succesfull chats as "proof" of their reliability.| A rating and feedback system integrated into the verified profiles, allowing students to build "community well known" and a documented track record of succesful, safe transactions.|
 
 
 # Context canvas: 
@@ -168,7 +184,7 @@ She is at home using mobile data, Normal device performance, Stable internet con
 # QS quality scenarios
 
 | Scenario name | Resilient Transaction under Intermittent Connectivity   |
-| - | - |
+| --- | --- |
 | Quality attributes | Eventual Connectivity, Data Integrity, Resilience, UX Responsiveness |
 | App status and context | Mariana is in the "Purchasing Flow." she has just uploaded the payment receipt for the Italian book. The app is in the "Uploading/Processing" state. | 
 | Changes in the context | Mariana enters an elevator in the ML building or walks into a basement lab. The Wi-Fi signal drops completely and her mobile data is toggled off to save battery. She closes the app accidentally while switching tasks. |
@@ -177,7 +193,7 @@ She is at home using mobile data, Normal device performance, Stable internet con
 
 
 | Scenario name | High Memory Pressure & Resource Constraints|
-| - | - |
+| --- | --- |
 | Quality attributes | Performance, Scalability, GUI Responsiveness, Reliability |
 | App status and context | The marketplace is under "High Load" (it's the first week of the semester). Santiago is using an older Android device with low available RAM and 5% battery. | 
 | Changes in the context | Santiago tries to open the app while 10 other apps are open in the background. The system is critically low on memory (RAM) and the processor is throttled due to the low battery.  |
