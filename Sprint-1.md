@@ -356,3 +356,12 @@ User is on campus, quick access needed between classes, stable device performanc
 | App status and context | The authentication system is operating normally and users are logging in with institutional email. |
 | Changes in the context | Multiple failed login attempts are detected for the same account within a short period of time. |
 | System reaction | The system activates rate limiting, temporarily locks the account after several failed attempts, and sends a security notification to the user. Other users remain unaffected. |
+
+### QS 6
+
+| Scenario Name | Simultaneous users during peak hours |
+| --- | --- |
+| Quality attributes | Accessibility, Usability |
+| App status and context | A visually impaired student uses the app the device’s screen reader enabled |
+| Changes in the context | The student navigates using voice commands and gestures instead of visual interaction. |
+| System reaction | All buttons and images include accessibility labels and alternative text. The app supports full navigation through screen reader compatibility without loss of functionality. |
