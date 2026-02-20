@@ -152,6 +152,8 @@ For students in the Universidad de los Andes who need a practical and affordable
 
 - How do the amounts of each purchase behave according to the categories? (Combine Type 1 to track telemetry data on money spent in the app and Type 4 to benefit from data that discriminates and compares earnings in different categories to properly focus future efforts.)
 
+- What are the parts of the user journey where the user left the app and how often does this happen? (Combine Type 1 to track app telemetry related to churn rate and type 2 in order to identify and improve where critical user experience issues are located in the app)
+
 # VD Map
 
 # Functional scenarios
