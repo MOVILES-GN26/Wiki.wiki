@@ -387,8 +387,7 @@ User is at home with stable internet connection, post-publication correction nee
 | --- | --- |
 | Quality attributes | Consistency, Data Integrity, Concurrency Control |
 | App status and context | Mariana (seller) and Juan (buyer) are both inside the transaction screen for the same book. The payment receipt has been uploaded and the transaction is marked as “Pending Seller Confirmation" |
-| Changes in the context | At nearly the same time: Juan tries to cancel the transaction and Mariana presses “Confirm Payment.”
-Both actions are sent to the backend almost simultaneously. |
+| Changes in the context | At nearly the same time: Juan tries to cancel the transaction and Mariana presses “Confirm Payment.” Both actions are sent to the backend almost simultaneously. |
 | System reaction | The backend enforces transactional consistency using atomic database operations or optimistic locking. Only one state transition is accepted. The second conflicting action is rejected with a clear message explaining the current transaction state. The system ensures that the transaction cannot end up in an inconsistent state (e.g., both “Canceled” and “Confirmed”). |
 
 
