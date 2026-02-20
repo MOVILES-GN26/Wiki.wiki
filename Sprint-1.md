@@ -181,4 +181,4 @@ She is at home using mobile data, Normal device performance, Stable internet con
 | Quality attributes | Performance, Scalability, GUI Responsiveness, Reliability |
 | App status and context | The marketplace is under "High Load" (it's the first week of the semester). Santiago is using an older Android device with low available RAM and 5% battery. | 
 | Changes in the context | Santiago tries to open the app while 10 other apps are open in the background. The system is critically low on memory (RAM) and the processor is throttled due to the low battery.  |
-| System reactionb | The app's image loader detects the low-memory state and downsamples the images. The UI remains responsive by utilizing "Lazy Loading" for the list. If the OS tries to kill the process, the app saves the "Search State" (filters and keywords) so that when Santiago re-opens it, he is exactly where he left off instead of the Splash Screen. The app also disables heavy animations to conserve the remaining 5% battery. | 
+| System reactionb | The app's image loader detects the low-memory state and downsamples the images. The UI remains responsive by utilizing "Lazy Loading" for the list.  | 
