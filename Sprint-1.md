@@ -141,6 +141,8 @@ For students in the Universidad de los Andes who need a practical and affordable
 
 - What percentage of users prefer NFC login over email authentication?
 
+- What percentage of completed transactions select on-campus pickup versus home delivery?
+
 **Type 4:** 
 
 - How many potential buyers ultimately completed the purchase of the product they initially showed interest in?
