@@ -121,6 +121,7 @@ Additionally, since transactions may be completed externally (e.g., via bank tra
 **Type 4:** 
 
 - How many potential buyers ultimately completed the purchase of the product they initially showed interest in?
+- Which product categories generate the highest total transaction value per month?
 
 **Type 5:** 
 
