@@ -130,7 +130,7 @@ For students in the Universidad de los Andes who need a practical and affordable
 
 **Type 2:** 
 
-- What are the most frequent search terms that return zero results in the marketplace?
+- What are the most searched categories?
 
 - For a posted product, in the seller view, how many total views has it received, and how many of those views resulted in a contact with the seller?
 
