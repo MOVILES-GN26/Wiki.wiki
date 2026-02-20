@@ -347,3 +347,12 @@ User is on campus, quick access needed between classes, stable device performanc
 | App status and context | Final exam dates are coming and many students are looking for notes, guides and materials in the app at the same time. The number of simultaneous active users multiples |
 | Changes in the context | The load on the servers and database increases exponentially during a specific time slot |
 | System reaction | Queues or caching mechanisms are implemented to avoid service outages. The application continues to respond in a reasonable time, even if the load is high |
+
+### QS 5
+
+| Scenario Name | Simultaneous users during peak hours |
+| --- | --- |
+| Quality attributes | Security, Resilience |
+| App status and context | The authentication system is operating normally and users are logging in with institutional email. |
+| Changes in the context | Multiple failed login attempts are detected for the same account within a short period of time. |
+| System reaction | The system activates rate limiting, temporarily locks the account after several failed attempts, and sends a security notification to the user. Other users remain unaffected. |
