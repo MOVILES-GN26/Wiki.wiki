@@ -118,6 +118,9 @@ For students in the Universidad de los Andes who need a practical and affordable
 # Empathy maps (4): 
 
 
+![Empathy Map for Student trying to buy a Valentine's day gift](https://github.com/MOVILES-GN26/Wiki/blob/main/s1-empathy-maps/empathy-map-valentine-gifts.png)
+
+
 
 # Business questions:
 
@@ -129,7 +132,7 @@ For students in the Universidad de los Andes who need a practical and affordable
 
 - What are the most frequent search terms that return zero results in the marketplace?
 
-- For a posted product, how many total views has it received, and how many of those views resulted in a contact with the seller?
+- For a posted product, in the seller view, how many total views has it received, and how many of those views resulted in a contact with the seller?
 
 - For a user who has posted a product, how many days have passed since the last interaction (view or message) with that product?
 
