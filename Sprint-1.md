@@ -395,11 +395,20 @@ User is at home with stable internet connection, active transaction under suspic
 
 ### QS 7
 
-| Scenario Name | Simultaneous users during peak hours |
+| Scenario Name | Transaction State Inconsistency Due to Concurrent Confirmation |
 | --- | --- |
 | Quality attributes | Consistency, Data Integrity, Concurrency Control |
 | App status and context | Mariana (seller) and Juan (buyer) are both inside the transaction screen for the same book. The payment receipt has been uploaded and the transaction is marked as “Pending Seller Confirmation" |
 | Changes in the context | At nearly the same time: Juan tries to cancel the transaction and Mariana presses “Confirm Payment.” Both actions are sent to the backend almost simultaneously. |
+| System reaction | The backend enforces transactional consistency using atomic database operations or optimistic locking. Only one state transition is accepted. The second conflicting action is rejected with a clear message explaining the current transaction state. The system ensures that the transaction cannot end up in an inconsistent state (e.g., both “Canceled” and “Confirmed”). |
+
+### QS 8
+
+| Scenario Name | Sensitive Data Exposure Attempt via Screenshot or Screen Recording |
+| --- | --- |
+| Quality attributes | Consistency, Data Integrity, Concurrency Control |
+| App status and context | Mariana is viewing a seller’s bank account information during the payment process. |
+| Changes in the context |The system detects that: The user attempts to take a screenshot or   The device activates screen recording. |
 | System reaction | The backend enforces transactional consistency using atomic database operations or optimistic locking. Only one state transition is accepted. The second conflicting action is rejected with a clear message explaining the current transaction state. The system ensures that the transaction cannot end up in an inconsistent state (e.g., both “Canceled” and “Confirmed”). |
 
 
