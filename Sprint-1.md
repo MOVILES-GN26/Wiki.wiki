@@ -106,8 +106,15 @@ For students in the Universidad de los Andes who need a practical and affordable
 
 # Personas:
 
+- Prospective Personas (2)
 
-# Empathy maps: 
+
+- Analytics Persona
+
+
+
+# Empathy maps (4): 
+
 
 
 # Business questions:
