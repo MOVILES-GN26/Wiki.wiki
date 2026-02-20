@@ -188,7 +188,33 @@ When a buyer sends a purchase request, the system creates a transaction record a
 
 She is at home using mobile data, Normal device performance, Stable internet connection, Payment is completed externally via bank transfer, Delivery is coordinated within campus
 
+2. Functional scenario: Finding a calculator using filters
 
+- Persona action
+
+Daniel, a second semester engineering student, realizes he needs a scientific calculator for his physics course. Instead of searching in WhatsApp groups where posts get lost, he opens AndesHub on his phone. 
+
+He logs in using his Uniandes email. Once inside the app, he goes to the electronics category and filters by major (engeineering) and price range ($50.000 - $150.000). He also adds the keyword "casio calculator" in the search bar.
+
+The app displays the relevant listings sorted by price. Daniel opens one listing priced at $110.000. He reviews the images, reads the description, and checks the seller rating. He sends a message through the in-app chat asking if the calculator is in good condition. The seller confirms.
+
+Daniel taps "Buy", checks the seller’s bank information, and makes the transfer via his banking app. He uploads the payment receipt to AndesHub.
+
+After the seller confirms the payment, they agree to meet at the SD building the next day. Once Daniel receives the calculator, he marks the transaction as completed and leaves a positive review.
+
+- System reaction
+
+The system verifies Daniel's institutional account and grants secure access. It processes his filters and search keywords to retrieve relevant listings indexed by category, subject, and major.
+
+When Daniel initiates the purchase, the system creates a transaction record, displays seller payment details, and enables receipt upload. The receipt is securely stored and the seller is notified.
+
+Once the seller confirms payment, the system updates the status to “Confirmed,” records the selected pickup location (SD building), and allows both users to complete and rate the transaction.
+
+- context
+
+Mid-semester academic requirement, user connected from home with stable internet, payment completed externally via bank transfer, in-person exchange on campus.
+
+* 
 
 # QS quality scenarios
 
