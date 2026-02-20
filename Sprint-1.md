@@ -251,6 +251,8 @@ Casual browsing, User not ready to purchase immediately, Need to compare options
 
 # QS quality scenarios
 
+### QS 1
+
 | Scenario name | Resilient Transaction under Intermittent Connectivity   |
 | --- | --- |
 | Quality attributes | Eventual Connectivity, Data Integrity, Resilience, UX Responsiveness |
@@ -258,7 +260,7 @@ Casual browsing, User not ready to purchase immediately, Need to compare options
 | Changes in the context | Mariana enters an elevator in the ML building or walks into a basement lab. The Wi-Fi signal drops completely and her mobile data is toggled off to save battery. She closes the app accidentally while switching tasks. |
 | System reactionb | The app's local database persists the transaction state and the image file path. Instead of showing a "404 Error" or losing the progress, the app queues the upload. Once a connection is re-established, the system automatically resumes the upload in the background, notifies Mariana via a local push notification that the "Receipt was successfully sent," and ensures the seller receives the notification without Mariana having to re-upload. | 
 
-
+### QS 2
 
 | Scenario name | High Memory Pressure & Resource Constraints|
 | --- | --- |
@@ -266,3 +268,21 @@ Casual browsing, User not ready to purchase immediately, Need to compare options
 | App status and context | The marketplace is under "High Load" (it's the first week of the semester). Santiago is using an older Android device with low available RAM and 5% battery. | 
 | Changes in the context | Santiago tries to open the app while 10 other apps are open in the background. The system is critically low on memory (RAM) and the processor is throttled due to the low battery.  |
 | System reactionb | The app's image loader detects the low-memory state and downsamples the images. The UI remains responsive by utilizing "Lazy Loading" for the list.  | 
+
+### QS 3
+
+| Scenario Name | Network slowness when uploading multiple images |
+| --- | --- |
+| Quality attributes | Performance, eventual connectivity |
+| App status and context | A student wants to publish a product with several photos. The data network is saturated or very slow |
+| Changes in the context | The upload speed drops drastically and the process of uploading images becomes very slow |
+| System reaction | If the upload fails, the app automatically retries and notifies the user if the task cannot be completed |
+
+### QS 4
+
+| Scenario Name | Simultaneous users during peak hours |
+| --- | --- |
+| Quality attributes | Scalability, availability, performance |
+| App status and context | Final exam dates are coming and many students are looking for notes, guides and materials in the app at the same time. The number of simultaneous active users multiples |
+| Changes in the context | The load on the servers and database increases exponentially during a specific time slot |
+| System reaction | Queues or caching mechanisms are implemented to avoid service outages. The application continues to respond in a reasonable time, even if the load is high |
