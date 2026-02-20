@@ -262,6 +262,20 @@ The system triggers a ratings prompt once both parties mark transaction as "Comp
 - Context:
 Post-transaction phase, user is on campus or at home, focus on community trust and long term platform angagement.
 
+**7. Setting an alert for course-specific materials**
+
+-Persona Action:
+Santiago is starting circuit class next semester and knows he needs a specific sensor kit that is currently out of stock in the marketplace. Instead of checking the app every day, he goes to the "Alerts" section and creates a Custom Alert. He inputs the keyword "Sensor Kit," selects the category "Engineering Supplies," and sets a maximum price.
+
+Two weeks later, while Santiago is in class, he receives a real-time push notification: "A new Sensor Kit has just been posted by a student in the ML building!" He immediately taps the notification, views the product, and messages the seller before anyone else can buy it.
+
+- System Reaction:
+
+The system stores Santiago's search criteria as a "Pending Requirement" in the database. Every time a new product is published, the system's matching engine runs a check against active alerts. When a match is found (keyword + category), the system triggers a high-priority push notification to Santiago's device. The system also tracks that this specific "match" led to a successful click, contributing to the platform's engagement metrics.
+
+Context:
+Pre-semester preparation, high-competition for specific items, user is mobile and relies on background notifications to save time.
+
 
 
 
