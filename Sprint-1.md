@@ -380,3 +380,15 @@ User is at home with stable internet connection, post-publication correction nee
 | App status and context | A visually impaired student uses the app the device’s screen reader enabled |
 | Changes in the context | The student navigates using voice commands and gestures instead of visual interaction. |
 | System reaction | All buttons and images include accessibility labels and alternative text. The app supports full navigation through screen reader compatibility without loss of functionality. |
+
+### QS 7
+
+| Scenario Name | Simultaneous users during peak hours |
+| --- | --- |
+| Quality attributes | Consistency, Data Integrity, Concurrency Control |
+| App status and context | Mariana (seller) and Juan (buyer) are both inside the transaction screen for the same book. The payment receipt has been uploaded and the transaction is marked as “Pending Seller Confirmation" |
+| Changes in the context | At nearly the same time: Juan tries to cancel the transaction and Mariana presses “Confirm Payment.”
+Both actions are sent to the backend almost simultaneously. |
+| System reaction | The backend enforces transactional consistency using atomic database operations or optimistic locking. Only one state transition is accepted. The second conflicting action is rejected with a clear message explaining the current transaction state. The system ensures that the transaction cannot end up in an inconsistent state (e.g., both “Canceled” and “Confirmed”). |
+
+
