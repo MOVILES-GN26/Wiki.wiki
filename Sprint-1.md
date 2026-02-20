@@ -128,6 +128,8 @@ For students in the Universidad de los Andes who need a practical and affordable
 
 - What is the average latency (in milliseconds) for the receipt-based verification system to confirm a successful image upload?
 
+- In which screen of the purchase flow (product detail, receipt upload, confirmation) do crashes occur most frequently, and what is the crash rate per session?
+
 **Type 2:** 
 
 - What are the most searched categories?
