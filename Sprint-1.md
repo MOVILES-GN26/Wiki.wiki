@@ -242,6 +242,7 @@ First-time user, Account creation required, Verification through institutional e
 Laura is looking for a used engineering book. She opens a listing that looks interesting but decides not to buy it yet. Instead, she taps the heart icon to add the product to her favorites. Later that evening, she opens the favorites section to quickly find the item again and compares it with other saved products before deciding which one to buy.
 
 - System Reaction:
+
 The system registers Laura’s action and saves the product to her favorites list. It updates the heart icon to reflect the saved state and ensures the item appears in the favorites section. When Laura revisits the app, the system retrieves and displays all her saved products for easy access.
 
 - Context:
