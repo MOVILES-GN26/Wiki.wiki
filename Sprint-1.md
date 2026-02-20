@@ -224,23 +224,28 @@ Mid-semester academic requirement, user connected from home with stable internet
 **4. Functional scenario: Registering an account with a Uniandes email**
 
 - Persona Action:
+
 David downloads the marketplace app. When he opens it for the first time, he chooses to create a new account. He enters his institutional email address from Universidad de los Andes. The app asks him to verify his email, so Santiago checks his inbox and clicks on the verification link. Once verified, he completes his profile by adding his faculty and semester, and then lands on the home screen.
 
 - System Reaction:
+
 The system validates that the email domain belongs to Uniandes and creates a pending account. It sends a verification email and waits for confirmation. After Santiago clicks the link, the system activates the account, stores his profile information, and grants access to the marketplace features.
 
 - Context:
+
 First-time user, Account creation required, Verification through institutional email, User connected via mobile data or campus Wi-Fi
 
-2. Functional scenario: Adding a product to favorites to buy later
+**5. Functional scenario: Adding a product to favorites**
 
 - Persona Action:
+
 Laura is looking for a used engineering book. She opens a listing that looks interesting but decides not to buy it yet. Instead, she taps the heart icon to add the product to her favorites. Later that evening, she opens the favorites section to quickly find the item again and compares it with other saved products before deciding which one to buy.
 
 - System Reaction:
 The system registers Laura’s action and saves the product to her favorites list. It updates the heart icon to reflect the saved state and ensures the item appears in the favorites section. When Laura revisits the app, the system retrieves and displays all her saved products for easy access.
 
 - Context:
+
 Casual browsing, User not ready to purchase immediately, Need to compare options, Short interaction during free time 
 
 # QS quality scenarios
