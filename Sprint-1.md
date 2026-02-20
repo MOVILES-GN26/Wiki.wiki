@@ -111,6 +111,8 @@ For students in the Universidad de los Andes who need a practical and affordable
 
 - Analytics Persona
 
+![Analytics Persona](https://github.com/MOVILES-GN26/Wiki/blob/main/s1-analytics-persona/Analytics%20Persona.drawio.png)
+
 
 
 # Empathy maps (4): 
