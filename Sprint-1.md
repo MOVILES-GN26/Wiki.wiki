@@ -411,4 +411,12 @@ User is at home with stable internet connection, active transaction under suspic
 | Changes in the context |The system detects that: The user attempts to take a screenshot or   The device activates screen recording. |
 | System reaction | The app masks sensitive financial information when screen recording is detected (if supported by OS capabilities) or displays a warning notification reminding users not to share sensitive data. Additionally, sensitive data is never stored in plaintext locally and is cleared from memory after the transaction is completed. |
 
+### QS 9
+
+| Scenario Name | Low Battery During Receipt Upload |
+| --- | --- |
+| Quality attributes |Resilience, Data Integrity |
+| App status and context | An user is in the middle of uploading a payment receipt and the device battery is critically low (under 5%)|
+| Changes in the context | The phone shuts down unexpectedly before the upload completes |
+| System reaction | The app had already saved the receipt locally before attempting the upload. Once the device is recharged and the user reopens the app, the system detects the incomplete upload and prompts the user to resume it without having to select the image again |
 
