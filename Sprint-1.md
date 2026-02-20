@@ -250,7 +250,7 @@ The system registers Laura’s action and saves the product to her favorites lis
 Casual browsing, User not ready to purchase immediately, Need to compare options, Short interaction during free time 
 
 
-**Rating a transaction and building reputation**
+**6. Rating a transaction and building reputation**
 
 - Persona Action:
 
@@ -261,6 +261,9 @@ The system triggers a ratings prompt once both parties mark transaction as "Comp
 
 - Context:
 Post-transaction phase, user is on campus or at home, focus on community trust and long term platform angagement.
+
+
+
 
 # QS quality scenarios
 
