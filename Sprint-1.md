@@ -167,18 +167,18 @@ She is at home using mobile data, Normal device performance, Stable internet con
 
 # QS quality scenarios
 
-| Scenario name |   |
+| Scenario name | Resilient Transaction under Intermittent Connectivity   |
 | - | - |
-| Quality attributes | |
-| App status and context | | 
-| Changes in the context |  |
-| System reactionb | | 
+| Quality attributes | Eventual Connectivity, Data Integrity, Resilience, UX Responsiveness |
+| App status and context | Mariana is in the "Purchasing Flow." she has just uploaded the payment receipt for the Italian book. The app is in the "Uploading/Processing" state. | 
+| Changes in the context | Mariana enters an elevator in the ML building or walks into a basement lab. The Wi-Fi signal drops completely and her mobile data is toggled off to save battery. She closes the app accidentally while switching tasks. |
+| System reactionb | The app's local database persists the transaction state and the image file path. Instead of showing a "404 Error" or losing the progress, the app queues the upload. Once a connection is re-established, the system automatically resumes the upload in the background, notifies Mariana via a local push notification that the "Receipt was successfully sent," and ensures the seller receives the notification without Mariana having to re-upload. | 
 
 
 
-| Scenario name |  |
+| Scenario name | High Memory Pressure & Resource Constraints|
 | - | - |
-| Quality attributes | |
-| App status and context | | 
-| Changes in the context |  |
-| System reactionb | | 
+| Quality attributes | Performance, Scalability, GUI Responsiveness, Reliability |
+| App status and context | The marketplace is under "High Load" (it's the first week of the semester). Santiago is using an older Android device with low available RAM and 5% battery. | 
+| Changes in the context | Santiago tries to open the app while 10 other apps are open in the background. The system is critically low on memory (RAM) and the processor is throttled due to the low battery.  |
+| System reactionb | The app's image loader detects the low-memory state and downsamples the images. The UI remains responsive by utilizing "Lazy Loading" for the list. If the OS tries to kill the process, the app saves the "Search State" (filters and keywords) so that when Santiago re-opens it, he is exactly where he left off instead of the Splash Screen. The app also disables heavy animations to conserve the remaining 5% battery. | 
