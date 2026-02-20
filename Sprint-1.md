@@ -249,7 +249,21 @@ The system registers Laura’s action and saves the product to her favorites lis
 
 Casual browsing, User not ready to purchase immediately, Need to compare options, Short interaction during free time 
 
+
+**Rating a transaction and building reputation**
+
+- Persona Action:
+
+After a meeting Daniel at the SD building and receiving the calculator, Mariana receives a notification from the app asking her to rate the experience. She opens the notification, selects a 5-star rating, and writes a brief comment: "The calculator is in perfect condition and Daniel was very punctual". She submits the review. Later, Daniel visits his own profile and sees his "Community Trust" score has increased, making his other active listings more attractive to potential buyers.
+
+- System Reaction:
+The system triggers a ratings prompt once both parties mark transaction as "Completed". It captures the numerical rating and text, links them to Daniel's verified profile, and recalculares his average rating in real-time. The system then updates the public view of Daniel's profile and his active listings to display his improved reputation badge, ensuring this data is visible to any student browsing his products.
+
+- Context:
+Post-transaction phase, user is on campus or at home, focus on community trust and long term platform angagement.
+
 # QS quality scenarios
+
 
 ### QS 1
 
