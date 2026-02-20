@@ -188,7 +188,7 @@ When a buyer sends a purchase request, the system creates a transaction record a
 
 She is at home using mobile data, Normal device performance, Stable internet connection, Payment is completed externally via bank transfer, Delivery is coordinated within campus
 
-2. Functional scenario: Finding a calculator using filters
+**3. Functional scenario: Finding a calculator using filters**
 
 - Persona action
 
