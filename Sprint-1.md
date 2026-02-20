@@ -323,7 +323,7 @@ The system validates the updated data, updates the record in the database, and r
 
 User is at home with stable internet connection, post-publication correction needed, no active purchase process linked to the listing.
 
-****9. Functional Scenario: Rejecting an inavlid payment receipt****
+****10. Functional Scenario: Rejecting an inavlid payment receipt****
 -  Persona Action:
 
 Ricardo posted a lab coat in good condition and received a purchase request from an unknown buyer. The buyer claims to have made the transfer and uploads a receipt. Ricardo reviews the image carefully but notices the receipt looks edited, the amount and the recepient seem inconsistent with a real bank transfer. He checks his bank account and confirms that no money has arrived. He taps "Reject Receipt," selects the reason "Payment not received," and adds a comment explaining the inconsistency. He also taps "Report User" to flag the buyer's account for suspicious behavior.
