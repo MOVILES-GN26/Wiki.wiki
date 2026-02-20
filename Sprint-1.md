@@ -280,7 +280,33 @@ The system stores Santiago's search criteria as a "Pending Requirement" in the d
 
 Pre-semester preparation, high-competition for specific items, user is mobile and relies on background notifications to save time.
 
+****8. Functional Scenario: Logging in using NFC authentication****
 
+- Persona Action:
+
+Camila, a fourth-semester Law student, is on campus between classes and wants to quickly check if someone responded to her listing for a Constitutional Law textbook. Instead of typing her email and password, she chooses the “Login with Student ID (NFC)” option on the home screen.
+
+The app prompts her to tap her Uniandes student ID card on the back of her phone. Camila places her student card near her device. After a brief vibration indicating successful reading, she sees a loading screen for a few seconds.
+
+The app asks her to confirm her identity using biometric authentication (face ID). Once verified, she is redirected directly to the home screen, already logged in.
+
+She immediately sees a notification that a buyer has sent her a message.
+
+- System Reaction:
+
+When Camila selects “Login with Student ID (NFC),” the system activates the device’s NFC reader and waits for a valid card signal.
+
+Upon detecting the Uniandes student ID, the system reads the encrypted identifier embedded in the card. It validates the card’s unique ID against the university’s authorized user database.
+
+If the card ID matches a registered account, the system generates a secure authentication token and triggers secondary biometric verification for added security.
+
+After successful biometric confirmation, the system creates a session, logs the authentication method (NFC login), and grants access to the user’s personalized dashboard.
+
+If the card is not recognized or the authentication fails, the system displays an error message and suggests alternative login methods (email verification).
+
+- Context:
+
+User is on campus, quick access needed between classes, stable device performance, NFC-compatible smartphone, secure authentication required for exclusive access to the platform.
 
 
 # QS quality scenarios
