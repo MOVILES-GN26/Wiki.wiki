@@ -409,6 +409,6 @@ User is at home with stable internet connection, active transaction under suspic
 | Quality attributes | Consistency, Data Integrity, Concurrency Control |
 | App status and context | Mariana is viewing a seller’s bank account information during the payment process. |
 | Changes in the context |The system detects that: The user attempts to take a screenshot or   The device activates screen recording. |
-| System reaction | The backend enforces transactional consistency using atomic database operations or optimistic locking. Only one state transition is accepted. The second conflicting action is rejected with a clear message explaining the current transaction state. The system ensures that the transaction cannot end up in an inconsistent state (e.g., both “Canceled” and “Confirmed”). |
+| System reaction | The app masks sensitive financial information when screen recording is detected (if supported by OS capabilities) or displays a warning notification reminding users not to share sensitive data. Additionally, sensitive data is never stored in plaintext locally and is cleared from memory after the transaction is completed. |
 
 
