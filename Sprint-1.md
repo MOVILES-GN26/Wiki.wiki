@@ -124,6 +124,10 @@ For students in the Universidad de los Andes who need a practical and affordable
 ![Empathy Map for Student trying to buy a Valentine's day gift](https://github.com/MOVILES-GN26/Wiki/blob/main/s1-empathy-maps/empathy-map-valentine-gifts.png)
 
 
+<img width="741" height="876" alt="image" src="https://github.com/user-attachments/assets/abb03275-6333-4fb3-98a5-9c6c6f6e3ce7" />
+
+
+
 
 # Business questions:
 
