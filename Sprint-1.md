@@ -128,7 +128,7 @@ For students in the Universidad de los Andes who need a practical and affordable
 
 ![Empathy Map of an engineering student with a small side business selling technology products](https://github.com/user-attachments/assets/7b1167c0-4280-4342-a3f3-911871a800a9)
 
-
+![mapa empatía](https://github.com/user-attachments/assets/25218931-8dbd-464a-92ed-433b990967a1)
 
 
 # Business questions:
