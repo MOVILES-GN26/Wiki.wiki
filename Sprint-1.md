@@ -422,3 +422,12 @@ User is at home with stable internet connection, active transaction under suspic
 | Changes in the context | The phone shuts down unexpectedly before the upload completes |
 | System reaction | The app had already saved the receipt locally before attempting the upload. Once the device is recharged and the user reopens the app, the system detects the incomplete upload and prompts the user to resume it without having to select the image again |
 
+### QS 10
+
+| Scenario Name | Unsupported File Format Receipt Upload |
+| --- | --- |
+| Quality attributes | Usability, Resilience |
+| App status and context | A buyer is in the payment flow and needs to upload his payment receipt to confirm the transaction.|
+| Changes in the context |He tries to upload a doc file instead of an image as his payment receipt. |
+| System reaction | The app detects the incompatible format before attempting the upload and immediately displays a clear error message specifying the accepted formats. The transaction remains open and the buyer is asked to select a valid file without losing any progress in the purchase flow. |
+
