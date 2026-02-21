@@ -172,6 +172,11 @@ For students in the Universidad de los Andes who need a practical and affordable
 
 # VD Map
 
+![VD MAP](https://github.com/user-attachments/assets/6d156a01-3e7d-4955-b24b-3a9ca15fdec6)
+
+
+
+
 # Functional scenarios
 
 **1. Functional scenario: Buying a second-hand Italian textbook**
