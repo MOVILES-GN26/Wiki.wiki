@@ -109,6 +109,7 @@ For students in the Universidad de los Andes who need a practical and affordable
 # Personas:
 
 - Prospective Personas (2)
+![Persona 1](https://github.com/user-attachments/assets/baccf51b-0efa-4df3-acba-453d84dc1e17)
 
 
 - Analytics Persona
