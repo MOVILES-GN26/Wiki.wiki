@@ -113,6 +113,8 @@ For students in the Universidad de los Andes who need a practical and affordable
 
 ![Persona 2](https://github.com/user-attachments/assets/72848e85-32fd-49a6-8a8c-ba36e18a75d6)
 
+![Persona 3](<img width="1300" height="1000" alt="Empathy map Template_2026-02-04_05-17-54" src="https://github.com/user-attachments/assets/40e05599-fea0-4f3e-b5d2-aa6e604f5a41" />)
+
 
 - ## Analytics Persona
 
