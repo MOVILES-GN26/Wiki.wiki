@@ -141,13 +141,13 @@ For students in the Universidad de los Andes who need a practical and affordable
 
 **Type 2:** 
 
-- What are the most searched categories?
+- Which categories are currently trending based on recent searches?
 
 - For a posted product, in the seller view, how many total views has it received, and how many of those views resulted in a contact with the seller?
 
 - For a user who has posted a product, how many days have passed since the last interaction (view or message) with that product?
 
-- Which filters (price, condition, faculty, product type) are used most frequently by users?
+- How many users have saved one of your posted products as a favorite?
 
 **Type 3:** 
 
