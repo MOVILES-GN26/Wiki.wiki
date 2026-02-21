@@ -113,7 +113,6 @@ For students in the Universidad de los Andes who need a practical and affordable
 
 ![Persona 2](https://github.com/user-attachments/assets/72848e85-32fd-49a6-8a8c-ba36e18a75d6)
 
-![Persona 3](<img width="1300" height="1000" alt="Empathy map Template_2026-02-04_05-17-54" src="https://github.com/user-attachments/assets/40e05599-fea0-4f3e-b5d2-aa6e604f5a41" />)
 
 
 - ## Analytics Persona
@@ -131,6 +130,8 @@ For students in the Universidad de los Andes who need a practical and affordable
 ![Empathy Map of an engineering student with a small side business selling technology products](https://github.com/user-attachments/assets/7b1167c0-4280-4342-a3f3-911871a800a9)
 
 ![mapa empatía](https://github.com/user-attachments/assets/25218931-8dbd-464a-92ed-433b990967a1)
+
+<img width="1300" height="1000" alt="Empathy map Template_2026-02-04_05-17-54" src="https://github.com/user-attachments/assets/40e05599-fea0-4f3e-b5d2-aa6e604f5a41" />
 
 
 # Business questions:
