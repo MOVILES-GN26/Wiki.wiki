@@ -446,3 +446,6 @@ User is at home with stable internet connection, active transaction under suspic
 | Changes in the context |He tries to upload a doc file instead of an image as his payment receipt. |
 | System reaction | The app detects the incompatible format before attempting the upload and immediately displays a clear error message specifying the accepted formats. The transaction remains open and the buyer is asked to select a valid file without losing any progress in the purchase flow. |
 
+#Ethics video
+
+https://youtu.be/0mR91S4HwNU?si=EHV4-IUSGVQpWHs0
