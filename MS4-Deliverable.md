@@ -43,7 +43,7 @@ Our marketplace app provides a secure, exclusive ecosystem designed specifically
 
 - For a user who has posted a product, how many days have passed since the last interaction (view or message) with that product?
 
-- Which filters (price, condition, faculty, product type) are used most frequently by users?
+- How many users have saved one of your posted products as a favorite?
 
 **Type 3:** 
 
