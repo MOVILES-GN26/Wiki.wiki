@@ -269,7 +269,7 @@ The system registers Laura’s action and saves the product to her favorites lis
 Casual browsing, User not ready to purchase immediately, Need to compare options, Short interaction during free time 
 
 
-**6. Rating a transaction and building reputation**
+**6. Rating a transaction and building reputation** (Sofia)
 
 - Persona Action:
 
@@ -283,7 +283,7 @@ The system triggers a ratings prompt once both parties mark transaction as "Comp
 
 Post-transaction phase, user is on campus or at home, focus on community trust and long term platform angagement.
 
-**7. Setting an alert for course-specific materials**
+**7. Setting an alert for course-specific materials** (Sofia)
 
 - Persona Action:
 
@@ -356,7 +356,7 @@ User is at home with stable internet connection, active transaction under suspic
 # QS quality scenarios
 
 
-### QS 1
+### QS 1 (Sofia)
 
 | Scenario name | Resilient Transaction under Intermittent Connectivity   |
 | --- | --- |
@@ -365,7 +365,7 @@ User is at home with stable internet connection, active transaction under suspic
 | Changes in the context | Mariana enters an elevator in the ML building or walks into a basement lab. The Wi-Fi signal drops completely and her mobile data is toggled off to save battery. She closes the app accidentally while switching tasks. |
 | System reactionb | The app's local database persists the transaction state and the image file path. Instead of showing a "404 Error" or losing the progress, the app queues the upload. Once a connection is re-established, the system automatically resumes the upload in the background, notifies Mariana via a local push notification that the "Receipt was successfully sent," and ensures the seller receives the notification without Mariana having to re-upload. | 
 
-### QS 2
+### QS 2 (Sofia)
 
 | Scenario name | High Memory Pressure & Resource Constraints|
 | --- | --- |
