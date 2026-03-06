@@ -26,3 +26,22 @@ By combining smart features and context-aware services, the platform improves bo
 * **Academic Context Awareness:** Because listings can be tagged by course, the platform adapts to the academic context of students. For example, students searching for materials related to a specific course will automatically see relevant textbooks or equipment.
 
 # 2. Design in 2*(5) implemented views
+
+## Typography
+
+### Font Families
+
+For this project we went with Plus Jakarta Sans as our main font and Inter as a secondary one. We picked Plus Jakarta Sans because it has a clean, modern look that feels approachable, something that fits well with a student marketplace where trust and simplicity matter. Inter works great alongside it for smaller UI elements like prices, labels, and inputs, since it was built with screens in mind and stays readable even at small sizes. Both are open source fonts, so there are no licensing issues and they render consistently across devices.
+
+| Role | Family | Size / Line Height | Weight |
+|------|--------|--------------------|--------|
+| Display Large | Plus Jakarta Sans | 36 / 44 | ExtraBold |
+| Display Medium | Plus Jakarta Sans | 30 / 38 | Bold |
+| Headline | Plus Jakarta Sans | 28 / 36 | Bold |
+| Title Large | Plus Jakarta Sans | 22 / 28 | Bold |
+| Title Medium | Inter | 18 / 24 | Semi Bold |
+| Title Small | Inter | 16 / 22 | Medium |
+| Body Large | Inter | 16 / 24 | Regular |
+| Body Medium | Inter | 14 / 20 | Regular |
+| Label | Inter | 12 / 16 | Medium |
+| Caption | Inter | 10 / 14 | Regular |
