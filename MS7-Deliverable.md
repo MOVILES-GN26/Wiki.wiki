@@ -23,4 +23,6 @@ By combining smart features and context-aware services, the platform improves bo
 
 * **NFC Student ID Authentication:** Users can log in by tapping their Uniandes student ID card using NFC technology. This feature simplifies authentication while ensuring that only verified university students can access the platform.
 
+* **Academic Context Awareness:** Because listings can be tagged by course, the platform adapts to the academic context of students. For example, students searching for materials related to a specific course will automatically see relevant textbooks or equipment.
+
 # 2. Design in 2*(5) implemented views
