@@ -12,10 +12,14 @@ By combining smart features and context-aware services, the platform improves bo
 
 * **University-Verified Access:** The platform requires users to register using their Uniandes email, ensuring that only verified students can access the marketplace. This increases trust between buyers and sellers and reduces the risk of scams within the platform.
 
+* **Smart Product Visibility:** Listings remain active until they are sold, ensuring consistent visibility. This increases the probability of successful transactions compared to social media posts that quickly disappear in message feeds.
+
+* **Trending Items Detection:** The platform can highlight popular or frequently searched items among students, helping buyers discover useful products and helping sellers gain visibility.
 
 
 
-## How do the CAS features help me to generate value?
+
+## CAS (Context-Aware System) Features & Their Value Contribution
 
 * **NFC Student ID Authentication:** Users can log in by tapping their Uniandes student ID card using NFC technology. This feature simplifies authentication while ensuring that only verified university students can access the platform.
 
