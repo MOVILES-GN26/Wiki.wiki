@@ -3,4 +3,3 @@
 - [[MS3 Deliverable]]
 - [[MS4 Deliverable]]
 - [[Sprint 1]]
-- [[MS7 Deriverable]]
