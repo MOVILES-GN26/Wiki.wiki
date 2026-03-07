@@ -123,5 +123,21 @@ Muted Olive (#878563)
 This color is used for subtitles, labels, and secondary information in the interface. It creates visual hierarchy by distinguishing supporting text from primary content while maintaining readability and visual harmony with the rest of the color palette.
 
 ## Images and illustrtatios
+mages and Illustrations
 
-<img width="844" height="640" alt="image" src="https://github.com/user-attachments/assets/59ea105e-2482-4ddb-9d15-e10c009ff96e" />
+Images and illustrations are used throughout the application to improve visual communication, increase trust between users, and make the platform more engaging.
+
+Onboarding Illustrations
+
+Custom illustrations are used in the onboarding screens to introduce users to the platform when they first open the application. These illustrations visually communicate the main purpose of the platform and highlight its key features.
+
+The illustrations represent concepts such as the student community, secure transactions, and peer-to-peer exchange between students. By presenting these ideas visually, users can quickly understand how the platform works before they begin interacting with the marketplace.
+
+The illustration style follows a clean and friendly aesthetic with soft colors that align with the application's overall color palette, creating a welcoming first impression for new users.
+
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/59ea105e-2482-4ddb-9d15-e10c009ff96e" />
+
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/51229f53-9640-48ed-9fd4-e8ead4e928ab" />
+
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/65d6282d-d372-4a22-9eb9-dc88b3aa73f5" />
+
