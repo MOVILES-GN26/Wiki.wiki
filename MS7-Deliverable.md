@@ -180,3 +180,10 @@ The platform also allows users to upload images as proof of payment when complet
 These images act as verification evidence for the transaction and help ensure transparency between users. By allowing users to upload payment proof, the system supports a safer exchange process and reduces potential disputes between buyers and sellers.
 
 The uploaded image is attached to the transaction and can be reviewed by the seller before confirming the payment.
+
+## UI Prototype
+
+## Navigational patterns
+
+- Bottom Navigation Bar
+
