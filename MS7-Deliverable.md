@@ -121,3 +121,7 @@ This color is used for secondary interface elements such as search bars, filters
 Muted Olive (#878563)
 
 This color is used for subtitles, labels, and secondary information in the interface. It creates visual hierarchy by distinguishing supporting text from primary content while maintaining readability and visual harmony with the rest of the color palette.
+
+## Images and illustrtatios
+
+<img width="844" height="640" alt="image" src="https://github.com/user-attachments/assets/59ea105e-2482-4ddb-9d15-e10c009ff96e" />
