@@ -187,3 +187,4 @@ The uploaded image is attached to the transaction and can be reviewed by the sel
 
 - Bottom Navigation Bar
 
+![Navigation diagram](https://github.com/user-attachments/assets/8378c755-9d2f-4ea3-847d-e963ea43a8dc)
