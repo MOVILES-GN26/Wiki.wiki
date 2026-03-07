@@ -94,5 +94,30 @@ Icons used across the app for general navigation and actions
 ![general3](https://github.com/user-attachments/assets/e2046191-4c75-4fd5-bf6d-cf9f134fee74)
 ![general4](https://github.com/user-attachments/assets/fc2a431c-9e56-4b61-a00b-0fdbbd62f272)
 
+## Colors
+
+### Primary Color
+
+Yellow (#F0D442)
+
+This color is used for primary actions such as Search, Publish, and Approve Payment. As the main call-to-action color, it helps users quickly identify the most important interactive elements in the interface. The yellow tone creates strong visual emphasis and improves action visibility while also giving the platform a friendly and energetic feel
+### Secondary color
+
+### Background Color
+
+Soft Cream (#FCFAF7)
+
+This color is used as the main background of the application. The soft cream tone creates a clean and minimal visual environment that allows users to focus on browsing items without visual distractions. It also contributes to a warm and welcoming interface.
 
 
+### Secondary Interface Color
+
+Light Neutral (#F2F2E8)
+
+This color is used for secondary interface elements such as search bars, filters, and input fields. It helps visually separate interactive components from the main background while maintaining a consistent and soft design style throughout the application.
+
+### Secondary Text Color
+
+Muted Olive (#878563)
+
+This color is used for subtitles, labels, and secondary information in the interface. It creates visual hierarchy by distinguishing supporting text from primary content while maintaining readability and visual harmony with the rest of the color palette.
