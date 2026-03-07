@@ -163,3 +163,11 @@ Product images are presented in card-style layouts to maintain visual consistenc
 Profile images represent each user within the platform and help create a sense of identity and trust within the student community.
 
 Users can upload their own profile picture, which is displayed in their personal profile and associated with their listings and interactions. This helps make transactions feel more personal and reinforces the idea that users are interacting with verified members of the university community.
+
+### System Feedback Illustrations
+
+Some illustrations are used to visually communicate important system states. For example, the payment confirmation screen includes a large checkmark illustration to indicate that a transaction has been successfully completed.
+
+Using visual feedback elements like this helps users quickly understand the outcome of their actions and provides reassurance that the process was successful.
+
+<img width="760" height="372" alt="image" src="https://github.com/user-attachments/assets/2763fdd7-d0d9-434e-97ae-7780fc04ccd6" />
