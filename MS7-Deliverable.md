@@ -123,11 +123,11 @@ Muted Olive (#878563)
 This color is used for subtitles, labels, and secondary information in the interface. It creates visual hierarchy by distinguishing supporting text from primary content while maintaining readability and visual harmony with the rest of the color palette.
 
 ## Images and illustrtatios
-mages and Illustrations
+### Images and Illustrations
 
 Images and illustrations are used throughout the application to improve visual communication, increase trust between users, and make the platform more engaging.
 
-Onboarding Illustrations
+### Onboarding Illustrations
 
 Custom illustrations are used in the onboarding screens to introduce users to the platform when they first open the application. These illustrations visually communicate the main purpose of the platform and highlight its key features.
 
@@ -141,3 +141,16 @@ The illustration style follows a clean and friendly aesthetic with soft colors t
 
 <img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/65d6282d-d372-4a22-9eb9-dc88b3aa73f5" />
 
+### Product Images
+
+Product images are displayed in listings across the catalog and favorites sections. These images are uploaded directly by sellers when creating a new listing.
+
+Allowing sellers to upload product photos helps buyers quickly understand what is being offered and evaluate the condition of the item before contacting the seller. This visual information improves browsing efficiency and increases trust in the marketplace.
+
+Product images are presented in card-style layouts to maintain visual consistency and allow users to easily compare multiple items.
+
+### Profile Images
+
+Profile images represent each user within the platform and help create a sense of identity and trust within the student community.
+
+Users can upload their own profile picture, which is displayed in their personal profile and associated with their listings and interactions. This helps make transactions feel more personal and reinforces the idea that users are interacting with verified members of the university community.
