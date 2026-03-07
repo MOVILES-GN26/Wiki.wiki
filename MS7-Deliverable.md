@@ -63,5 +63,24 @@ We chose this style because line icons feel light and modern on light background
 
 Icons used in the main navigation bar, always visible at the bottom of the screen.
 
-<img width="525" height="103" alt="image" src="https://github.com/user-attachments/assets/906b096b-681d-4ac9-a95c-3bb1fb5707f8" />
+![Bottom icons](https://github.com/user-attachments/assets/906b096b-681d-4ac9-a95c-3bb1fb5707f8)
+
+**Categories**
+
+Icons used to represent each product/service category in the catalog.
+
+![Categories](https://github.com/user-attachments/assets/8219c22a-7505-4b7b-a12e-bb4794cf88ce)
+
+**Profile**
+
+Icons used to display user information.
+
+![Profile](https://github.com/user-attachments/assets/dafd3652-9c66-429d-be79-141941f9dc7e)
+
+**Settings**
+
+Icons used in the settings menu.
+
+![Settings Icons](https://github.com/user-attachments/assets/345f2cb3-6200-4f80-b459-53dece4b3277)
+
 
