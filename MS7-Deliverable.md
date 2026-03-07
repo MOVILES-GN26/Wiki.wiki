@@ -185,28 +185,33 @@ The uploaded image is attached to the transaction and can be reviewed by the sel
 
 ## Navigational patterns
 
-We used the bottom navigation bar as main navigational pattern. The use of this pattern is justified by the 5 options present in the navigation bar and the high frequency we expect for our users to change between these tabs.
+## Navigational patterns 
+
+We used the bottom navigation bar as the main navigational pattern. The use of this pattern is justified by the 5 options present in the navigation bar and the high frequency we expect for our users to change between these tabs. From a UI/UX perspective, bottom navigation is recommended for mobile applications when there are between three and five primary destinations that users need to access frequently. Placing these options at the bottom also improves reachability on mobile devices, since they are easier to access with the thumb during one-handed use. Additionally, this pattern allows users to quickly switch contexts without losing their current navigation state in each section, which improves usability and reduces friction when exploring products.
 
 ### Gateway
-As soon as the user opens the app, the system checks if the user has used it before:
-- If not, the app shows an onboarding and then register screen
-- If yes but the sesion has expired, the app take the user to the login screen
-- if the sesion is active, or the user completed whatever of the previous steps, the app take the user to the home screen.
+As soon as the user opens the app, the system checks if the user has used it before. This gateway flow helps reduce unnecessary steps and ensures that users are always directed to the most relevant screen according to their session state. Handling this logic early in the navigation also avoids confusing transitions and keeps the entry experience consistent.
+
+- If not, the app shows an onboarding and then register screen. The onboarding helps first-time users understand the main value of the app before creating an account.
+- If yes but the sesion has expired, the app take the user to the login screen. This maintains security while still keeping the flow predictable.
+- If the sesion is active, or the user completed whatever of the previous steps, the app take the user to the home screen, minimizing friction and allowing returning users to immediately access the main content.
 
 ### Home
-It is the most strategic screen, allowing user to quickly see the newest post and showing him useful shortcuts like categories or the search bar.
+It is the most strategic screen, allowing the user to quickly see the newest posts and showing useful shortcuts like categories or the search bar. From a navigation perspective, the home screen acts as a discovery hub where users can start different actions without needing to navigate deeply into the app. By prioritizing recent products and quick access tools such as search or categories, the interface reduces the number of interactions required to find relevant items and supports exploratory browsing.
 
 ### Catalog
-The most important screen which shows all available products, giving the possibility to order by price and filter by condition or category. Each element provides the most important information of the product and take the user to the product detail screen if clicked, when the user can see all the details, if purchased, he is taked to complete payment screen, if paid, it is taked to order succesful screen.
+This is the main browsing screen which shows all available products. It provides the possibility to order by price and filter by condition or category, which helps users progressively narrow down large product lists. From a UX standpoint, filtering and sorting are essential when dealing with catalogs because they reduce cognitive load and allow users to quickly focus on relevant items.
+
+Each element displays the most important information about the product (such as title, price, and condition) so users can scan the list efficiently. When clicked, the user is taken to the product detail screen where all the information is shown. From there, if the user decides to purchase the product, the navigation continues to the complete payment screen. Once the payment is confirmed, the user is taken to the order successful screen, providing clear feedback that the transaction was completed.
 
 ### Post
-It is the screen that allows to fill all the fields of a poduct and then publish it
+This screen allows users to fill all the fields required to create a product listing and then publish it. The interface focuses on a simple form-based flow where the user can provide the necessary information step by step. Keeping the posting flow isolated in its own tab makes it easier to access frequently for sellers and avoids mixing creation actions with browsing actions, which improves clarity in the overall navigation structure.
 
 ### Favorites
-This screen reuses some components of the catalog view, but only taking into account products that the user has marked as favorites, if clicked, the user is taked to the product detail screen.
+This screen reuses several components of the catalog view, but only shows products that the user has marked as favorites. Reusing the same visual structure helps maintain consistency in the interface and reduces the learning curve, since users already understand how product cards behave. If a product is clicked, the user is taken to the product detail screen, allowing them to quickly revisit saved items and potentially complete a purchase later.
 
 ### Profile
-The user can see and edit some personal data as well as see his posted products, it has a logout button that takes the user to the login screen
+In this screen, the user can see and edit personal data as well as view the products they have posted. Grouping account-related actions in a dedicated section follows common mobile navigation conventions and helps users easily find settings and personal information. It also contains a logout button that takes the user to the login screen, providing a clear and expected exit point from the authenticated session
 
 Navigation diagram:
 ![Navigation diagram](https://github.com/user-attachments/assets/8378c755-9d2f-4ea3-847d-e963ea43a8dc)
