@@ -181,9 +181,6 @@ These images act as verification evidence for the transaction and help ensure tr
 
 The uploaded image is attached to the transaction and can be reviewed by the seller before confirming the payment.
 
-## UI Prototype
-
-
 ## Navigational patterns 
 
 We used the bottom navigation bar as the main navigational pattern. The use of this pattern is justified by the 5 options present in the navigation bar and the high frequency we expect for our users to change between these tabs. From a UI/UX perspective, bottom navigation is recommended for mobile applications when there are between three and five primary destinations that users need to access frequently. Placing these options at the bottom also improves reachability on mobile devices, since they are easier to access with the thumb during one-handed use. Additionally, this pattern allows users to quickly switch contexts without losing their current navigation state in each section, which improves usability and reduces friction when exploring products.
@@ -216,4 +213,21 @@ Navigation diagram:
 ![Navigation diagram](https://github.com/user-attachments/assets/8378c755-9d2f-4ea3-847d-e963ea43a8dc)
 Navigation Bar: 
 <img width="1199" height="101" alt="image" src="https://github.com/user-attachments/assets/2b3c917d-5338-461b-90c2-c29b1f57b9d0" />
+
+## Prototype (MockUps and native prototype)
+
+Direct link to test the prototype in figma: https://www.figma.com/proto/dq4IbVwz3VYL5hiImQ1E2H/Entrega-Semana-3?node-id=283-4&p=f&t=Ms0vYVCWD0fNCEjo-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=283%3A4
+
+Link to view full prototype in figma: https://www.figma.com/design/dq4IbVwz3VYL5hiImQ1E2H/Entrega-Semana-3?node-id=0-1&p=f&t=Ms0vYVCWD0fNCEjo-0
+
+Link to the repository with native prototype in flutter: https://github.com/MOVILES-GN26/Flutter
+
+### 1 Home view
+<img width="308" height="788" alt="image" src="https://github.com/user-attachments/assets/3e61ccb4-dc38-46a3-8d94-55c78beeea5e" />
+
+### 2 Catalog View
+<img width="307" height="786" alt="image" src="https://github.com/user-attachments/assets/89924168-2e76-4794-8d64-b19ad84a1283" />
+
+
+
 
