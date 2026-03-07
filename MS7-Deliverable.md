@@ -185,6 +185,31 @@ The uploaded image is attached to the transaction and can be reviewed by the sel
 
 ## Navigational patterns
 
-- Bottom Navigation Bar
+We used the bottom navigation bar as main navigational pattern. The use of this pattern is justified by the 5 options present in the navigation bar and the high frequency we expect for our users to change between these tabs.
 
+### Gateway
+As soon as the user opens the app, the system checks if the user has used it before:
+- If not, the app shows an onboarding and then register screen
+- If yes but the sesion has expired, the app take the user to the login screen
+- if the sesion is active, or the user completed whatever of the previous steps, the app take the user to the home screen.
+
+### Home
+It is the most strategic screen, allowing user to quickly see the newest post and showing him useful shortcuts like categories or the search bar.
+
+### Catalog
+The most important screen which shows all available products, giving the possibility to order by price and filter by condition or category. Each element provides the most important information of the product and take the user to the product detail screen if clicked, when the user can see all the details, if purchased, he is taked to complete payment screen, if paid, it is taked to order succesful screen.
+
+### Post
+It is the screen that allows to fill all the fields of a poduct and then publish it
+
+### Favorites
+This screen reuses some components of the catalog view, but only taking into account products that the user has marked as favorites, if clicked, the user is taked to the product detail screen.
+
+### Profile
+The user can see and edit some personal data as well as see his posted products, it has a logout button that takes the user to the login screen
+
+Navigation diagram:
 ![Navigation diagram](https://github.com/user-attachments/assets/8378c755-9d2f-4ea3-847d-e963ea43a8dc)
+Navigation Bar: 
+<img width="1199" height="101" alt="image" src="https://github.com/user-attachments/assets/2b3c917d-5338-461b-90c2-c29b1f57b9d0" />
+
