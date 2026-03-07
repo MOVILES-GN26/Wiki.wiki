@@ -220,7 +220,7 @@ Direct link to test the prototype in figma: https://www.figma.com/proto/dq4IbVwz
 
 Link to view full prototype in figma: https://www.figma.com/design/dq4IbVwz3VYL5hiImQ1E2H/Entrega-Semana-3?node-id=0-1&p=f&t=Ms0vYVCWD0fNCEjo-0
 
-Link to the repository with some native prototype views in flutter: https://github.com/MOVILES-GN26/Flutter
+Link to the repository with some native prototype views in flutter: https://github.com/MOVILES-GN26/Flutter/tree/Home_features
 
 ### Views:
 
