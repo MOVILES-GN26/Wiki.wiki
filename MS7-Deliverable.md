@@ -61,26 +61,38 @@ We chose this style because line icons feel light and modern on light background
 
 **Bottom Navigation**
 
-Icons used in the main navigation bar, always visible at the bottom of the screen.
+Icons used in the main navigation bar, always visible at the bottom of the screen
 
 ![Bottom icons](https://github.com/user-attachments/assets/906b096b-681d-4ac9-a95c-3bb1fb5707f8)
 
 **Categories**
 
-Icons used to represent each product/service category in the catalog.
+Icons used to represent each product/service category in the catalog
 
 ![Categories](https://github.com/user-attachments/assets/8219c22a-7505-4b7b-a12e-bb4794cf88ce)
 
 **Profile**
 
-Icons used to display user information.
+Icons used to display user information
 
 ![Profile](https://github.com/user-attachments/assets/dafd3652-9c66-429d-be79-141941f9dc7e)
 
 **Settings**
 
-Icons used in the settings menu.
+Icons in the settings menu
 
 ![Settings Icons](https://github.com/user-attachments/assets/345f2cb3-6200-4f80-b459-53dece4b3277)
+
+![Settings](https://github.com/user-attachments/assets/298f5219-4fa1-4d5f-b321-aa7f87bce998)
+
+**General UI**
+
+Icons used across the app for general navigation and actions
+
+![general1](https://github.com/user-attachments/assets/8461534d-8782-4763-9e90-93072f440df8)
+![general2](https://github.com/user-attachments/assets/9b9a6e69-c143-4d65-befc-37bfee538aa8)
+![general3](https://github.com/user-attachments/assets/e2046191-4c75-4fd5-bf6d-cf9f134fee74)
+![general4](https://github.com/user-attachments/assets/fc2a431c-9e56-4b61-a00b-0fdbbd62f272)
+
 
 
