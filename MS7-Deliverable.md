@@ -183,7 +183,6 @@ The uploaded image is attached to the transaction and can be reviewed by the sel
 
 ## UI Prototype
 
-## Navigational patterns
 
 ## Navigational patterns 
 
