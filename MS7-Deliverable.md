@@ -49,3 +49,19 @@ For this project we went with Plus Jakarta Sans as our main font and Inter as a 
 | Body Medium | Inter | 14 / 20 | Regular |
 | Label | Inter | 12 / 16 | Medium |
 | Caption | Inter | 10 / 14 | Regular |
+
+## Icons
+
+### Style
+
+We use simple line icons throughout the app. We chose icons are clean and minimal, which fits well with the overall look of AndesHub. They represent actions and sections like Home, Catalog, Post, Favorites, and Profile, helping users navigate the app without having to read every label.
+We chose this style because line icons feel light and modern on light backgrounds, keeping the interface from looking cluttered. They also work well at different sizes, which is important for a mobile app where space is limited. For university students who are used to apps like Instagram or Marketplace, this icon style feels familiar and intuitive.
+
+### Icon Set
+
+**Bottom Navigation**
+
+Icons used in the main navigation bar, always visible at the bottom of the screen.
+
+<img width="525" height="103" alt="image" src="https://github.com/user-attachments/assets/906b096b-681d-4ac9-a95c-3bb1fb5707f8" />
+
