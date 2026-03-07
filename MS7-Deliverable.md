@@ -171,3 +171,5 @@ Some illustrations are used to visually communicate important system states. For
 Using visual feedback elements like this helps users quickly understand the outcome of their actions and provides reassurance that the process was successful.
 
 <img width="760" height="372" alt="image" src="https://github.com/user-attachments/assets/2763fdd7-d0d9-434e-97ae-7780fc04ccd6" />
+<img width="1536" height="1024" alt="ChatGPT Image 6 mar 2026, 20_26_39" src="https://github.com/user-attachments/assets/1c58d055-e7e6-4b36-b372-1ed17c11f52e" />
+
