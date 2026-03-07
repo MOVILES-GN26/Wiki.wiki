@@ -8,6 +8,8 @@ By combining smart features and context-aware services, the platform improves bo
 
 * **Smart Product Search and Filtering:** The app allows users to search products using filters such as category, course, major, or price range. These intelligent filtering mechanisms reduce the time required to locate relevant academic materials.
 
+* **NFC Student ID Authentication:** Users can log in by tapping their Uniandes student ID card using NFC technology. This feature simplifies authentication while ensuring that only verified university students can access the platform.
+
 * **Course-Based Tagging System:** Sellers can tag products with specific course names. This helps the system organize listings and allows students to easily find materials related to the classes they are currently taking.
 
 * **University-Verified Access:** The platform requires users to register using their Uniandes email, ensuring that only verified students can access the marketplace. This increases trust between buyers and sellers and reduces the risk of scams within the platform.
@@ -21,9 +23,11 @@ By combining smart features and context-aware services, the platform improves bo
 
 ## CAS (Context-Aware System) Features & Their Value Contribution
 
-* **NFC Student ID Authentication:** Users can log in by tapping their Uniandes student ID card using NFC technology. This feature simplifies authentication while ensuring that only verified university students can access the platform.
+* **Academic Context Awareness:** Because listings can be tagged by course, the app adapts to the academic context of students. For example, students searching for materials related to a specific course will automatically see relevant textbooks or equipment first. Filters by subject, category, price range, and major ensure that the content shown is always aligned with the student's current academic needs.
 
-* **Academic Context Awareness:** Because listings can be tagged by course, the platform adapts to the academic context of students. For example, students searching for materials related to a specific course will automatically see relevant textbooks or equipment.
+* **Academic Calendar Awareness:** The platform adjusts product visibility based on semester events such as exams, registration periods, and semester changes. Textbooks, calculators, and course materials automatically receive higher exposure as midterms or finals approach
+
+* **Real-Time Demand Awareness:** The app detects live trends within the university community and adapts recommendations accordingly. When demand spikes for specific items, such as textbooks before exams or furniture during move-in periods, the platform automatically promotes the most relevant listings.
 
 # 2. Design in 2*(5) implemented views
 
