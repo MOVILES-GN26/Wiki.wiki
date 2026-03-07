@@ -222,12 +222,21 @@ Link to view full prototype in figma: https://www.figma.com/design/dq4IbVwz3VYL5
 
 Link to the repository with native prototype in flutter: https://github.com/MOVILES-GN26/Flutter
 
-### 1 Home view
-<img width="308" height="788" alt="image" src="https://github.com/user-attachments/assets/3e61ccb4-dc38-46a3-8d94-55c78beeea5e" />
+Views:
 
-### 2 Catalog View
-<img width="307" height="786" alt="image" src="https://github.com/user-attachments/assets/89924168-2e76-4794-8d64-b19ad84a1283" />
-
-
+<img width="412" height="1023" alt="Product details page" src="https://github.com/user-attachments/assets/5fb07dab-8a0e-4100-9796-27fbe5d623a5" />
+<img width="456" height="996" alt="Settings page" src="https://github.com/user-attachments/assets/b3e6fbf3-7522-4946-bf6d-e9b52faceaff" />
+<img width="440" height="1123" alt="Profile page" src="https://github.com/user-attachments/assets/8756bbab-0379-4f5b-8d44-312d0c13d294" />
+<img width="433" height="1126" alt="My favorites page" src="https://github.com/user-attachments/assets/83d57522-889a-4506-99e0-8f5c7fed257b" />
+<img width="429" height="1125" alt="Post page" src="https://github.com/user-attachments/assets/eb7642eb-d0de-4213-8b43-12c484f8259b" />
+<img width="433" height="1131" alt="Catalog design" src="https://github.com/user-attachments/assets/1a12e1cf-07f3-4aaa-bf18-0bed610ec4ff" />
+<img width="431" height="1130" alt="Landing page Design" src="https://github.com/user-attachments/assets/e12f8c24-7c9a-4e94-ab09-396756faa532" />
+<img width="419" height="844" alt="intro 3" src="https://github.com/user-attachments/assets/6d654b72-f310-4dd5-a661-aa7fcb896661" />
+<img width="416" height="844" alt="Intro 2" src="https://github.com/user-attachments/assets/3eef3014-6342-4f32-bc16-cfb64fcd5090" />
+<img width="422" height="844" alt="Intro 1" src="https://github.com/user-attachments/assets/5d4b0584-2828-4fb9-9757-0f9ea1b7acee" />
+<img width="390" height="844" alt="Create account" src="https://github.com/user-attachments/assets/30e72877-aff8-4b85-9e6a-737078b48ea9" />
+<img width="466" height="844" alt="Login page" src="https://github.com/user-attachments/assets/5924f96f-792e-467c-a6fd-85dec8d980ca" />
+<img width="412" height="977" alt="Confirm page" src="https://github.com/user-attachments/assets/c68b398b-a243-487b-ad09-6da67c0fd05a" />
+<img width="445" height="1020" alt="Complete payment page" src="https://github.com/user-attachments/assets/60a71b0c-8f42-4be8-b9b5-97615da2fa8a" />
 
 
