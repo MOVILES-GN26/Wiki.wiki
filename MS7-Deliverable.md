@@ -141,6 +141,15 @@ The illustration style follows a clean and friendly aesthetic with soft colors t
 
 <img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/65d6282d-d372-4a22-9eb9-dc88b3aa73f5" />
 
+### Landing Page Illustration
+
+The landing page includes a large illustration showing two students interacting with technology. This visual element helps immediately communicate that the platform is designed for university students and reinforces the idea of a peer-to-peer marketplace.
+
+The illustration also helps create a strong visual identity for the platform while making the initial screen more engaging and inviting for users.
+
+<img width="400" height="450" alt="image" src="https://github.com/user-attachments/assets/bc6812df-8e7a-4c68-9e90-996348be2322" />
+
+
 ### Product Images
 
 Product images are displayed in listings across the catalog and favorites sections. These images are uploaded directly by sellers when creating a new listing.
