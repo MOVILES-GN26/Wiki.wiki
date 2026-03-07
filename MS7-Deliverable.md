@@ -173,3 +173,10 @@ Using visual feedback elements like this helps users quickly understand the outc
 <img width="760" height="372" alt="image" src="https://github.com/user-attachments/assets/2763fdd7-d0d9-434e-97ae-7780fc04ccd6" />
 <img width="760" height="372" alt="ChatGPT Image 6 mar 2026, 20_26_39" src="https://github.com/user-attachments/assets/1c58d055-e7e6-4b36-b372-1ed17c11f52e" />
 
+### Payment Proof Images
+
+The platform also allows users to upload images as proof of payment when completing a transaction. Buyers can submit a screenshot or receipt of the transfer made to the seller through the payment screen.
+
+These images act as verification evidence for the transaction and help ensure transparency between users. By allowing users to upload payment proof, the system supports a safer exchange process and reduces potential disputes between buyers and sellers.
+
+The uploaded image is attached to the transaction and can be reviewed by the seller before confirming the payment.
