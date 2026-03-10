@@ -1,7 +1,7 @@
 # Business Questions
 | # | Type | Business question | Implemented by | Result/Visualization |
 | --- | --- | --- | --- |
-| 1 | | Nicolás Murillo | | |
+| 1 | | | Nicolás Murillo | | |
 | 2 | | | | |
 | 3 | | | | |
 | 4 | | | | |
