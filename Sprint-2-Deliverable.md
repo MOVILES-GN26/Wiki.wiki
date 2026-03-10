@@ -1,5 +1,5 @@
 # Business Questions
-|#| Type | Business question | Implemented by| 
+| # | Type | Business question | Implemented by | 
 | :--- | :---: | ---: |
 | | | | |
 
