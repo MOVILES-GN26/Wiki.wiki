@@ -1,6 +1,6 @@
 # Business Questions
 | # | Type | Business question | Implemented by | 
-| :--- | :---: | ---: |
+| --- | --- | --- | --- |
 | | | | |
 
 # All implemented features
