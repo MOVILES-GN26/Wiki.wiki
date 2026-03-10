@@ -31,7 +31,7 @@
 # List of Implemented views
 | Screenshot | Used In | Implemented by |
 | --- | --- | --- |
-| ejemplo.png | Flutter App | Nicolás Murillo |
+| ejemplo,png | Flutter App | Nicolás Murillo |
 
 # Special features
 
