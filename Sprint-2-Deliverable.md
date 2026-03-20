@@ -46,12 +46,12 @@ This question helps sellers measure the visibility and engagement of their produ
 - The system aggregates the total number of views per product.
 - The result is retrieved and displayed in the seller interface.
 
+
 #### Evidence
 
 
 | Producto detail | Seller profile |
 |-----------|-------------|
-
 |<img width="274" height="607" alt="image" src="https://github.com/user-attachments/assets/0cce128f-fcf8-410b-b90a-cd0f64476c13" /> | <img width="274" height="274" alt="image" src="https://github.com/user-attachments/assets/f44488b0-93f8-41bc-95cc-339db39df5da "/> |
 
 ### How many users have saved one of your posted products as a favorite?
