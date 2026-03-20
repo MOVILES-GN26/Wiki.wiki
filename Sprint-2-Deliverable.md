@@ -22,10 +22,12 @@ This question allows sellers to understand how recently users have interacted wi
 
 #### Implementation
 
-- Each interaction is stored in the backend with a timestamp, that state is open the product detail of a product that you aren't the seller.
-- The system identifies the most recent interaction per product.
-- The time difference between the current date and the last interaction is calculated.
-- The result is displayed as a relative time (e.g., "31m ago", "2 days ago").
+- Every time a user opens the detail view of a product, the mobile app sends a request to the backend through the POST /interactions/view endpoint.
+- This endpoint records the interaction associated with the product, and when available, also stores the user who generated it and the seller related to that product.
+- Each interaction is stored with its corresponding timestamp, allowing the system to keep a history of product activity.
+- To answer this business question, the backend identifies the most recent interaction registered for the product.
+- Then, the system calculates the difference between the current time and the timestamp of that latest interaction.
+- The result is returned as relative elapsed time and displayed in the seller interface (for example, 31m ago or 2 days ago).
 
 #### Evidence 
 
