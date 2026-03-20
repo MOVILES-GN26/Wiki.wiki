@@ -31,10 +31,8 @@ This question allows sellers to understand how recently users have interacted wi
 
 #### Evidence 
 
--> Seller profile
-
- <img width="550" height="587" alt="image" src="https://github.com/user-attachments/assets/f44488b0-93f8-41bc-95cc-339db39df5da "/>   
-<img width="272" height="608" alt="image" src="https://github.com/user-attachments/assets/98e95c98-1af9-4e3a-b3a3-9f94779b69ee" />
+| --- | --- |
+| <img width="550" height="587" alt="image" src="https://github.com/user-attachments/assets/f44488b0-93f8-41bc-95cc-339db39df5da "/> | <img width="272" height="608" alt="image" src="https://github.com/user-attachments/assets/98e95c98-1af9-4e3a-b3a3-9f94779b69ee" /> |
 
 ### * For a posted product, in the seller view, how many total views has it received?
 
