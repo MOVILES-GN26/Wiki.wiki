@@ -47,7 +47,7 @@
 | <img width="273" height="610" alt="image" src="https://github.com/user-attachments/assets/7046da54-c119-4ebd-945d-53cb33d29153" />| Kotlin App | Ximena Lopez | Sort filter |
 | <img width="272" height="604" alt="image" src="https://github.com/user-attachments/assets/7c554bda-6524-4411-9be2-3c8f7c809d60" />| Kotlin App | Ximena Lopez | Condition filter |
 | <img width="273" height="607" alt="image" src="https://github.com/user-attachments/assets/27b2cf0c-060a-4aa5-99d1-3185c4293d48" /> | Kotlin App | Ximena Lopez | Post a product |
-| ||
+| <img width="271" height="609" alt="image" src="https://github.com/user-attachments/assets/6aa663dc-6aaa-409c-a23c-ae689969eb48" /> | Kotlin App | Ximena Lopez | Product detail |
 
 # Special features
 
