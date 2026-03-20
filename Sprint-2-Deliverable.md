@@ -1,6 +1,6 @@
 # Business Questions
 
-## Fluter
+## Flutter
 | # | Type | Business question | Implemented by | Result/Visualization |
 | --- | --- | --- | --- | --- |
 | 1 | | | Nicolás Murillo | ejemplo,png |
@@ -36,9 +36,15 @@
 # Rationale of architectural design choices
 
 # List of Implemented views
+
 | Screenshot | Used In | Implemented by |
 | --- | --- | --- |
-| ejemplo,png | Flutter App | Nicolás Murillo |
+| <img width="295" height="627" alt="image" src="https://github.com/user-attachments/assets/0972c274-be7d-4a15-82fc-21eefea36748" />| Kotlin App | Ximena Lopez |
+|<img width="287" height="621" alt="image" src="https://github.com/user-attachments/assets/22ace6f4-7d15-4c32-b1d0-2339df02d9c8" /> | Kotlin App | Ximena Lopez |
+| <img width="289" height="616" alt="image" src="https://github.com/user-attachments/assets/06bf746d-78a4-4520-81f3-51041660f6de" /> | Kotlin App | Ximena Lopez |
+|||
+|||
+|||
 
 # Special features
 
@@ -120,7 +126,7 @@ This information is presented in two ways:
 
 <img width="295" height="627" alt="image" src="https://github.com/user-attachments/assets/0972c274-be7d-4a15-82fc-21eefea36748" />
 <img width="287" height="621" alt="image" src="https://github.com/user-attachments/assets/22ace6f4-7d15-4c32-b1d0-2339df02d9c8" />
-<img width="289" height="616" alt="image" src="https://github.com/user-attachments/assets/06bf746d-78a4-4520-81f3-51041660f6de" />
+
 
 # Ethics Video
 
