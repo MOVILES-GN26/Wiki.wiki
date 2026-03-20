@@ -46,14 +46,46 @@
 |use external services | | Nicolás Murillo And Sofía Rozo | |
 
 ## Kotlin
-| Feature requirement | Feature description | Implemented by | Screenshots |
-| --- | --- | --- | --- |
-|use of at least one sensor in the phone | | Ximena lopez ||
-|answer type 2 questions| | Ximena Lopez | <img width="348" height="710" alt="image" src="https://github.com/user-attachments/assets/e464b5b0-b01d-4318-8234-a4a65ecd0215" /> <img width="373" height="719" alt="image" src="https://github.com/user-attachments/assets/dd005989-0e2e-46d0-824b-40e8d9e19016"/>|
-|are context aware| |  |
-|are considered smart features | |  |
-|allow users authentication | |  |
-|use external services | | |
+
+| Feature Requirement | Description | Implemented by |
+|--------------------|------------|----------------|
+| Use of phone sensor | Uses the device camera to capture images for product image to crate | Ximena Lopez |
+| Answer Type 2 Questions | | Ximena Lopez |
+| Context aware | | - |
+| Smart features |  | - |
+| User authentication | Allows users to log in and manage their accounts securely | - |
+| External services | Integrates backend APIs and third-party services | - |
+
+## Answer Type 2 Questions – Trending Categories
+### Business Question
+Which categories are currently trending based on recent searches?
+
+### Description
+This functionality allows users to identify the most popular categories based on recent search activity within the app.
+
+The system tracks user searches by category in the backend. These search events are stored and aggregated to determine which categories are currently trending.
+
+### Implementation
+- Each time a user performs a search filtered by category, an event is stored in the backend.
+- The system aggregates the number of searches per category.
+- Categories are ranked based on search frequency.
+
+### User Experience
+
+This information is presented in two ways:
+
+1. **Main Screen**  
+   Displays the top 5 most searched categories in the Trending categories.
+
+2. **Catalog Screen**  
+   Categories are ordered dynamically from most used to least used, improving filtering usability.
+
+###  Screenshots
+
+| Main View | Catalog View |
+|-----------|-------------|
+| <img src="https://github.com/user-attachments/assets/e464b5b0-b01d-4318-8234-a4a65ecd0215" width="250"/> | <img src="https://github.com/user-attachments/assets/dd005989-0e2e-46d0-824b-40e8d9e19016" width="250"/> |
+
 
 # Ethics Video
 
