@@ -10,9 +10,10 @@
 
 | # | Type | Business question | Implemented by | Result/Visualization |
 | --- | --- | --- | --- | --- |
-| 1 | | | Nicolás Murillo | ejemplo,png |
-| 2 | | | | |
+| 1 | 2 | | Ximena Lopez| |
+| 2 | 2 | | Ximena Lopez| |
 | 3 | | | | |
+| 4 | | | | |
 
 # All implemented features
 
