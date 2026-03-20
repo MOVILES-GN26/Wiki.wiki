@@ -124,8 +124,6 @@ This information is presented in two ways:
 |-----------|-------------|
 | <img width="325" height="727" alt="image" src="https://github.com/user-attachments/assets/87ed66ea-d621-4635-9373-73b6b4bbb50d" /> |<img width="336" height="740" alt="image" src="https://github.com/user-attachments/assets/c999ecc9-06da-4e13-99a3-46ea981f78a4" /> |
 
-<img width="295" height="627" alt="image" src="https://github.com/user-attachments/assets/0972c274-be7d-4a15-82fc-21eefea36748" />
-<img width="287" height="621" alt="image" src="https://github.com/user-attachments/assets/22ace6f4-7d15-4c32-b1d0-2339df02d9c8" />
 
 
 # Ethics Video
