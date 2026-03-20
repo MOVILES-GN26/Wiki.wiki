@@ -12,7 +12,7 @@
 | --- | --- | --- | --- |
 | 1 | 2 | For a user who has posted a product, how many days have passed since the last interaction with that product? | Ximena Lopez|
 | 2 | 2 | For a posted product, in the seller view, how many total views has it received? | Ximena Lopez|
-| 3 |  | | | |
+| 3 | 2 | How many users have saved one of your posted products as a favorite? | María Juliana Ballesteros | |
 | 4 | | | | |
 
 ### * For a user who has posted a product, how many days have passed since the last interaction (view or message) with that product?
