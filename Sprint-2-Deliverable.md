@@ -40,9 +40,9 @@
 | Screenshot | Used In | Implemented by | View name |
 | --- | --- | --- | --- |
 | <img width="295" height="627" alt="image" src="https://github.com/user-attachments/assets/0972c274-be7d-4a15-82fc-21eefea36748" />| Kotlin App | Ximena Lopez | Onboarding welcome |
-|<img width="287" height="621" alt="image" src="https://github.com/user-attachments/assets/22ace6f4-7d15-4c32-b1d0-2339df02d9c8" /> | Kotlin App | Ximena Lopez | Onboarding self |
-| <img width="289" height="616" alt="image" src="https://github.com/user-attachments/assets/06bf746d-78a4-4520-81f3-51041660f6de" /> | Kotlin App | Ximena Lopez |
-| <img width="267" height="604" alt="image" src="https://github.com/user-attachments/assets/524159de-e1fd-45e7-a018-b946eff2e23a" /> | Kotlin App | Ximena Lopez |
+|<img width="287" height="621" alt="image" src="https://github.com/user-attachments/assets/22ace6f4-7d15-4c32-b1d0-2339df02d9c8" /> | Kotlin App | Ximena Lopez | Onboarding save |
+| <img width="289" height="616" alt="image" src="https://github.com/user-attachments/assets/06bf746d-78a4-4520-81f3-51041660f6de" /> | Kotlin App | Ximena Lopez | Onboarding start |
+| <img width="267" height="604" alt="image" src="https://github.com/user-attachments/assets/524159de-e1fd-45e7-a018-b946eff2e23a" /> | Kotlin App | Ximena Lopez | Catalog of products |
 | <img width="271" height="608" alt="image" src="https://github.com/user-attachments/assets/f9944ad3-6fb5-4d16-a0f3-e88837634f03" /> | Kotlin App | Ximena Lopez |
 | <img width="273" height="607" alt="image" src="https://github.com/user-attachments/assets/27b2cf0c-060a-4aa5-99d1-3185c4293d48" /> | Kotlin App | Ximena Lopez |
 | ||
