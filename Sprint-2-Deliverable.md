@@ -10,7 +10,7 @@
 
 | # | Type | Business question | Implemented by |
 | --- | --- | --- | --- |
-| 1 | 2 | For a user who has posted a product, how many days have passed since the last interaction (view or message) with that product? | Ximena Lopez|
+| 1 | 2 | For a user who has posted a product, how many days have passed since the last interaction with that product? | Ximena Lopez|
 | 2 | 2 | For a posted product, in the seller view, how many total views has it received? | Ximena Lopez|
 | 3 |  | | | |
 | 4 | | | | |
@@ -22,7 +22,7 @@ This question allows sellers to understand how recently users have interacted wi
 
 #### Implementation
 
-- Each interaction (view or message) is stored in the backend with a timestamp.
+- Each interaction is stored in the backend with a timestamp, that state is open the product detail of a product that you aren't the seller.
 - The system identifies the most recent interaction per product.
 - The time difference between the current date and the last interaction is calculated.
 - The result is displayed as a relative time (e.g., "31m ago", "2 days ago").
