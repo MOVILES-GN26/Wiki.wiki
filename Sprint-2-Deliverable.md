@@ -8,14 +8,22 @@
 
 ## Kotlin
 
-| # | Type | Business question | Implemented by | Result/Visualization | Description |
-| --- | --- | --- | --- | --- | --- |
-| 1 | 2 | | Ximena Lopez| <img width="274" height="607" alt="image" src="https://github.com/user-attachments/assets/0cce128f-fcf8-410b-b90a-cd0f64476c13" />  <img width="274" height="274" alt="image" src="https://github.com/user-attachments/assets/f44488b0-93f8-41bc-95cc-339db39df5da "/>|
-| 2 | 2 | | Ximena Lopez| <img width="550" height="587" alt="image" src="https://github.com/user-attachments/assets/f44488b0-93f8-41bc-95cc-339db39df5da "/>   <img width="272" height="608" alt="image" src="https://github.com/user-attachments/assets/98e95c98-1af9-4e3a-b3a3-9f94779b69ee" />|
-| 3 | | | | |
+| # | Type | Business question | Implemented by |
+| --- | --- | --- | --- |
+| 1 | 2 | For a user who has posted a product, how many days have passed since the last interaction (view or message) with that product? | Ximena Lopez|
+| 2 | 2 | | Ximena Lopez|
+| 3 |  | | | |
 | 4 | | | | |
 
+### For a user who has posted a product, how many days have passed since the last interaction (view or message) with that product?
+
+<img width="550" height="587" alt="image" src="https://github.com/user-attachments/assets/f44488b0-93f8-41bc-95cc-339db39df5da "/>   
+<img width="272" height="608" alt="image" src="https://github.com/user-attachments/assets/98e95c98-1af9-4e3a-b3a3-9f94779b69ee" />
 # All implemented features
+
+### For a posted product, in the seller view, how many total views has it received?
+
+<img width="274" height="607" alt="image" src="https://github.com/user-attachments/assets/0cce128f-fcf8-410b-b90a-cd0f64476c13" />  <img width="274" height="274" alt="image" src="https://github.com/user-attachments/assets/f44488b0-93f8-41bc-95cc-339db39df5da "/> 
 
 # Design of the analytics pipeline
 
