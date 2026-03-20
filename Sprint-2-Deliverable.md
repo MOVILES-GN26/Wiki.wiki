@@ -6,6 +6,8 @@
 | 1 | 2 | Which categories are currently trending based on recent searches? | Sofia Rozo | ejemplo,png |
 | 2 | 2 | For a posted product, in the seller view, how many total views has it received? | Sofia Rozo | |
 
+
+
 ## Kotlin
 
 | # | Type | Business question | Implemented by |
@@ -70,28 +72,52 @@ This question helps sellers understand the level of interest and demand for thei
 - Added favorite toggle functionality in Android, allowing users to save or unsave products directly from the product detail screen
 - In the product detail screen, the owner sees how many users have saved their product, while other users see an interactive heart button to add or remove the product from their favorites
 
-
+---
 
 # All implemented features
 
+
+---
+
 # Design of the analytics pipeline
+
+
+---
+
 
 # Architecture
 
+---
+
 ## Design description
+
+---
 
 ## Diagrams
 
+---
+
 ## Diagrams Rationale
+
+
+---
 
 ## Architectural and design Patterns
 | Used in | Pattern name | Description | Implemented by|
 | --- | --- | --- | --- |
 | Flutter App | | | Nicolás Murillo |
 | Kotlin App | | |  |
+
+---
+
+
 ## Tactics
 
+---
+
 # Rationale of architectural design choices
+
+---
 
 # List of Implemented views
 
@@ -106,6 +132,9 @@ This question helps sellers understand the level of interest and demand for thei
 | <img width="272" height="604" alt="image" src="https://github.com/user-attachments/assets/7c554bda-6524-4411-9be2-3c8f7c809d60" />| Kotlin App | Ximena Lopez | Condition filter |
 | <img width="273" height="607" alt="image" src="https://github.com/user-attachments/assets/27b2cf0c-060a-4aa5-99d1-3185c4293d48" /> | Kotlin App | Ximena Lopez | Post a product |
 | <img width="271" height="609" alt="image" src="https://github.com/user-attachments/assets/6aa663dc-6aaa-409c-a23c-ae689969eb48" /> | Kotlin App | Ximena Lopez | Product detail |
+
+
+---
 
 # Special features
 
