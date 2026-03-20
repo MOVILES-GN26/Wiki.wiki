@@ -56,21 +56,21 @@
 | User authentication | Allows users to log in and manage their accounts securely | - |
 | External services | Integrates backend APIs and third-party services | - |
 
-## Answer Type 2 Questions – Trending Categories
-### Business Question
+### Answer Type 2 Questions – Trending Categories
+#### Business Question
 Which categories are currently trending based on recent searches?
 
-### Description
+#### Description
 This functionality allows users to identify the most popular categories based on recent search activity within the app.
 
 The system tracks user searches by category in the backend. These search events are stored and aggregated to determine which categories are currently trending.
 
-### Implementation
+#### Implementation
 - Each time a user performs a search filtered by category, an event is stored in the backend.
 - The system aggregates the number of searches per category.
 - Categories are ranked based on search frequency.
 
-### User Experience
+#### User Experience
 
 This information is presented in two ways:
 
@@ -80,7 +80,7 @@ This information is presented in two ways:
 2. **Catalog Screen**  
    Categories are ordered dynamically from most used to least used, improving filtering usability.
 
-###  Screenshots
+####  Screenshots
 
 | Main View | Catalog View |
 |-----------|-------------|
