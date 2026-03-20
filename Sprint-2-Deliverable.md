@@ -54,6 +54,19 @@ This question helps sellers measure the visibility and engagement of their produ
 
 |<img width="274" height="607" alt="image" src="https://github.com/user-attachments/assets/0cce128f-fcf8-410b-b90a-cd0f64476c13" /> | <img width="274" height="274" alt="image" src="https://github.com/user-attachments/assets/f44488b0-93f8-41bc-95cc-339db39df5da "/> |
 
+### How many users have saved one of your posted products as a favorite?
+
+#### Description
+
+This question helps sellers understand the level of interest and demand for their products
+
+#### Implementation
+
+- Extended the backend with a new GET /products/:id/favorites/count endpoint that counts how many users have saved a specific product as a favorite
+- Added favorite toggle functionality in Android, allowing users to save or unsave products directly from the product detail screen
+- In the product detail screen, the owner sees how many users have saved their product, while other users see an interactive heart button to add or remove the product from their favorites
+
+
 
 # All implemented features
 
