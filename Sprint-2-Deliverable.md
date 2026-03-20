@@ -63,6 +63,34 @@
 | User authentication | Allows users to log in and manage their accounts securely | - |
 | External services | Integrates backend APIs and third-party services | - |
 
+### Use of Phone Sensor – Camera
+
+#### Description
+This functionality allows sellers to capture images of their products directly using the device camera when creating a new listing.
+
+#### Implementation
+- The application uses the device camera sensor to capture images.
+- When the user selects the option to upload a product image, the camera is triggered.
+- The captured image is processed and uploaded to the backend as part of the product creation flow.
+- The image is then stored and associated with the product in the database.
+
+#### User Experience
+1. The user selects the option to create a new product.
+2. The user chooses to upload an image or take a photo.
+3. The camera opens automatically.
+4. The user takes a photo of the product.
+5. The image is previewed and then uploaded.
+
+#### Demo Video
+https://github.com/user-attachments/assets/53d669b7-4870-453f-973d-3732687b4342
+
+#### Value
+This feature simplifies the product listing process by allowing users to quickly capture and upload images without leaving the app, improving usability and efficiency.
+
+
+https://github.com/user-attachments/assets/53d669b7-4870-453f-973d-3732687b4342
+
+
 ### Answer Type 2 Questions – Trending Categories
 #### Business Question
 Which categories are currently trending based on recent searches?
