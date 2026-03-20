@@ -1,11 +1,18 @@
 # Business Questions
+
+## Fluter
+| # | Type | Business question | Implemented by | Result/Visualization |
+| --- | --- | --- | --- | --- |
+| 1 | | | Nicolás Murillo | ejemplo,png |
+| 2 | | | | |
+
+## Kotlin
+
 | # | Type | Business question | Implemented by | Result/Visualization |
 | --- | --- | --- | --- | --- |
 | 1 | | | Nicolás Murillo | ejemplo,png |
 | 2 | | | | |
 | 3 | | | | |
-| 4 | | | | |
-| 5 | | | | |
 
 # All implemented features
 
