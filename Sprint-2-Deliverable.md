@@ -88,9 +88,6 @@ https://github.com/user-attachments/assets/53d669b7-4870-453f-973d-3732687b4342
 This feature simplifies the product listing process by allowing users to quickly capture and upload images without leaving the app, improving usability and efficiency.
 
 
-https://github.com/user-attachments/assets/53d669b7-4870-453f-973d-3732687b4342
-
-
 ### Answer Type 2 Questions – Trending Categories
 #### Business Question
 Which categories are currently trending based on recent searches?
