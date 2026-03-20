@@ -29,12 +29,22 @@ This question allows sellers to understand how recently users have interacted wi
 
 #### Evidence 
 
-**Seller profile**
+-> Seller profile
 
  <img width="550" height="587" alt="image" src="https://github.com/user-attachments/assets/f44488b0-93f8-41bc-95cc-339db39df5da "/>   
 <img width="272" height="608" alt="image" src="https://github.com/user-attachments/assets/98e95c98-1af9-4e3a-b3a3-9f94779b69ee" />
 
 ### * For a posted product, in the seller view, how many total views has it received?
+
+#### Description
+This question helps sellers measure the visibility and engagement of their products.
+
+#### Implementation
+- Each product view is recorded as an event in the backend.
+- The system aggregates the total number of views per product.
+- The result is retrieved and displayed in the seller interface.
+
+#### Evidence
 
 <img width="274" height="607" alt="image" src="https://github.com/user-attachments/assets/0cce128f-fcf8-410b-b90a-cd0f64476c13" />  <img width="274" height="274" alt="image" src="https://github.com/user-attachments/assets/f44488b0-93f8-41bc-95cc-339db39df5da "/> 
 
