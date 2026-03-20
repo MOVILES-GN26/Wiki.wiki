@@ -84,7 +84,7 @@ This information is presented in two ways:
 
 | Main View | Catalog View |
 |-----------|-------------|
-| <img src="https://github.com/user-attachments/assets/e464b5b0-b01d-4318-8234-a4a65ecd0215" width="250"/> | <img src="https://github.com/user-attachments/assets/dd005989-0e2e-46d0-824b-40e8d9e19016" width="250"/> |
+| <img width="325" height="727" alt="image" src="https://github.com/user-attachments/assets/87ed66ea-d621-4635-9373-73b6b4bbb50d" /> |<img width="336" height="740" alt="image" src="https://github.com/user-attachments/assets/c999ecc9-06da-4e13-99a3-46ea981f78a4" /> |
 
 
 # Ethics Video
