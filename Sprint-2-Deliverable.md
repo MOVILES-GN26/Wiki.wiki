@@ -44,9 +44,12 @@ This question helps sellers measure the visibility and engagement of their produ
 
 #### Implementation
 
-- Each product view is recorded as an event in the backend.
-- The system aggregates the total number of views per product.
-- The result is retrieved and displayed in the seller interface.
+- Every time a user accesses a product detail page, the application calls the POST /interactions/view endpoint.
+- This request registers a new view interaction for that product in the backend.
+- The system stores each view as an interaction event, which allows the backend to accumulate the total number of times the product has been opened.
+- To answer this business question, the backend exposes the GET /interactions/product/:id/stats endpoint.
+- This endpoint retrieves the aggregated statistics of the product, including the total number of recorded views.
+- The resulting value is then shown in the seller interface so the product owner can monitor the visibility of their listing.
 
 
 #### Evidence
