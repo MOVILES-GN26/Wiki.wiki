@@ -50,7 +50,7 @@
 | Feature Requirement | Description | Implemented by |
 |--------------------|------------|----------------|
 | Use of phone sensor | Uses the device camera to capture images for product image to crate | Ximena Lopez |
-| Answer Type 2 Questions | | Ximena Lopez |
+| Answer Type 2 Questions | Which categories are currently trending based on recent searches? | Ximena Lopez |
 | Context aware | | - |
 | Smart features |  | - |
 | User authentication | Allows users to log in and manage their accounts securely | - |
