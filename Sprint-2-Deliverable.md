@@ -49,7 +49,7 @@
 | Feature requirement | Feature description | Implemented by | Screenshots |
 | --- | --- | --- | --- |
 |use of at least one sensor in the phone | | Ximena lopez ||
-|answer type 2 questions| | Ximena Lopez | <img width="364" height="704" alt="image" src="https://github.com/user-attachments/assets/7f9ee0bc-b6ce-4d26be61-7029aab63786" /> <img width="373" height="719" alt="image" src="https://github.com/user-attachments/assets/dd005989-0e2e-46d0-824b-40e8d9e19016"/>|
+|answer type 2 questions| | Ximena Lopez | <img width="348" height="710" alt="image" src="https://github.com/user-attachments/assets/e464b5b0-b01d-4318-8234-a4a65ecd0215" /> <img width="373" height="719" alt="image" src="https://github.com/user-attachments/assets/dd005989-0e2e-46d0-824b-40e8d9e19016"/>|
 |are context aware| |  |
 |are considered smart features | |  |
 |allow users authentication | |  |
