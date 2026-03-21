@@ -73,6 +73,36 @@ This question helps sellers understand the level of interest and demand for thei
 - Added favorite toggle functionality in Android, allowing users to save or unsave products directly from the product detail screen
 - In the product detail screen, the owner sees how many users have saved their product, while other users see an interactive heart button to add or remove the product from their favorites
 
+
+Which categories are currently trending based on recent searches?
+
+#### Description
+This functionality allows users to identify the most popular categories based on recent search activity within the app.
+
+The system tracks user searches by category in the backend. These search events are stored and aggregated to determine which categories are currently trending.
+
+#### Implementation
+- Each time a user performs a search filtered by category, an event is stored in the backend.
+- The system aggregates the number of searches per category.
+- Categories are ranked based on search frequency.
+
+#### User Experience
+
+This information is presented in two ways:
+
+1. **Main Screen**  
+   Displays the top 5 most searched categories in the Trending categories.
+
+2. **Catalog Screen**  
+   Categories are ordered dynamically from most used to least used, improving filtering usability.
+
+####  Screenshots
+
+| Main View | Catalog View |
+|-----------|-------------|
+| <img width="325" height="727" alt="image" src="https://github.com/user-attachments/assets/87ed66ea-d621-4635-9373-73b6b4bbb50d" /> |<img width="336" height="740" alt="image" src="https://github.com/user-attachments/assets/c999ecc9-06da-4e13-99a3-46ea981f78a4" /> |
+
+
 ---
 
 # 2. All implemented features
@@ -306,36 +336,6 @@ They tap their NFC card against the device.
 The app reads the card and logs in automatically.
 The user is redirected to the home screen without typing anything.
 
-
-### Answer Type 2 Questions – Trending Categories
-#### Business Question
-Which categories are currently trending based on recent searches?
-
-#### Description
-This functionality allows users to identify the most popular categories based on recent search activity within the app.
-
-The system tracks user searches by category in the backend. These search events are stored and aggregated to determine which categories are currently trending.
-
-#### Implementation
-- Each time a user performs a search filtered by category, an event is stored in the backend.
-- The system aggregates the number of searches per category.
-- Categories are ranked based on search frequency.
-
-#### User Experience
-
-This information is presented in two ways:
-
-1. **Main Screen**  
-   Displays the top 5 most searched categories in the Trending categories.
-
-2. **Catalog Screen**  
-   Categories are ordered dynamically from most used to least used, improving filtering usability.
-
-####  Screenshots
-
-| Main View | Catalog View |
-|-----------|-------------|
-| <img width="325" height="727" alt="image" src="https://github.com/user-attachments/assets/87ed66ea-d621-4635-9373-73b6b4bbb50d" /> |<img width="336" height="740" alt="image" src="https://github.com/user-attachments/assets/c999ecc9-06da-4e13-99a3-46ea981f78a4" /> |
 
 ## User Authentication
 
