@@ -56,6 +56,24 @@ Every time any user opens a product detail screen, that event is recorded as a r
 | <img width="274" height="607" alt="image" src="https://github.com/user-attachments/assets/3a200bea-a2da-4a97-b2c6-3183461353d4" />|
 
 
+### * For a posted product, in the seller view, how many users have saved it as a favorite? *
+Description
+
+Every time any user marks a product as a favorite, that event is recorded. When the viewer is the seller (owner), instead of triggering a new favorite action, the app fetches the aggregated favorite count and displays it as a badge overlaid on the product image.
+
+#### Implementation
+Each favorite is stored in the users favorites list.
+When a non-owner taps the "favorite" action, the client fires a POST request. This call persists the favorite relationship and can also toggle (add/remove) depending on whether the product was already favorited. JWT is required to associate the action with a user.
+The backend exposes GET /favorites/product/:id/stats, which runs a COUNT(DISTINCT user_id) over all rows for that product and returns the total number of unique users who have favorited it, along with optional metadata such as the last favorited timestamp.
+When the product detail screen opens, the app decodes the locally stored JWT to extract the current user's ID and compares it against the product's sellerId.
+If the user is not the owner, they can add/remove the product from favorites. If the user is the owner, the stats endpoint is called and the count is stored in local state.
+
+#### User experience:
+Favorite count badge: Only visible to the owner. Rendered as a semi-transparent pill overlaid on the top-right corner of the hero image, showing a heart icon and the total number of users who have favorited the product. Completely hidden for non-owners.
+| Main View |
+|-----------|
+| <img width="451" height="514" alt="image" src="https://github.com/user-attachments/assets/28a6d92c-e201-40a7-bf76-0d4863cc9e72" /> |
+
 
 ## Kotlin
 
