@@ -300,7 +300,7 @@ Below is the list of all implemented features in AndesHub, grouped by functional
 ## Architecture Diagram 
 ![Untitled (2)](https://github.com/user-attachments/assets/1939b6bb-4500-4815-b0fd-fa00b332daec)
  
-###Rationale:
+### Rationale:
 
 We chose this approach because MVVM makes it much easier to react quickly to changes. The ViewModel sits in the middle, so when something changes in the data or logic, the UI updates cleanly without needing to touch a bunch of unrelated code.
 
@@ -308,6 +308,48 @@ On top of that, organizing everything into layers (View, ViewModel, backend, dat
 
 Including the backend and database in the diagram just gives the full picture of how data actually flows through the system, not just what happens on the mobile side. Overall, it’s a setup that helps us move faster without things getting messy.
 
+### Design Patterns
+
+#### DTO (Data Transfer Object)
+
+Listing, AuthUser, and OrderModel basically act as DTOs. They just move data between layers and expose fromJson / toJson. No business logic inside, just plain data holders.
+
+#### Provider as a lightweight DI / Service Locator
+
+In main.dart, MultiProvider registers all the ViewModels and injects them into the widget tree. It’s essentially acting as a simple IoC container without too much complexity.
+
+#### State Machine with Enum
+
+Each ViewModel uses enums to represent its state. It’s a simple but explicit way to manage UI states (loading, success, error, etc.) without things getting messy.
+
+#### Facade
+
+ApiService works as a facade over HTTP:
+
+Hides headers, timeouts, token injection, multipart, error handling, etc.
+From the outside, you just call something like createOrder(productId, quantity) without worrying about HTTP details
+Observer
+
+ChangeNotifier is basically the Observer pattern in action:
+
+notifyListeners() updates all subscribed Consumers
+Also used explicitly with addListener / removeListener (e.g., in login_view.dart and register_view.dart) to react to auth state changes
+
+#### Repository / Service Layer
+ApiService centralizes all HTTP calls → single source of truth for backend communication
+StorageService handles secure local storage
+ViewModels never call http.get directly, everything goes through these services
+
+#### Singleton (soft)
+ApiConfig uses only static members → behaves like a static Singleton
+StorageService._storage is static const, so the same FlutterSecureStorage instance is shared everywhere
+
+#### Factory Method
+
+Each model has a fromJson(...) factory constructor:
+
+Encapsulates how JSON is mapped into domain objects
+Keeps object creation clean and consistent
 ## Kotlin 
 
 ### Diagram
