@@ -90,16 +90,6 @@ This question helps sellers understand the level of interest and demand for thei
 
 ---
 
-## Design description
-
----
-
-## Diagrams
-
----
-
-## Diagrams Rationale
-
 
 ---
 
@@ -108,17 +98,6 @@ This question helps sellers understand the level of interest and demand for thei
 | --- | --- | --- | --- |
 | Flutter App | | | Nicolás Murillo |
 | Kotlin App | | |  |
-
----
-
-
-## Tactics
-
----
-
-# Rationale of architectural design choices
-
----
 
 ---
 
