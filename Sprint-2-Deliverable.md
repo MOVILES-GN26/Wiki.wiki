@@ -153,7 +153,8 @@ Below is the list of all implemented features in AndesHub, grouped by functional
 ![DiagramKotlin](https://github.com/user-attachments/assets/8d497e62-498f-4334-a81f-16a4d3a4731b)
 
 ### Components diagram
-[diagramacomp](https://github.com/user-attachments/assets/b000a7c0-29f5-491d-b2e9-4dbf6291903f)
+
+![diagramacomp](https://github.com/user-attachments/assets/b000a7c0-29f5-491d-b2e9-4dbf6291903f)
 
 
 
