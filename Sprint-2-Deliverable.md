@@ -1,10 +1,10 @@
 # Business Questions
 
 ## Flutter
-| # | Type | Business question | Implemented by |
-| --- | --- | --- | --- 
-| 1 | 2 | Which categories are currently trending based on recent searches? | Sofia Rozo | 
-| 2 | 2 | For a posted product, in the seller view, how many total views has it received? | Sofia Rozo | 
+| # | Type | Business question | Implemented by | Rationale |
+| --- | --- | --- | --- | --- |
+| 1 | 2 | Which categories are currently trending based on recent searches? | Sofia Rozo | Knowing which categories buyers search most frequently allows sellers to prioritize what they list and helps the platform surface relevant content, increasing the likelihood of a successful transaction. |
+| 2 | 2 | For a posted product, in the seller view, how many total views has it received? | Sofia Rozo | View count gives sellers a direct signal of their listing's visibility. If a product has many views but no buyers, the seller can adjust the price or description; if it has few views, they know discoverability is the problem. |
 
 
 
