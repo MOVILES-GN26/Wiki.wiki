@@ -194,14 +194,14 @@ AndesHub follows the MVVM (Model-View-ViewModel) architectural pattern, organize
 # Special features
 
 ## Flutter
-| Feature requirement | Feature description | Implemented by | Screenshots |
-| --- | --- | --- | --- |
-|use of at least one sensor in the phone | | Nicolás Murillo And Sofía Rozo | |
-|answer type 2 questions| | Nicolás Murillo And Sofía Rozo | |
-|are context aware| | Nicolás Murillo And Sofía Rozo | |
-|are considered smart features | | Nicolás Murillo And Sofía Rozo | |
-|allow users authentication | | Nicolás Murillo And Sofía Rozo | |
-|use external services | | Nicolás Murillo And Sofía Rozo | |
+| Feature requirement | Feature description | Implemented by |
+| --- | --- | --- | 
+|use of at least one sensor in the phone | Uses the device camera to capture product images when creating a listing, and uses the GPS sensor to detect the user's current location on campus and surface nearby products in the catalog | Sofía Rozo | 
+|answer type 2 questions| Which categories are currently trending based on recent searches?, shown on the Home screen. (2) For a posted product, how many total views has it received?, shown exclusively to the seller on the product detail screen| Sofía Rozo | 
+|are context aware| The app applies a time-based dynamic theme: light mode from 6 AM to 6 PM, and dark mode from 6 PM to 6 AM, adapting the UI automatically to ambient lighting conditions without any user intervention | Nicolás Murillo And Sofía Rozo | 
+|are considered smart features | Location-aware catalog that detects the user's position via GPS and highlights products available near their current campus building| Sofía Rozo | 
+|allow users authentication | Full authentication flow: registration with university email validation, login with JWT access and refresh tokens, and persistent session management using secure local storage | Nicolás Murillo And Sofía Rozo | 
+|use external services | MinIO (S3-compatible) for product image storage and retrieval; WhatsApp deep-link integration to contact sellers directly| Nicolás Murillo And Sofía Rozo | 
 
 ## Kotlin
 
