@@ -12,9 +12,9 @@
 
 | # | Type | Business question | Implemented by | Rationale |
 | --- | --- | --- | --- | --- |
-| 1 | 2 | For a user who has posted a product, how many days have passed since the last interaction with that product? | Ximena Lopez| --- |
-| 2 | 2 | For a posted product, in the seller view, how many total views has it received? | Ximena Lopez| --- |
-| 3 | 2 | Which categories are currently trending based on recent searches?  | Ximena Lopez| --- |
+| 1 | 2 | For a user who has posted a product, how many days have passed since the last interaction with that product? | Ximena Lopez| This metric allows sellers to understand how recently users have interacted with their products. A recent interaction indicates active interest, while longer inactivity may suggest the need to update or promote the listing. |
+| 2 | 2 | For a posted product, in the seller view, how many total views has it received? | Ximena Lopez| This metric helps sellers evaluate the visibility and reach of their products. A higher number of views indicates greater exposure, allowing sellers to assess product attractiveness and adjust pricing or descriptions accordingly. |
+| 3 | 2 | Which categories are currently trending based on recent searches?  | Ximena Lopez| This insight allows users to identify which categories are currently popular based on recent search activity. It improves product discovery and helps both buyers and sellers focus on high-demand categories. |
 | 4 | 2 | How many users have saved one of your posted products as a favorite? | María Juliana Ballesteros | By showing this count to sellers directly on the product detail screen, they can identify which listings generate the most engagement and make informed decisions about pricing or promotion. |
 
 
