@@ -264,6 +264,7 @@ AndesHub follows the MVVM (Model-View-ViewModel) architectural pattern, organize
 | Answer Type 2 Questions | Which categories are currently trending based on recent searches? | Ximena Lopez |
 | Context aware | The app detects the current time of day using the device's system clock and automatically switches to dark mode between 7:00 PM and 6:00 AM, without any user intervention. | María Juliana Ballesteros |
 | Smart features | When a user opens the Catalog screen without any active filters, the product list is automatically reordered to show products from categories relevant to their major first. | María Juliana Ballesteros |
+| Smart features | Dynamically reorganizes catalog categories based on recent user search activity, prioritizing the most frequently searched categories. This allows the system to adapt to user behavior and highlight the most relevant content, improving product discovery and user experience. | Ximena Lopez |
 | User authentication | Allows users to log in and manage their accounts securely | Santiago Pineda |
 | External services | Integrates backend APIs and third-party services | María Juliana Ballesteros, Ximena Lopez, Santiago Pineda  |
 | External services (WhatsApp Integration) | Allows users to contact sellers through WhatsApp by redirecting them to the app via a button in the interface | Ximena Lopez |
