@@ -287,6 +287,33 @@ Below is the list of all implemented features in AndesHub, grouped by functional
 <img width="1306" height="588" alt="image" src="https://github.com/user-attachments/assets/b2d04ad2-7f2a-471b-9a4c-d6ee75e203ac" />
 
 
+# Design of the analytics pipeline
+
+<img width="1306" height="588" alt="image" src="https://github.com/user-attachments/assets/b2d04ad2-7f2a-471b-9a4c-d6ee75e203ac" />
+
+
+* **Node 1: Data Source (Interaction)**
+    * **User Events:** Users interact with the **Flutter** or **Kotlin** apps.
+    * **Actions:** They trigger "Product Views" (opening a detail page) or "Category Searches" (filtering the catalog).
+* **Node 2: Frontend (Flutter & Kotlin)**
+    * **Dual-Framework:** Developing in both Flutter (cross-platform) and Kotlin (native Android).
+    * **Mechanism:** Sends REST HTTP POST calls to the NestJS API. If the call fails, it doesn't block the UI (silent errors).
+* **Node 3: Storage (PostgreSQL)**
+    * **Raw Tables:** Data is stored in two tables:
+        * `interactions`: Stores `product_id`, `user_id`, `seller_id`, and `viewed_at`.
+        * `category_searches`: Stores the `category` string and `searched_at`.
+* **Node 4: Processing (NestJS + TypeORM)**
+    * **On-Demand Queries:** Uses `TypeORM QueryBuilder` to calculate metrics only when requested.
+    * **Logic:** * **InteractionsService:** Runs `COUNT()` and `MAX(viewed_at)` for specific products.
+        * **TrendingService:** Runs `COUNT()` grouped by category, filtered by the last 7 days, and limited to the top 5.
+* **Node 5: Analyze (JSON Output)**
+    * **Data Formatting:** The backend transforms SQL results into clean JSON objects like:
+        * `{ views: 42, last_viewed: "2026-03-20..." }`
+        * `[{ category: "Electronics", count: 15 }, ...]`
+* **Node 6: Presentation (UI Consumption)**
+    * **Visuals:** Data is rendered as **badges** (eye icon for views, heart for favorites) or **trending chips**.
+    * **Logic:** Only the **seller** sees the analytics badges; buyers see a standard interface.
+
 
 ---
 
