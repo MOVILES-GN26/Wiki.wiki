@@ -294,6 +294,17 @@ Below is the list of all implemented features in AndesHub, grouped by functional
 
 ## Flutter
 
+## Architecture Diagram 
+![Untitled (2)](https://github.com/user-attachments/assets/1939b6bb-4500-4815-b0fd-fa00b332daec)
+ 
+###Rationale:
+
+We chose this approach because MVVM makes it much easier to react quickly to changes. The ViewModel sits in the middle, so when something changes in the data or logic, the UI updates cleanly without needing to touch a bunch of unrelated code.
+
+On top of that, organizing everything into layers (View, ViewModel, backend, database) keeps responsibilities clear and avoids tight coupling. Each part does its own job, which makes the app easier to maintain, test, and scale over time.
+
+Including the backend and database in the diagram just gives the full picture of how data actually flows through the system, not just what happens on the mobile side. Overall, it’s a setup that helps us move faster without things getting messy.
+
 ## Kotlin 
 
 ### Diagram
