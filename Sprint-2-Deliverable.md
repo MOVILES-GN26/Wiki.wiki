@@ -1,10 +1,10 @@
 # Business Questions
 
 ## Flutter
-| # | Type | Business question | Implemented by | Result/Visualization |
-| --- | --- | --- | --- | --- |
-| 1 | 2 | Which categories are currently trending based on recent searches? | Sofia Rozo | ejemplo,png |
-| 2 | 2 | For a posted product, in the seller view, how many total views has it received? | Sofia Rozo | |
+| # | Type | Business question | Implemented by |
+| --- | --- | --- | --- 
+| 1 | 2 | Which categories are currently trending based on recent searches? | Sofia Rozo | 
+| 2 | 2 | For a posted product, in the seller view, how many total views has it received? | Sofia Rozo | 
 
 
 
