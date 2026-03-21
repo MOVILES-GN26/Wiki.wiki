@@ -81,9 +81,6 @@ This question helps sellers understand the level of interest and demand for thei
 ## Flutter 
 
 
-## Flutter 
-
-
 ### Authentication
 - Onboarding: 3-slide intro with page indicators and navigation
 - Registration: university email validation (@uniandes.edu.co), major autocomplete, password strength validation
