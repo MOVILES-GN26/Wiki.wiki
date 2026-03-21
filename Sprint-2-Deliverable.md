@@ -262,6 +262,35 @@ This information is presented in two ways:
 |-----------|-------------|
 | <img width="325" height="727" alt="image" src="https://github.com/user-attachments/assets/87ed66ea-d621-4635-9373-73b6b4bbb50d" /> |<img width="336" height="740" alt="image" src="https://github.com/user-attachments/assets/c999ecc9-06da-4e13-99a3-46ea981f78a4" /> |
 
+# User Authentication
+
+**Description**
+
+This functionality allows users to securely register, log in, and manage their accounts within the app. Authentication is handled via JWT (JSON Web Tokens) and supports both standard credential-based login and NFC-based login using a physical card.
+
+**Implementation**
+
+- Register: Users provide their full name, university email (@uniandes.edu.co), major, phone number, and password. The backend validates the data, hashes the password using bcrypt, and returns a JWT access token and refresh token.
+
+- Login: Users authenticate with their email and password. The backend verifies the credentials and returns tokens, which are stored securely using EncryptedSharedPreferences.
+
+- NFC Login: Users can tap an NFC card containing their credentials to log in automatically, without manually entering their email and password.
+Session Management: The SessionManager class handles storing and retrieving the JWT token, user data, and session state. On app launch, if a valid token exists, the user is taken directly to the home screen.
+
+- Token Injection: The RetrofitClient uses an OkHttp interceptor to automatically attach the Authorization: Bearer <token> header to every authenticated request.
+
+**User Experience**
+
+The user opens the app and sees the login screen.
+They enter their credentials or tap their NFC card.
+On success, they are redirected to the home screen.
+On logout, the session is cleared and the user is returned to the login screen.
+
+**Security Considerations**
+
+Passwords are hashed with bcrypt on the backend.
+Tokens are stored in EncryptedSharedPreferences using AES256 encryption.
+All authenticated endpoints are protected with JwtAuthGuard on the backend.
 
 
 # Ethics Video
