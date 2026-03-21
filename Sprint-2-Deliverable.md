@@ -149,7 +149,7 @@ Below is the list of all implemented features in AndesHub, grouped by functional
 
 ### Diagram
 
-<img width="1178" height="800" alt="image" src="https://github.com/user-attachments/assets/8d497e62-498f-4334-a81f-16a4d3a4731b" />
+![DiagramKotlin](https://github.com/user-attachments/assets/8d497e62-498f-4334-a81f-16a4d3a4731b)
 
 
 
