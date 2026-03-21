@@ -285,7 +285,8 @@ Below is the list of all implemented features in AndesHub, grouped by functional
 
 # Design of the analytics pipeline
 
-<img width="1306" height="588" alt="image" src="https://github.com/user-attachments/assets/b2d04ad2-7f2a-471b-9a4c-d6ee75e203ac" />
+<img width="1414" height="2000" alt="ANalytics pipeline" src="https://github.com/user-attachments/assets/f1604be8-4061-4a74-a756-8d2811dfc5af" />
+
 
 
 
