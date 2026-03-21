@@ -207,6 +207,7 @@ AndesHub follows the MVVM (Model-View-ViewModel) architectural pattern, organize
 | Smart features | When a user opens the Catalog screen without any active filters, the product list is automatically reordered to show products from categories relevant to their major first. | María Juliana Ballesteros |
 | User authentication | Allows users to log in and manage their accounts securely | Santiago Pineda |
 | External services | Integrates backend APIs and third-party services | María Juliana Ballesteros, Ximena Lopez, Santiago Pineda  |
+| External services (WhatsApp Integration) | Allows users to contact sellers through WhatsApp by redirecting them to the app via a button in the interface | Ximena Lopez |
 
 ### Use of Phone Sensor – Camera
 
