@@ -332,6 +332,8 @@ On top of that, organizing everything into layers (View, ViewModel, backend, dat
 Including the backend and database in the diagram just gives the full picture of how data actually flows through the system, not just what happens on the mobile side. Overall, it’s a setup that helps us move faster without things getting messy.
 
 ### Design Patterns
+<img width="1536" height="1024" alt="80d7ddb9-a49e-421e-ad62-0734ed59ea86" src="https://github.com/user-attachments/assets/2d451ae7-0835-4b02-87bb-c1cd4195339f" />
+
 
 #### DTO (Data Transfer Object)
 
