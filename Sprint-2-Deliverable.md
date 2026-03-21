@@ -336,12 +336,12 @@ notifyListeners() updates all subscribed Consumers
 Also used explicitly with addListener / removeListener (e.g., in login_view.dart and register_view.dart) to react to auth state changes
 
 #### Repository / Service Layer
-ApiService centralizes all HTTP calls → single source of truth for backend communication
+ApiService centralizes all HTTP calls. Single source of truth for backend communication
 StorageService handles secure local storage
 ViewModels never call http.get directly, everything goes through these services
 
 #### Singleton (soft)
-ApiConfig uses only static members → behaves like a static Singleton
+ApiConfig uses only static members. Behaves like a static Singleton
 StorageService._storage is static const, so the same FlutterSecureStorage instance is shared everywhere
 
 #### Factory Method
