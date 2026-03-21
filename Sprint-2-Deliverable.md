@@ -312,14 +312,6 @@ AndesHub follows the MVVM (Model-View-ViewModel) architectural pattern, organize
 
 ---
 
-## Architectural and design Patterns
-| Used in | Pattern name | Description | Implemented by|
-| --- | --- | --- | --- |
-| Flutter App | | | Nicolás Murillo |
-| Kotlin App | | |  |
-
----
-
 # Special features
 
 ## Flutter
