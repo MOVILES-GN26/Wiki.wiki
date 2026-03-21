@@ -240,6 +240,23 @@ https://github.com/user-attachments/assets/53d669b7-4870-453f-973d-3732687b4342
 This feature simplifies the product listing process by allowing users to quickly capture and upload images without leaving the app, improving usability and efficiency.
 
 
+## NFC Login – Use of Phone Sensor
+
+**Description**
+
+Users can log in by tapping a physical NFC card against their device, simulating the experience of using a student ID card to access the platform.
+Implementation
+
+The app uses the device's NFC sensor to read a physical card that contains the user's credentials. When the card is detected while the login screen is open, the app reads the information and triggers the login automatically, without the user having to type anything. On the backend, a dedicated endpoint handles this type of authentication separately from the standard login flow.
+
+**User Experience**
+
+The user opens the app and stays on the login screen.
+They tap their NFC card against the device.
+The app reads the card and logs in automatically.
+The user is redirected to the home screen without typing anything.
+
+
 ### Answer Type 2 Questions – Trending Categories
 #### Business Question
 Which categories are currently trending based on recent searches?
@@ -270,11 +287,11 @@ This information is presented in two ways:
 |-----------|-------------|
 | <img width="325" height="727" alt="image" src="https://github.com/user-attachments/assets/87ed66ea-d621-4635-9373-73b6b4bbb50d" /> |<img width="336" height="740" alt="image" src="https://github.com/user-attachments/assets/c999ecc9-06da-4e13-99a3-46ea981f78a4" /> |
 
-# User Authentication
+## User Authentication
 
 **Description**
 
-This functionality allows users to securely register, log in, and manage their accounts within the app. Authentication is handled via JWT (JSON Web Tokens) and supports both standard credential-based login and NFC-based login using a physical card.
+This functionality allows users to securely register, log in, and manage their accounts within the app. Authentication is handled via JWT (JSON Web Tokens) and supports both standard credentials systems login and NFC-based login using a physical card.
 
 **Implementation**
 
@@ -282,17 +299,7 @@ This functionality allows users to securely register, log in, and manage their a
 
 - Login: Users authenticate with their email and password. The backend verifies the credentials and returns tokens, which are stored securely using EncryptedSharedPreferences.
 
-- NFC Login: Users can tap an NFC card containing their credentials to log in automatically, without manually entering their email and password.
-Session Management: The SessionManager class handles storing and retrieving the JWT token, user data, and session state. On app launch, if a valid token exists, the user is taken directly to the home screen.
-
 - Token Injection: The RetrofitClient uses an OkHttp interceptor to automatically attach the Authorization: Bearer <token> header to every authenticated request.
-
-**User Experience**
-
-The user opens the app and sees the login screen.
-They enter their credentials or tap their NFC card.
-On success, they are redirected to the home screen.
-On logout, the session is cleared and the user is returned to the login screen.
 
 **Security Considerations**
 
