@@ -44,7 +44,7 @@ Every time any user opens a product detail screen, that event is recorded as a r
 - Each view is stored as a row in the interactions table, capturing the product ID, the viewer's user ID (nullable for anonymous users), the seller ID, and a timestamp.
 - When a non-owner opens a product, the client fires a POST /interactions/view request. The call is fire-and-forget — errors are silently ignored so a failed save never blocks the UI. JWT is optional, allowing anonymous views to be recorded.
 - The backend exposes GET /interactions/product/:id/stats, which runs a COUNT(*) over all rows for that product and returns the total view count, the last viewed timestamp, and the last viewer's ID. This endpoint is exempt from rate limiting.
-- When the product detail screen opens, the app decodes the locally stored JWT to extract the current user's ID (sub claim) — no extra network call. It then compares that ID against the product's sellerId.
+- When the product detail screen opens, the app decodes the locally stored JWT to extract the current user's ID. It then compares that ID against the product's sellerId.
 - If the user is not the owner, a view is registered. If the user is the owner, the stats endpoint is called instead and the count is stored in local state.
 #### User experience:
 
