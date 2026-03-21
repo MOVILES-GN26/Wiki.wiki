@@ -162,6 +162,17 @@ AndesHub follows the MVVM (Model-View-ViewModel) architectural pattern, organize
 
 **Data layer** handles all the low-level details: RetrofitClient sends HTTP requests to the NestJS backend with a JWT interceptor that automatically attaches the auth token to every request, SessionManager persists the user's token and profile data securely using EncryptedSharedPreferences, and the domain models (Product, Store, UserProfile) define the data structures used across the entire app.
 
+## Architectural and design Patterns
+
+- **MVVM (Model-View-ViewModel)** is the core architectural pattern of the app. It separates the UI from the business logic, making each layer independently testable and maintainable. Jetpack Compose integrates natively with this pattern through `StateFlow` and `collectAsState()`.
+- **Observer pattern** connects the UI layer with the ViewModel layer. Each screen observes a `StateFlow` exposed by its ViewModel — when the state changes, the UI recomposes automatically without any manual refresh calls. This is implemented via Kotlin's `collectAsState()` and `collectAsStateWithLifecycle()`, which ensure the UI only updates when the screen is visible, avoiding unnecessary recompositions.
+- **Repository pattern** decouples the ViewModels from the data sources. Each ViewModel delegates data access to a repository, which means switching from REST to GraphQL or adding local caching with Room would only require changes in the repository — not in the ViewModel or the UI.
+- **Factory pattern** is used to instantiate ViewModels that require constructor parameters like `Context`. A `ViewModelProvider.Factory` is passed when creating the ViewModel so Android's lifecycle system can manage it correctly.
+- **Singleton pattern** is applied to `RetrofitClient` and `SessionManager`. Both are declared as Kotlin `object`, ensuring a single instance exists throughout the app's lifetime. This guarantees that the JWT token is always read from the same source and that HTTP clients are not recreated on every request.
+- **Unidirectional data flow** is enforced as an architectural tactic across all layers. Data only moves downward (from backend to UI) and user events only move upward (from UI to backend). No layer skips another — the UI never calls the API directly, and the repository never touches the UI.
+- **State pattern** is used within each screen to manage UI states explicitly. Every ViewModel exposes a sealed class with states like `Loading`, `Success`, and `Error`, so the UI always knows exactly what to render and there are no ambiguous intermediate states.
+
+
 ---
 
 ## Architectural and design Patterns
