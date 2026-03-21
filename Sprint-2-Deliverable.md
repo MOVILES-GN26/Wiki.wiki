@@ -50,6 +50,12 @@ Every time any user opens a product detail screen, that event is recorded as a r
 
 - View count badge: Only visible to the owner. Rendered as a semi-transparent pill overlaid on the top-right corner of the hero image, showing an eye icon and the total view count. Completely hidden for non-owners.
 
+| Main View |
+|-----------|
+| <img width="274" height="607" alt="image" src="https://github.com/user-attachments/assets/3a200bea-a2da-4a97-b2c6-3183461353d4" />|
+
+
+
 ## Kotlin
 
 | # | Type | Business question | Implemented by | Rationale |
