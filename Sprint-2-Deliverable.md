@@ -201,7 +201,7 @@ AndesHub follows the MVVM (Model-View-ViewModel) architectural pattern, organize
 |--------------------|------------|----------------|
 | Use of phone sensor | Uses the device camera to capture images for product image to crate | Ximena Lopez |
 | Answer Type 2 Questions | Which categories are currently trending based on recent searches? | Ximena Lopez |
-| Context aware | | - |
+| Context aware | The app detects the current time of day using the device's system clock and automatically switches to dark mode between 7:00 PM and 6:00 AM, without any user intervention. | María Juliana Ballesteros |
 | Smart features |  | - |
 | User authentication | Allows users to log in and manage their accounts securely | - |
 | External services | Integrates backend APIs and third-party services | - |
