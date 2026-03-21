@@ -84,8 +84,6 @@ This question helps sellers understand the level of interest and demand for thei
  
 Below is the list of all implemented features in AndesHub, grouped by functionality domain.
 
----
-
 ### 1. User Authentication & Security
 - User authentication and authorization via REST API
 - Secure session management using EncryptedSharedPreferences
