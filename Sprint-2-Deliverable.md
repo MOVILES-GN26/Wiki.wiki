@@ -16,7 +16,7 @@
 | 2 | 2 | For a posted product, in the seller view, how many total views has it received? | Ximena Lopez| --- |
 | 3 | 2 | Which categories are currently trending based on recent searches?  | Ximena Lopez| --- |
 | 4 | 2 | How many users have saved one of your posted products as a favorite? | María Juliana Ballesteros | By showing this count to sellers directly on the product detail screen, they can identify which listings generate the most engagement and make informed decisions about pricing or promotion. |
-| 5 | | | | |
+
 
 ### * For a user who has posted a product, how many days have passed since the last interaction (view or message) with that product?
 
