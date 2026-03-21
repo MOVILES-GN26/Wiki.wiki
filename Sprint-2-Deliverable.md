@@ -282,10 +282,6 @@ Below is the list of all implemented features in AndesHub, grouped by functional
 
 ---
 
-# Design of the analytics pipeline
-
-<img width="1306" height="588" alt="image" src="https://github.com/user-attachments/assets/b2d04ad2-7f2a-471b-9a4c-d6ee75e203ac" />
-
 
 # Design of the analytics pipeline
 
@@ -293,7 +289,7 @@ Below is the list of all implemented features in AndesHub, grouped by functional
 
 
 * **Node 1: Data Source (Interaction)**
-    * **User Events:** Users interact with the **Flutter** or **Kotlin** apps.
+    * **User Events:** Users interact with the Flutter or Kotlin apps.
     * **Actions:** They trigger "Product Views" (opening a detail page) or "Category Searches" (filtering the catalog).
 * **Node 2: Frontend (Flutter & Kotlin)**
     * **Dual-Framework:** Developing in both Flutter (cross-platform) and Kotlin (native Android).
@@ -311,8 +307,8 @@ Below is the list of all implemented features in AndesHub, grouped by functional
         * `{ views: 42, last_viewed: "2026-03-20..." }`
         * `[{ category: "Electronics", count: 15 }, ...]`
 * **Node 6: Presentation (UI Consumption)**
-    * **Visuals:** Data is rendered as **badges** (eye icon for views, heart for favorites) or **trending chips**.
-    * **Logic:** Only the **seller** sees the analytics badges; buyers see a standard interface.
+    * **Visuals:** Data is rendered as badges (eye icon for views, heart for favorites) or trending chips.
+    * **Logic:** Only the seller sees the analytics badges; buyers see a standard interface.
 
 
 ---
