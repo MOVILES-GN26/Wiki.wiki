@@ -493,3 +493,4 @@ Endpoints: The backend exposes resources for authentication, product management,
 
 # Ethics Video
 
+https://youtu.be/9sgqnAJBj0c?si=Zee1RquDN5_yKoTf
