@@ -7,6 +7,36 @@
 | 2 | 2 | For a posted product, in the seller view, how many total views has it received? | Sofia Rozo | View count gives sellers a direct signal of their listing's visibility. If a product has many views but no buyers, the seller can adjust the price or description; if it has few views, they know discoverability is the problem. |
 
 
+### * Which categories are currently trending based on recent searches?
+
+#### Description
+This functionality allows users to identify the most popular categories based on recent search activity within the app. The system tracks user searches by category in the backend. 
+
+#### Implementation
+- Each time a user performs a search filtered by category, an event is stored in the backend.
+- The system aggregates the number of searches per category.
+- Categories are ranked based on search frequency.
+
+#### User Experience
+
+This information is presented in two ways:
+
+1. **Main Screen**  
+   Displays the top 5 most searched categories in the Trending categories.
+
+2. **Catalog Screen**  
+   Categories are ordered dynamically from most used to least used, improving filtering usability.
+
+####  Screenshots
+
+| Main View | Catalog View |
+|-----------|-------------|
+| 
+<img width="430" height="967" alt="image" src="https://github.com/user-attachments/assets/e19b13f5-8eb8-4ffe-b47e-4acb17af8050" />
+ | 
+<img width="444" height="970" alt="image" src="https://github.com/user-attachments/assets/245d4a0d-3335-4bbf-b88d-4986784fbffb" />
+|
+
 
 ## Kotlin
 
