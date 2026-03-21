@@ -151,7 +151,7 @@ Below is the list of all implemented features in AndesHub, grouped by functional
 
 ![DiagramKotlin](https://github.com/user-attachments/assets/8d497e62-498f-4334-a81f-16a4d3a4731b)
 
-####MVVM Architecture 
+###MVVM Architecture 
 AndesHub follows the MVVM (Model-View-ViewModel) architectural pattern, organized in four layers that communicate in a single direction: data flows downward and user events travel upward. This unidirectional flow makes the app predictable and easier to debug, since each layer has a single responsibility.
 
 **UI layer** contains all the Compose screens, reusable components like ProductCard and SearchBar, and the navigation system. This layer only does two things: display what the ViewModel tells it to display, and forward user actions (like tapping a button) back up to the ViewModel. It never talks directly to the backend.
