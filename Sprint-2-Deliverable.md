@@ -1,4 +1,4 @@
-# Business Questions
+# 1. Business Questions
 
 ## Flutter
 | # | Type | Business question | Implemented by | Rationale |
@@ -76,7 +76,7 @@ This question helps sellers understand the level of interest and demand for thei
 #### Evidence
 ---
 
-# All implemented features
+# 2. All implemented features
 
 ## Flutter 
 
@@ -92,7 +92,6 @@ Below is the list of all implemented features in AndesHub, grouped by functional
 - Automatic authorization interceptor (Bearer token injection)
 - User profile retrieval and display
 
----
 
 ### 2. Product Discovery & Management
 - Dynamic product catalog with pagination
@@ -101,7 +100,6 @@ Below is the list of all implemented features in AndesHub, grouped by functional
 - Product detail view with descriptions and location
 - Remote image loading and caching using Coil
 
----
 
 ### 3. Seller Tools & Inventory
 - Product creation flow (title, description, price)
@@ -109,7 +107,6 @@ Below is the list of all implemented features in AndesHub, grouped by functional
 - Seller dashboard for product monitoring
 - Store creation and management
 
----
 
 ### 4. Engagement & Social Features
 - Favorites system (save products)
@@ -117,7 +114,6 @@ Below is the list of all implemented features in AndesHub, grouped by functional
 - Interaction tracking (views analytics excluding owner)
 - External contact via WhatsApp
 
----
 
 ### 5. Advanced UI/UX Features
 - Context-aware dynamic theming (light/dark mode)
@@ -125,7 +121,6 @@ Below is the list of all implemented features in AndesHub, grouped by functional
 - Reactive UI updates with Kotlin Flows
 - Material Design 3 implementation
 
----
 
 ### 6. Technical / Architectural Features
 - RESTful API integration (NestJS backend)
