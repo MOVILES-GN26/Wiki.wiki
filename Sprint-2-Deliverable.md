@@ -33,6 +33,23 @@ This information is presented in two ways:
 | <img width="274" height="607" alt="image" src="https://github.com/user-attachments/assets/e19b13f5-8eb8-4ffe-b47e-4acb17af8050" /> | <img width="274" height="607" alt="image" src="https://github.com/user-attachments/assets/245d4a0d-3335-4bbf-b88d-4986784fbffb" /> |
 
 
+### * For a posted product, in the seller view, how many total views has it received?
+
+#### Description
+
+Every time any user opens a product detail screen, that event is recorded as a row in the interactions table. When the opener is the seller (owner), instead of recording a new view, the app fetches the aggregated view count and displays it as a badge overlaid on the product image.
+
+#### Implementation
+
+- Each view is stored as a row in the interactions table, capturing the product ID, the viewer's user ID (nullable for anonymous users), the seller ID, and a timestamp.
+- When a non-owner opens a product, the client fires a POST /interactions/view request. The call is fire-and-forget — errors are silently ignored so a failed save never blocks the UI. JWT is optional, allowing anonymous views to be recorded.
+- The backend exposes GET /interactions/product/:id/stats, which runs a COUNT(*) over all rows for that product and returns the total view count, the last viewed timestamp, and the last viewer's ID. This endpoint is exempt from rate limiting.
+- When the product detail screen opens, the app decodes the locally stored JWT to extract the current user's ID (sub claim) — no extra network call. It then compares that ID against the product's sellerId.
+- If the user is not the owner, a view is registered. If the user is the owner, the stats endpoint is called instead and the count is stored in local state.
+#### User experience:
+
+- View count badge: Only visible to the owner. Rendered as a semi-transparent pill overlaid on the top-right corner of the hero image, showing an eye icon and the total view count. Completely hidden for non-owners.
+
 ## Kotlin
 
 | # | Type | Business question | Implemented by | Rationale |
