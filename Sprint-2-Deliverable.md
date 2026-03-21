@@ -88,12 +88,10 @@ This question helps sellers understand the level of interest and demand for thei
 - Auth Gate: determines initial screen on startup, validates token, auto-refreshes when expired, handles logout
 
 ### Home
-- Hero banner with gradient overlay
-- Trending categories fetched from API with Material icons
+- Trending categories.
 - Recent listings carousel: horizontal scroll, cached images, tap to detail
 
 ### Catalog
-- Product grid: 2-column layout, pull-to-refresh, loading/error states
 - Search bar: text input for product search
 - Filters: category chips, price sort (low/high), condition filter, multi-filter bottom sheet with clear all
 - Category strip: horizontal scrollable icons with selection highlight
@@ -114,7 +112,6 @@ This question helps sellers understand the level of interest and demand for thei
 
 ### Profile
 - Profile display: avatar, name, major, email
-- My listings grid: 2-column, tap to detail
 - Edit profile: name, major, avatar upload from gallery, optional password change
 - Delete listing: confirmation dialog, auto-removes from list
 - Logout
@@ -122,7 +119,6 @@ This question helps sellers understand the level of interest and demand for thei
 ### Navigation
 - Bottom nav bar: 5 tabs (Home, Catalog, Post, Favorites, Profile)
 - Post tab opens as full-screen modal dialog
-- IndexedStack preserves state across tab switches
 
 ### Core Services
 - API Service: auth, products, profile, image upload, trending, stats endpoints
@@ -135,6 +131,10 @@ This question helps sellers understand the level of interest and demand for thei
 - Custom color scheme: gold/olive accents, Plus Jakarta Sans font, Material 3
 - Consistent feedback: loading spinners, inline validation errors, snackbars, pull-to-refresh
 
+### 6. Technical / Architectural Features
+- RESTful API integration (NestJS backend)
+- MVVM architecture with UDF
+- Asynchronous processing using Kotlin Coroutines
 
 ## Kotlin 
  
