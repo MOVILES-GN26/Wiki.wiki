@@ -285,7 +285,7 @@ Below is the list of all implemented features in AndesHub, grouped by functional
 
 # Design of the analytics pipeline
 
-<img width="1414" height="2000" alt="ANalytics pipeline" src="https://github.com/user-attachments/assets/f1604be8-4061-4a74-a756-8d2811dfc5af" />
+<img width="800" height="1600" alt="ANalytics pipeline" src="https://github.com/user-attachments/assets/f1604be8-4061-4a74-a756-8d2811dfc5af" />
 
 
 
@@ -302,7 +302,7 @@ Below is the list of all implemented features in AndesHub, grouped by functional
         * `category_searches`: Stores the `category` string and `searched_at`.
 * Node 4: Processing (NestJS + TypeORM)
     * **On-Demand Queries:** Uses `TypeORM QueryBuilder` to calculate metrics only when requested.
-    * **Logic:** * **InteractionsService:** Runs `COUNT()` and `MAX(viewed_at)` for specific products.
+    * **Logic:**  **InteractionsService:** Runs `COUNT()` and `MAX(viewed_at)` for specific products.
         * **TrendingService:** Runs `COUNT()` grouped by category, filtered by the last 7 days, and limited to the top 5.
 * Node 5: Analyze (JSON Output)
     * **Data Formatting:** The backend transforms SQL results into clean JSON objects like:
