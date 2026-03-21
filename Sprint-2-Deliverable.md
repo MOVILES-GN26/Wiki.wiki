@@ -292,6 +292,21 @@ Passwords are hashed with bcrypt on the backend.
 Tokens are stored in EncryptedSharedPreferences using AES256 encryption.
 All authenticated endpoints are protected with JwtAuthGuard on the backend.
 
+# Connection with Backend Services
+
+**Description**
+
+The app connects to a NestJS backend through a REST API. Retrofit handles all HTTP communication, with a single centralized client that manages the base URL and automatically attaches the auth token to every request.
+
+**Implementation**
+
+Retrofit + OkHttp: RetrofitClient is a singleton that sets up Retrofit with Gson for JSON parsing. An OkHttp interceptor reads the stored JWT and adds the Authorization header on every outgoing request, so individual calls don't need to worry about authentication.
+Service Interfaces: API endpoints are declared in ApiService and AuthService using Retrofit annotations. This keeps the endpoint definitions clean and separate from the business logic.
+
+Each feature has its own repository that calls the API and wraps the result in Result<T>. HTTP errors from the backend (like 401 or 409) are caught as HttpException and the error message is extracted from the response body to show to the user. Generic network failures fall back to a connection error message.
+
+Endpoints: The backend exposes resources for authentication, product management, user profiles, stores, and interaction tracking. Each group follows standard REST conventions, using GET, POST, PATCH, and DELETE depending on the operation.
+
 
 # Ethics Video
 
