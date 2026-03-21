@@ -30,7 +30,7 @@ This information is presented in two ways:
 #### Screenshots
 | Main View | Catalog View |
 |-----------|-------------|
-| <img width="430" height="967" alt="image" src="https://github.com/user-attachments/assets/e19b13f5-8eb8-4ffe-b47e-4acb17af8050" /> | <img width="444" height="970" alt="image" src="https://github.com/user-attachments/assets/245d4a0d-3335-4bbf-b88d-4986784fbffb" /> |
+| <img width="274" height="607" alt="image" src="https://github.com/user-attachments/assets/e19b13f5-8eb8-4ffe-b47e-4acb17af8050" /> | <img width="274" height="607" alt="image" src="https://github.com/user-attachments/assets/245d4a0d-3335-4bbf-b88d-4986784fbffb" /> |
 
 
 ## Kotlin
