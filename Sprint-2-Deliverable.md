@@ -80,6 +80,65 @@ This question helps sellers understand the level of interest and demand for thei
 
 ## Flutter 
 
+
+## Flutter 
+
+
+### Authentication
+- Onboarding: 3-slide intro with page indicators and navigation
+- Registration: university email validation (@uniandes.edu.co), major autocomplete, password strength validation
+- Login: JWT-based session with access/refresh tokens, password visibility toggle
+- Auth Gate: determines initial screen on startup, validates token, auto-refreshes when expired, handles logout
+
+### Home
+- Hero banner with gradient overlay
+- Trending categories fetched from API with Material icons
+- Recent listings carousel: horizontal scroll, cached images, tap to detail
+
+### Catalog
+- Product grid: 2-column layout, pull-to-refresh, loading/error states
+- Search bar: text input for product search
+- Filters: category chips, price sort (low/high), condition filter, multi-filter bottom sheet with clear all
+- Category strip: horizontal scrollable icons with selection highlight
+- Location-based "Near you" section: shows products near user's current campus building via GPS
+
+### Product Detail
+- Full product info: hero image, title, price, condition, description, location
+- Seller info: name, major, avatar
+- View count badge: visible only to the product owner
+- Automatic view registration: registered only when a non-owner opens the product
+
+### Post an Item
+- Photo capture: camera or gallery, preview, remove
+- Form: title, description, category autocomplete, condition chips, building location autocomplete, price
+- Post as: choose between Personal Profile or a Store
+- Full validation: all fields required, character limits enforced
+- Auto-navigate to Home on successful submission
+
+### Profile
+- Profile display: avatar, name, major, email
+- My listings grid: 2-column, tap to detail
+- Edit profile: name, major, avatar upload from gallery, optional password change
+- Delete listing: confirmation dialog, auto-removes from list
+- Logout
+
+### Navigation
+- Bottom nav bar: 5 tabs (Home, Catalog, Post, Favorites, Profile)
+- Post tab opens as full-screen modal dialog
+- IndexedStack preserves state across tab switches
+
+### Core Services
+- API Service: auth, products, profile, image upload, trending, stats endpoints
+- Storage Service: secure token persistence
+- Location Service: GPS permission handling, campus boundary check, nearest building + nearby buildings calculation
+- Image Picker: camera/gallery with compression
+
+### Design
+- Context-aware theme: light mode 6 AM–6 PM, dark mode 6 PM–6 AM
+- Custom color scheme: gold/olive accents, Plus Jakarta Sans font, Material 3
+- Consistent feedback: loading spinners, inline validation errors, snackbars, pull-to-refresh
+
+
 ## Kotlin 
  
 Below is the list of all implemented features in AndesHub, grouped by functionality domain.
