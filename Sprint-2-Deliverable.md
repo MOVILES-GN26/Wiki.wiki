@@ -61,7 +61,7 @@ This question helps sellers measure the visibility and engagement of their produ
 |-----------|-------------|
 |<img width="274" height="607" alt="image" src="https://github.com/user-attachments/assets/0cce128f-fcf8-410b-b90a-cd0f64476c13" /> | <img width="274" height="274" alt="image" src="https://github.com/user-attachments/assets/f44488b0-93f8-41bc-95cc-339db39df5da "/> |
 
-### How many users have saved one of your posted products as a favorite?
+### * How many users have saved one of your posted products as a favorite?
 
 #### Description
 
@@ -74,7 +74,7 @@ This question helps sellers understand the level of interest and demand for thei
 - In the product detail screen, the owner sees how many users have saved their product, while other users see an interactive heart button to add or remove the product from their favorites
 
 
-Which categories are currently trending based on recent searches?
+### * Which categories are currently trending based on recent searches?
 
 #### Description
 This functionality allows users to identify the most popular categories based on recent search activity within the app.
@@ -164,6 +164,9 @@ This information is presented in two ways:
 - Custom color scheme: gold/olive accents, Plus Jakarta Sans font, Material 3
 - Consistent feedback: loading spinners, inline validation errors, snackbars, pull-to-refresh
 
+### 6. Technical / Architectural Features
+- RESTful API integration (NestJS backend)
+- MVVM architecture
 
 ## Kotlin 
  
