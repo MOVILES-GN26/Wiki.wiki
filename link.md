@@ -140,3 +140,54 @@ We use SharedPreferences to store lightweight preferences.
 This preference remains active even after closing and reopening the app.
 
 ---
+
+## e. Multi-threading Strategy
+
+To keep the app fast and smooth, we use **Kotlin Coroutines** to handle heavy tasks in the background without freezing the screen.
+
+- **Coroutines and Dispatchers:** We use `viewModelScope.launch(Dispatchers.IO)` for all heavy tasks in the **Product module**. This includes:
+
+  - **Room & Files:** Saving visited products to the database and writing product drafts to a local file.
+  - **Retrofit:** Making API calls to fetch or post products.
+
+  **Result:** By doing this on the IO thread, the user interface remains responsive and never freezes while waiting for data.
+
+- **Advanced Parallel Strategy:** In `ProductViewModel.kt`, we implemented an optimized loading strategy using `async` and `await` inside a `supervisorScope`.
+
+  - **How it works:** When opening the Catalog screen, the app starts two separate background tasks at the same time:
+    1. Fetch the Product List  
+    2. Fetch the Trending Categories
+
+  - **Benefit:** Instead of waiting for one task to finish before starting the next, both run in parallel. This significantly improves loading speed for the user.
+
+---
+
+## f. Caching Strategies
+
+We implemented caching strategies to improve loading speed, reduce unnecessary backend requests, and provide a smoother user experience.
+
+- **Image Caching – Coil:** We integrated the **Coil** library, which automatically manages:
+
+  - Memory cache  
+  - Disk cache  
+
+  **Benefit:** Product images load faster, especially when users revisit products or navigate repeatedly through the Catalog.
+
+- **Manual In-Memory Cache – LRU Cache:** We implemented a custom `ProductCache` using:
+
+```kotlin id="sj8v7z"
+android.util.LruCache
+
+ **Design Decision:** Following the 20% memory rule, cache size is dynamically calculated as:
+maxMemory / 5
+
+This uses approximately 20% of the available RAM.
+
+- **Use Case:** Frequently requested product statistics or temporary product data can be retrieved instantly from memory without requiring:
+New API calls
+New Room queries
+- **Benefits:**
+Faster navigation
+Lower backend load
+Better responsiveness
+Improved perceived performance
