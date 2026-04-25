@@ -22,7 +22,7 @@ For Sprint 3, AndesHub manages eventual connectivity scenarios in the main flows
 ## Flutter 
 ### Managed Scenarios
 
-#### **Offline access to recently viewed products in Home and Catalog**
+#### **1. Offline access to recently viewed products in Home and Catalog**
 
 When the user opens products in detail, the app stores those products locally using Hive. If the user later loses internet connection, the app can still show recently viewed products in the Home and Catalog screens.
 
@@ -41,7 +41,7 @@ When the user opens products in detail, the app stores those products locally us
 **Reasoning:** This strategy improves availability because users can continue browsing products they recently interacted with, even if the backend or internet connection is unavailable. Students between buildings with WiFi drops can still see what they were searching for.
 
 
-#### **Local filtering in Catalog when offline**
+#### **2. Local filtering in Catalog when offline**
 
 In the Catalog screen, when there is no internet connection, filters are applied over the products stored locally in Hive.
 
