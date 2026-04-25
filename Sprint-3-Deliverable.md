@@ -803,6 +803,29 @@ How it works (in plain words): Instead of waiting for the product list to finish
 
 - **Why it matters:** This significantly reduces the initial loading time by roughly 50%. It maximizes network bandwidth and ensures the UI remains responsive while two heavy network operations happen in parallel.
 
+#### 1. Parallel data loading on the Home screen (async/await with Dispatchers)
+
+**Feature:** When the user opens the Home screen, the app needs to fetch two things at the same time: the product list and the trending categories. Instead of doing them sequentially, both requests run in parallel on background threads.
+
+**How it works:**
+- The app launches `viewModelScope.launch(Dispatchers.Main)` to start the coroutine on the main thread.
+- Inside, two `async(Dispatchers.IO)` blocks are created simultaneously — one for `api.getProducts()` and one for `api.getTrendingCategories()`. Both run in parallel on IO threads, which are designed for network and disk operations.
+- The coroutine suspends with `.await()` until both results are ready, then switches back to the main thread using `withContext(Dispatchers.Main)` to update the UI state.
+
+**Where to find it:**
+- File: `HomeViewModel.kt`
+- Method: `loadData()`
+
+**The coroutine pieces used here:**
+- `viewModelScope.launch(Dispatchers.Main)` → starts the coroutine on the UI thread
+- `async(Dispatchers.IO)` × 2 → runs both API calls in parallel on background threads
+- `.await()` × 2 → suspends until both results are ready without blocking the main thread
+- `withContext(Dispatchers.Main)` → switches back to the main thread to update the UI safely
+
+**Why this matters:** Running both requests in parallel cuts the loading time roughly in half compared to doing them sequentially. The UI thread is never blocked, so the screen remains responsive while data loads in the background.
+
+
+
 # Caching Strategies
 
 ## Flutter
