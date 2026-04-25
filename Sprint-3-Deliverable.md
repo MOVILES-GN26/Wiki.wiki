@@ -15,7 +15,7 @@
 5. [Caching Strategies](#caching-strategies)
    * [Flutter Scenarios](#flutter-4)
    * [Kotlin Scenarios](#kotlin-4)
-6. [List of Implemented Features](#caching-strategies)
+6. [List of Implemented Features](#list-of-implemented-features)
    * [Flutter](#flutter-5)
    * [Kotlin](#kotlin-5)
 7. [Team Contributions Index](#sprint-3--team-contributions-index)
