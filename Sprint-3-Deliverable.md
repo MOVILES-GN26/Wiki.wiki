@@ -989,6 +989,8 @@ PaintingBinding.instance.imageCache
 
 **Why Coil:** Coil is the recommended image loading library for Android with Jetpack Compose. It integrates natively with Kotlin coroutines and handles caching, error states, and placeholders out of the box without any manual configuration.
 
+**Implemented by:** María Juliana Ballesteros
+
 ---
 
 #### 2. Search results LRU cache (HomeLruCache)
@@ -1015,6 +1017,7 @@ PaintingBinding.instance.imageCache
 
 **Why LRU:** LRU eviction ensures the least recently used search result is dropped first when the cache is full, keeping the most relevant recent searches available in memory. This is more efficient than a simple map because it automatically manages memory without manual cleanup.
 
+**Implemented by:** María Juliana Ballesteros
 
 # List of Implemented Features
 
