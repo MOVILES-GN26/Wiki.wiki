@@ -792,6 +792,16 @@ Login is the opposite case: each step depends on the previous one (login → sav
 
 ## Kotlin
 
+#### **1. Parallel Loading of Catalog Data (Optimized Fetching)**
+- **Feature:** When the user enters the Catalog or Home screen, the app fetches the full list of products and the trending categories simultaneously.
+How it works (in plain words): Instead of waiting for the product list to finish before starting the categories request (which would double the waiting time), we launch both tasks at the exact same time. The code only continues once both requests are complete. We use a "supervisor" approach so that if the trending categories fail, the product list still loads successfully, ensuring a resilient user experience.
+- **Where to find it:** File: app/src/main/java/com/andeshub/ui/product/ProductViewModel.kt
+
+- **Method:** getProducts()
+
+- **Technique:** supervisorScope + async / await + Dispatchers.IO.
+
+- **Why it matters:** This significantly reduces the initial loading time by roughly 50%. It maximizes network bandwidth and ensures the UI remains responsive while two heavy network operations happen in parallel.
 
 # Caching Strategies
 
