@@ -65,7 +65,7 @@ While offline, a small banner shows at the top of the screen: *"Offline · brows
 **Behavior when WiFi returns:**
 - The connectivity listener detects we're back online and the banner disappears.
 - Home and Catalog re-fetch fresh data from the backend in the background and update the local snapshots.
-- The user keeps browsing without interruption — old data is silently replaced as fresh data arrives.
+- The user keeps browsing without interruption. Old data is silently replaced as fresh data arrives.
 - A background prefetch (`PrefetchService`) also tops up the cache so the next offline session has the latest data.
 
 **Reasoning:** This strategy improves availability because users can continue browsing products they recently interacted with, even if the backend or internet connection is unavailable. Students between buildings with WiFi drops can still see what they were searching for. When connection returns, fresh data updates transparently.
@@ -88,7 +88,7 @@ In the Catalog screen, when there is no internet connection, filters are applied
 When the connectivity listener says we're offline, the Catalog screen stops making API calls and runs the filters directly over the products we already had cached. The filter logic (category, condition, price sort) is a simple client-side `.where(...)` on the in-memory list, so it feels instant — no network latency. The only difference the user sees is the disclaimer that explains they're searching their own browsing history.
 
 **Behavior when WiFi returns:**
-- The filter the user already applied stays selected — they don't have to reapply anything.
+- The filter the user already applied stays selected. They don't have to reapply anything.
 - The next filter change calls the backend instead of the local cache, so results become complete again.
 - New backend results are saved to the cache so the next offline session has more to work with.
 - The "Results from your browsing history" disclaimer disappears.
@@ -109,7 +109,7 @@ In the Product Detail screen, when the user presses Buy Now, the app displays th
 - OfflineBanner displays: "Offline · payment actions unavailable"
 
 **How it works under the hood:**
-When the connectivity listener reports the phone is offline, the "Buy Now" button on the Product Detail screen is shown grayed out (opacity 0.5) and tapping it does nothing. Unlike product drafts, payments are NEVER saved to a local queue for later — money and inventory have to be verified by the backend in real time.
+When the connectivity listener reports the phone is offline, the "Buy Now" button on the Product Detail screen is shown grayed out (opacity 0.5) and tapping it does nothing. Unlike product drafts, payments are NEVER saved to a local queue for later, money and inventory have to be verified by the backend in real time.
 
 **Behavior when WiFi returns:**
 - The "Buy Now" button lights back up automatically.
