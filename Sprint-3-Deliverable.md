@@ -803,7 +803,7 @@ How it works (in plain words): Instead of waiting for the product list to finish
 
 - **Why it matters:** This significantly reduces the initial loading time by roughly 50%. It maximizes network bandwidth and ensures the UI remains responsive while two heavy network operations happen in parallel.
 
-#### 1. Parallel data loading on the Home screen (async/await with Dispatchers)
+#### 2. Parallel data loading on the Home screen (async/await with Dispatchers)
 
 **Feature:** When the user opens the Home screen, the app needs to fetch two things at the same time: the product list and the trending categories. Instead of doing them sequentially, both requests run in parallel on background threads.
 
