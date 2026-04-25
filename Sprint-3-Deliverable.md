@@ -4,9 +4,12 @@
    * [Flutter](#flutter)
    * [Kotlin](#kotlin)
 2. [Eventual Connectivity Strategies](#eventual-connectivity-strategies)
-   * [Flutter Scenaries](#flutter-1)
-   * [Kotlin Scenaries](#kotlin-1)
-3. [Team Contributions Index](#sprint-3--team-contributions-index)
+   * [Flutter Scenarios](#flutter-1)
+   * [Kotlin Scenarios](#kotlin-1)
+3. [Local Storage](#local-storage)
+   * [Flutter Scenarios](#flutter-2)
+   * [Kotlin Scenarios](#kotlin-2)
+4. [Team Contributions Index](#sprint-3--team-contributions-index)
 
 # 1. Business Questions
 
@@ -258,6 +261,12 @@ The eventual connectivity strategy separates features into two groups:
 | Create product | Blocked without connection |
 
 This design balances usability and data consistency. The app remains useful for browsing previously accessed products, while preventing sensitive actions such as payments or product creation from being executed without internet connection.
+
+# Local Storage
+
+## Flutter
+
+## Kotlin
 
 
 # Sprint 3 – Team Contributions Index
