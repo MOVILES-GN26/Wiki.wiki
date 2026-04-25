@@ -264,6 +264,9 @@ This design balances usability and data consistency. The app remains useful for 
 
 # Local Storage
 
+AndesHub uses complementary storage mechanisms to persist data, enable offline functionality, and protect sensitive information.
+
+
 ## Flutter
 
 ## Kotlin
