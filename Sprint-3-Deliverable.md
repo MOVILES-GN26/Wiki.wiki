@@ -12,7 +12,10 @@
 4. [Multi-Threading Scenarios](#multi-threading-scenarios)
    * [Flutter Scenarios](#flutter-3)
    * [Kotlin Scenarios](#kotlin-3)
-4. [Team Contributions Index](#sprint-3--team-contributions-index)
+5. [Caching Strategies](#caching-strategies)
+   * [Flutter Scenarios](#flutter-4)
+   * [Kotlin Scenarios](#kotlin-4)
+6. [Team Contributions Index](#sprint-3--team-contributions-index)
 
 # 1. Business Questions
 
@@ -531,6 +534,15 @@ When the user uploads a payment receipt for product purchases, the app stores a 
 ## Flutter
 
 ## Kotlin
+
+
+# Caching Strategies
+
+
+## Flutter
+
+## Kotlin
+
 
 # Sprint 3 – Team Contributions Index
 
