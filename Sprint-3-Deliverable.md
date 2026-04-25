@@ -151,6 +151,18 @@ The Create Product form is fully usable offline, the user can pick photos, fill 
 **Reasoning:** Allowing users to create and queue drafts offline improves UX, they can work anytime and the app remembers their work. Drafts with images are persisted separately so reconnection doesn't lose them. When WiFi returns, automatic sync publishes everything without user action. Blocking the POST action prevents incomplete or duplicated product publications. This respects both the user's time and the system's data integrity.
 
 
+---
+
+#### **5. Seller order details available offline**
+
+When a seller opens their own product detail, the app fetches the associated orders from the backend and stores them in Hive `_productOrdersBox`). If the seller later loses connection and reopens that product, the order data (delivery option, total, and payment proof URL) still shows up from the local cache.
+
+How it works: `getOrdersByProduct` hits `GET /orders?product_id=…` first. If the request succeeds, the response is written to Hive before rendering. If it fails (no connection), it falls back to whatever was saved in `_productOrdersBox` last time. The payment proof image itself is cached on disk by `AndesHubImageCacheManager`, so it also renders offline after the first load.
+
+When connection returns, the next time the seller opens the product the fresh order list is fetched and the Hive entry is overwritten silently.
+
+**Reasoning:** It would be a scam posibility if a seller cann't see the payment proof if he/she doesn't have internet just before deliver the product, having the ability to see it contribute our seller to be more protected
+
 ## Kotlin
 
 ### Managed scenarios
