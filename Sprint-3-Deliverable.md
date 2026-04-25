@@ -313,6 +313,8 @@ Santiago Pineda
 **Implemented by**
 María Juliana Ballesteros
 
+---
+
 #### 10. Offline access to products and trending categories in Home
 **Behavior without connection:**
 
