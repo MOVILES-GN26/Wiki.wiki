@@ -860,3 +860,22 @@ PaintingBinding.instance.imageCache
 
 ## Kotlin
 
+
+
+
+# Sprint 3 – Team Contributions Index
+
+To keep the wiki organized, each member has an individual section/page with detailed implementations, evidence, screenshots, architecture decisions, and code explanations.
+
+## Team Members
+
+| Member | Detailed Section |
+|--------|------------------|
+| Ximena López | [Ximena López – Sprint 3 Details](link) |
+| Member 2 Name | [Member 2 – Sprint 3 Details](link) |
+| Member 3 Name | [Member 3 – Sprint 3 Details](link) |
+| Member 4 Name | [Member 4 – Sprint 3 Details](link) |
+| Member 5 Name | [Member 5 – Sprint 3 Details](link) |
+| Member 6 Name | [Member 6 – Sprint 3 Details](link) |
+
+
