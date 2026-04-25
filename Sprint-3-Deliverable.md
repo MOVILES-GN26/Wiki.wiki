@@ -463,6 +463,8 @@ When the user uploads a payment receipt for product purchases, the app stores a 
 
 ## Flutter
 
+## Kotlin
+
 # Sprint 3 – Team Contributions Index
 
 To keep the wiki organized, each member has an individual section/page with detailed implementations, evidence, screenshots, architecture decisions, and code explanations.
