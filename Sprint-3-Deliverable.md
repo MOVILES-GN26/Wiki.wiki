@@ -923,7 +923,39 @@ Ximena Lopez
 
 **Why this matters:** Running both requests in parallel cuts the loading time roughly in half compared to doing them sequentially. The UI thread is never blocked, so the screen remains responsive while data loads in the background.
 
+### 6. Authentication flows (viewModelScope + withContext + coroutineScope + async)
 
+**Feature:** When the user logs in, registers, or authenticates, the app handles 
+the network call without freezing the UI, demonstrating three different 
+coroutine patterns in the same ViewModel.
+
+**How it works:**
+
+login() and register() use viewModelScope.launch to start on the Main thread, 
+then withContext(Dispatchers.IO) to move the network call to a background thread. 
+This is the "one IO and one Main" pattern: UI updates happen on Main, 
+network work happens on IO, and the switch between them is automatic.
+
+nfcLogin() goes further. Inside the withContext(Dispatchers.IO) block, 
+it opens a coroutineScope and launches two async tasks simultaneously: 
+one makes the network request and the other reads the local user cache. 
+Both run in parallel on IO threads. The coroutine waits for both with await() 
+before continuing. If the network call fails due to no internet, the catch block 
+checks whether a cached user exists and restores the session from local data 
+instead of showing an error.
+
+**The three patterns covered:**
+- viewModelScope.launch → coroutine tied to the ViewModel, cancelled automatically 
+when the screen closes (coroutine with a dispatcher)
+- withContext(Dispatchers.IO) inside viewModelScope.launch → one IO and one Main
+- coroutineScope with two async blocks inside withContext(Dispatchers.IO) → 
+multiple nested coroutines using IO
+
+**Where to find it:**
+- File: AuthViewModel.kt
+- Methods: login(), register(), nfcLogin()
+
+**Implemented by:** Santiago Pineda
 
 # Caching Strategies
 
