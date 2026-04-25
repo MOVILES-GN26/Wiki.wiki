@@ -1176,6 +1176,41 @@ The payment proof image follows the existing image cache strategy: `CachedNetwor
 
 - **Implemented by:** Ximena Lopez
 
+### 5. User session cache in memory (LruCache)
+
+When the user logs in, their profile data is stored in an in-memory LRU cache inside AuthRepository so the app can serve it instantly without reading from disk every time.
+
+**How it works:**
+We use Android's built-in LruCache<String, CachedUser> with a max size of 1. When the user logs in, cacheUser() stores their data in the LRU. Every time the app needs the current user, getCachedUser() checks the LRU first. If nothing is found in memory, it falls back to SessionManager which reads from EncryptedSharedPreferences on disk.
+
+**Parameters and decisions:**
+- maxSize = 1 — only one user is logged in at a time, so one slot is enough
+- Key: "current_user" — fixed key since there is always at most one active session
+- Value: CachedUser object with id, email, firstName, lastName, major, phoneNumber
+
+**Why LRU:**
+LruCache gives a clean two-tier fallback: memory first, disk second. It also handles eviction automatically, so memory is never wasted even if the app runs for a long time.
+
+**Where to find it:**
+- File: AuthRepository.kt
+- Methods: getCachedUser(), cacheUser(), clearCache()
+
+**Implemented by:** Santiago Pineda
+
+---
+
+### 6. Image caching with Coil
+
+The Profile screen uses Coil's AsyncImage composable to load store logos. Once downloaded, images are kept in memory and on disk so they don't need to be re-fetched when the user navigates back to the screen.
+
+**Where it's used:**
+- ProfileScreen.kt — store logos in the My Stores section
+
+**Why Coil:**
+Coil integrates natively with Jetpack Compose and handles memory cache, disk cache, error states and placeholders automatically without any extra configuration.
+
+**Implemented by:** Santiago Pineda
+
 # List of Implemented Features
 
 ### Authentication
