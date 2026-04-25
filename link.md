@@ -119,3 +119,24 @@ A `DraftManager` stores incomplete product creation forms inside internal storag
 
 ```text
 product_draft.txt
+
+Saved fields may include:
+
+- Title  
+- Description  
+- Price  
+- Category  
+
+This prevents data loss if the user closes the app unexpectedly.
+
+### 3. SharedPreferences – UI Persistence
+
+We use SharedPreferences to store lightweight preferences.
+
+**Current use case:**
+
+- Remembering the last selected category filter.
+
+This preference remains active even after closing and reopening the app.
+
+---
