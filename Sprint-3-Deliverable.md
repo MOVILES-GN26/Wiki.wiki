@@ -355,6 +355,25 @@ María Juliana Ballesteros
 
 ---
 
+#### 12. Store creation blocked without connection
+**Behavior without connection:**
+
+- The user can still open the Create Store form and fill in details.
+- The Create button is disabled when there is no internet connection.
+- The app shows a message explaining that an internet connection is required.
+- No partial or inconsistent data is sent to the backend.
+
+**Behavior when WiFi returns:**
+
+- The Create button becomes active again automatically.
+- The user can submit the form normally.
+- The store is created and synced with the backend in real time.
+
+**Reasoning:** Creating a store requires backend validation and synchronization, including store information and the logo image. Blocking the action offline avoids incomplete or inconsistent store publications and protects the integrity of the data.
+
+**Implemented by**
+María Juliana Ballesteros
+
 ### General connectivity behavior
 
 Across these scenarios, AndesHub follows these principles:
