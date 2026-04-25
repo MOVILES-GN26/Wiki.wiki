@@ -496,6 +496,29 @@ When the user starts creating a new product post but does not finish it, the app
 - **Implemented by**
 Ximena Lopez 
 
+### 2. Visited Products Cache (Room Database)
+
+To support Offline Mode, the app automatically stores every product the user explores in a local relational database.
+
+- **What it stores:** Full product metadata, including:
+
+  - Product ID  
+  - Title  
+  - Description  
+  - Price  
+  - Category  
+  - Condition  
+  - Location  
+  - Seller ID  
+  - Timestamp of the last visit  
+
+- **How it works:** Every time a user opens a product detail screen, the `ProductRepository` executes a `saveProductLocally` task. This process maps the network product object into a `ProductEntity` and inserts it into the Room database.
+
+- **Why Room:** Room allows structured local queries such as filtering by category or searching by title while the user is offline. It works as a local mirror of the backend catalog for previously visited products.
+
+
+- **Implemented by**
+Ximena Lopez 
 
 
 # Multi-Threading Scenarios
