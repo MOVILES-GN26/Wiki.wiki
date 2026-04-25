@@ -34,7 +34,7 @@
 | # | Type | Business question | Implemented by | Rationale |
 | --- | --- | --- | --- | --- |
 | 1| 3 | What percentage of product visits come from Home vs Catalog vs Favorites? |  Ximena Lopez  |  |
-| 2 | 3 | What percentage of purchases come from products that were previously saved as favorites? |  | 
+| 2 | 3 | What percentage of purchases come from products that were previously saved as favorites? | María Juliana Ballesteros | 
 
 
 # Eventual Connectivity Strategies
