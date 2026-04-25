@@ -30,7 +30,7 @@
 ## Kotlin
 | # | Type | Business question | Implemented by | Rationale |
 | --- | --- | --- | --- | --- |
-| 1| 3 | What percentage of product visits come from Home vs Catalog vs Favorites? |  Ximena Lopez  |  |
+| 1| 3 | What percentage of product visits come from Home vs Catalog vs Favorites? |  Ximena Lopez  | To understand which section of the app most effectively drives product discovery and user engagement. By comparing visits coming from Home, Catalog, and Favorites, the team can optimize navigation design, prioritize high-performing entry points, and improve the overall marketplace experience for university students. |
 | 2 | 3 | What percentage of purchases come from products that were previously saved as favorites? | María Juliana Ballesteros | To analyze whether the favorites feature effectively drives purchasing decisions among university students, allowing the app to optimize the discovery experience and determine if saving a product to favorites is a meaningful step in the buying journey or simply a passive browsing behavior. |
 
 
