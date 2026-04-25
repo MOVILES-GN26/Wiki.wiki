@@ -438,11 +438,21 @@ The eventual connectivity strategy separates features into two groups:
 |---|---|
 | Home product browsing | Shows recently viewed local products |
 | Catalog product browsing | Shows recently viewed local products |
-| Catalog filters | Filters local products |
+| Catalog filters | Filters local cached products |
 | Product detail | Can show stored product information when available |
 | Buy Now receipt upload | Blocked without connection |
 | Receipt submission | Blocked without connection |
 | Create product | Blocked without connection |
+| Login | Blocked without connection |
+| Active session | Preserves signed-in session using local secure cache |
+| Register | Blocked without connection |
+| Edit profile | Saves changes locally and syncs when connection returns |
+| My Listings | Shows cached listings from Room |
+| Favorites screen | Shows cached favorite products |
+| Favorite action | Blocked without connection |
+| Home trending categories | Shows locally stored categories |
+| Create store | Blocked without connection |
+| Delete product from Settings | Blocked without connection |
 
 This design balances usability and data consistency. The app remains useful for browsing previously accessed products, while preventing sensitive actions such as payments or product creation from being executed without internet connection.
 
