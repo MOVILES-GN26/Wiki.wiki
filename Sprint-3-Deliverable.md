@@ -25,7 +25,7 @@
 | # | Type | Business question | Implemented by | Rationale |
 | --- | --- | --- | --- | --- |
 | 1 | 3  | What percentage of completed transactions select on-campus pickup versus home delivery?| Sofia Rozo  |To analyze the preferred delivery methods of the university community, allowing the app to optimize 'on-campus' meeting point suggestions and determine if the platform is primarily serving local campus needs or broader commercial transactions.  |
-| 2 | * (1&4) | How do the amounts of each purchase behave according to the categories? |  | 
+| 2 | * (1&4) | How do the amounts of each purchase behave according to the categories? | Nicolás Murillo | Combine Type 1 to track telemetry data on money spent in the app and Type 4 to benefit from data that discriminates and compares earnings in different categories to properly focus future efforts | 
 
 ## Kotlin
 | # | Type | Business question | Implemented by | Rationale |
