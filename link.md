@@ -119,6 +119,8 @@ A `DraftManager` stores incomplete product creation forms inside internal storag
 
 ```text
 product_draft.txt
+```text
+
 
 Saved fields may include:
 
