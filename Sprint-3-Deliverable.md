@@ -269,6 +269,187 @@ AndesHub uses complementary storage mechanisms to persist data, enable offline f
 
 ## Flutter
 
+### Managed Storage Scenarios
+
+#### **1. Home and Catalog Browsing** (uses SQLite + Hive)
+
+When the user browses products in Home and Catalog screens, the app stores product information locally so it can be displayed offline or used for fast local filtering.
+
+**What it stores:**
+- **SQLite (listings table):** Write-through cache of catalog products (title, description, category, price, images, seller info)
+- **SQLite (recent_views table):** Timestamps of when user opened each product
+- **Hive (_productStatsBox):** Recently viewed products with metadata (timestamp, view count)
+- **Hive (_homeBox):** Trending categories snapshot
+- **SQLite (search_history table):** User's search queries for autocomplete
+
+**Technical Implementation:**
+- **SQLite database:** `andeshub.db` stored via `sqflite` plugin with indexes on category, building_location, price
+- **Lifecycle:** Listings cached for 30 days, then auto-purged via `purgeStaleListings()`
+- **Hive boxes:** O(1) lookups for frequently accessed data
+
+**Data Lifecycle:**
+- On app startup when online: PrefetchService downloads fresh listings and insert/update in SQLite
+- On catalog filter when online: Backend query updates `listings` table
+- User opens product detail: Product auto-saved to `_productStatsBox` (Hive)
+- Stale data: Automatic cleanup removes products older than 30 days
+- On logout: Records persist (device-scoped, not user-scoped)
+
+**Why SQLite + Hive:**
+- SQLite supports complex queries (JOINs, WHERE) impossible with key-value stores
+- Indexes enable fast searches even on 1000+ products
+- Hive provides O(1) lookups for frequently accessed items
+- ACID compliance ensures consistency
+
+---
+
+#### **Favorites Management** (uses Hive)
+
+When the user marks products as favorites or browses the Favorites screen, the app stores and retrieves this information from a local Hive box.
+
+**What it stores:**
+- **Hive (_favoritesBox):** Products user marked as favorites (full product objects with metadata)
+
+**Technical Implementation:**
+- **Database:** Hive key-value store (embedded, on-device)
+- **Access:** `HiveService.getFavorites()` for reads, `HiveService.addFavorite(product)` for writes
+- **Performance:** O(1) lookups, no query overhead
+- **Data model:** Each entry is a serialized Product object
+
+
+**Data Lifecycle:**
+- **On favorite:** Auto-saved to `_favoritesBox` immediately when user clicks heart
+- **Offline access:** Favorites display instantly from Hive without any network call
+- **On logout:** Cleared to protect privacy (user-scoped data)
+- **Sync on reconnect:** Favorites sent to backend to update user's profile
+
+**Why Hive:**
+- Perfect for high-frequency reads (checking "is this favorited?")
+- Fast writes (adding/removing favorites feels instant)
+- No complex queries needed - just key lookups
+
+---
+
+#### **Product Creation Drafts** (uses Hive + FileSystem)
+
+When the user creates a product offline or their POST request fails, the app saves the draft locally so it can be published automatically when WiFi returns.
+
+**What it stores:**
+- **Hive (_pendingPostsBox):** Product metadata for drafts queued to be published (title, description, price, category, images list)
+- **FileSystem (pending_posts_images/{postId}/):** Actual product images in local storage
+- **Hive (_pendingViewsBox):** View events queued for analytics sync
+
+**Technical Implementation:**
+- **Hive queue:** `HiveService.enqueuePendingPost(post)` saves draft metadata
+- **FileSystem:** Images moved to `pending_posts_images/{postId}/` via `FileStorageService.movePostDraftsToPendingQueue()`
+- **Lifecycle:** Queue persists until upload succeeds or user manually deletes
+- **Auto-sync:** `_flushAllQueues()` triggered when WiFi returns, uploads all queued products
+
+**Data Lifecycle:**
+- **Draft creation:** Metadata saved to `_pendingPostsBox`, images copied to local folder
+- **Images preserved:** Separate FileSystem storage prevents images from being deleted if app crashes
+- **Upload success:** Post removed from `_pendingPostsBox` and images deleted from device
+- **Upload failure:** Post remains queued for next reconnect attempt
+- **User notification:** SnackBar shows "X pending items were published" after auto-sync
+
+
+**Why Hive + FileSystem:**
+- Hive for structured data (product metadata) - fast querying
+- FileSystem for images - don't bloat database with binary data
+- Separate storage allows retry without re-downloading images
+
+---
+
+#### **User Authentication & Credentials** (uses Secure Storage)
+
+When the user logs in, tokens are stored securely so the app can authenticate future requests without asking for credentials again.
+
+**What it stores:**
+- **Secure Storage (access_token):** JWT for API authentication (expires in 1 hour)
+- **Secure Storage (refresh_token):** Token for refreshing expired access token (expires in 7 days)
+- **Secure Storage (lastLoginEmail):** Previously used email for login form convenience (no sensitive data)
+
+**Technical Implementation:**
+- **iOS:** Keychain (system-level encryption)
+- **Android:** EncryptedSharedPreferences (hardware-backed if available)
+- **Service class:** `StorageService` static methods (`getAccessToken()`, `saveAccessToken()`, `clearAllTokens()`)
+- **Lifetime:** Persists across app restarts, cleared only on logout or "forget device"
+
+**Data Lifecycle:**
+- **Sensitive data only:** Never store passwords, only short-lived tokens
+- **Auto-refresh:** When token expires, backend returns 401 and the app transparently refreshes
+- **No offline access:** Tokens required for API calls, so users must have logged in at least once
+- **Rotation:** Old token deleted immediately when new token issued
+
+
+**Why Secure Storage:**
+- Hardware-backed encryption on modern phones
+- Survives app reinstall (stored in OS keychain, not app sandbox)
+- Automatic token rotation on refresh
+
+---
+
+#### **App Settings and Preferences** (uses SharedPreferences)
+
+When the user changes app settings or the app remembers their last filter, this information is stored persistently and device-wide.
+
+**What it stores:**
+- **SharedPreferences (themePreference):** auto/light/dark theme setting
+- **SharedPreferences (onboardingCompleted):** Whether user saw tutorial
+- **SharedPreferences (lastCatalogFilters):** Category, condition, price sort from last search
+- **SharedPreferences (defaultStoreId):** Store user selected for "Post as"
+- **SharedPreferences (lastKnownLocation):** GPS coordinates (device-scoped fallback)
+
+**Technical Implementation:**
+- **Platform:** SharedPreferences (Android), NSUserDefaults (iOS)
+- **Service class:** `PreferencesService` singleton
+- **Data types:** Strings, bools, ints (no complex objects)
+- **Init:** Call `PreferencesService.init()` once on app startup
+
+
+**Data Lifecycle:**
+- **Survives logout:** Theme and onboarding are device-wide, not user-specific
+- **Survives app reinstall:** Preferences shared across all users of that phone
+- **No expiry:** Persists indefinitely until manually cleared
+- **Device-scoped:** If two people use same phone, they share settings (by design)
+
+**Why SharedPreferences:**
+- Ultra-lightweight, no database overhead
+- Perfect for simple settings (not suitable for complex data)
+- Standard Flutter plugin, well-documented
+
+---
+
+#### **Payment Receipt Storage** (uses FileSystem)
+
+When the user uploads a payment receipt for product purchases, the app stores a local copy for records and dispute resolution.
+
+**What it stores:**
+- **FileSystem (payment_proofs/):** Screenshots/receipts uploaded for payment verification
+- **FileSystem (post_drafts/):** Images user picked for new listing but hasn't uploaded yet
+
+**Technical Implementation:**
+- **Location:** App's private documents directory (`getApplicationDocumentsDirectory()`)
+- **Access:** `FileStorageService` static methods for file operations
+- **Naming:** Timestamped filenames to avoid collisions (e.g., `1640995200000000.jpg`)
+- **Permissions:** Private to app, not visible in photo gallery
+
+
+**Data Lifecycle:**
+- **Draft creation:** Image copied to `post_drafts/` when user picks it
+- **Draft saved:** Images moved to `pending_posts_images/{postId}/` when offline POST fails
+- **Upload success:** Images deleted from device after API confirms receipt
+- **Upload failure:** Images remain in pending folder for retry on next reconnect
+- **Manual delete:** User can delete draft via `FileStorageService.clearPostDrafts()`
+- **Receipt records:** Kept in `payment_proofs/` for local backup and dispute resolution
+
+**Why File System:**
+- Large binaries (images) don't belong in databases, they belong on disk
+- Media files need file paths for receipt verification and email attachment
+- Prevents database bloat from storing binary image data
+
+
+
+
 ## Kotlin
 
 
