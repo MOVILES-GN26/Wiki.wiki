@@ -662,6 +662,41 @@ When the user opens the Home screen with an internet connection, the trending ca
 - **Why DataStore:** Trending categories are simple key-value data that don't need relational structure. DataStore handles async operations safely and is more reliable than SharedPreferences for this use case.
 - **Implemented by:** María Juliana Ballesteros
 
+### 8. User Credentials, Session Data and Pending Changes (EncryptedSharedPreferences)
+
+When the user logs in, their tokens and profile information are stored securely on the device so the app can restore the session without asking for credentials again. If the user edits their profile while offline, those changes are also saved here and synced when the connection returns.
+
+**What it stores:**
+- Access token and refresh token (JWT)
+- User profile fields: ID, email, first name, last name, major, phone number
+- Biometric login preference
+- Pending profile changes: first name, last name, major, and phone number, along with a flag indicating whether there are unsynchronized changes
+
+**How it works:**
+All reads and writes go through a single SessionManager class backed by AES256 encryption. When the user edits their profile without internet, EditProfileViewModel saves the new values as pending and updates the local cache immediately so the Profile screen reflects the changes right away. When the user opens the Profile screen again with internet, ProfileViewModel detects the pending changes in its init block and sends them to the backend automatically before loading the profile.
+
+**Why EncryptedSharedPreferences:**
+Tokens are sensitive. Storing them in plain SharedPreferences would leave them readable by anyone with access to the device. AES256 encryption ensures the data is protected at rest. For profile changes, using the same storage keeps the sync logic simple since the data is already there when the connection returns.
+
+**Implemented by:** Santiago Pineda
+
+---
+
+### 9. User Listings Cache (Room Database)
+
+When the user opens their Profile screen, the app saves their product listings locally in Room. If the connection drops, the Profile screen still shows their products instead of an empty screen or an error.
+
+**What it stores:**
+Full product metadata for each listing: ID, title, description, price, category, condition, location, seller ID, image URL, and timestamp.
+
+**How it works:**
+Every time the app successfully fetches the user's listings from the backend, it saves each one to Room through ProductDao. If the next fetch fails because there is no internet, the app reads from the local database instead and shows the cached results. The user sees their products either way.
+
+**Why Room:**
+Listings are structured data that need to persist between sessions. Room allows querying by seller ID so we can retrieve exactly the current user's products without pulling everything from the database.
+
+**Implemented by:** Santiago Pineda
+
 # Multi-Threading Scenarios
 
 ## Flutter
