@@ -15,11 +15,15 @@
 
 # Eventual Connectivity Strategies
 
-## Flutter 
-
-## Kotlin
 
 For Sprint 3, AndesHub manages eventual connectivity scenarios in the main flows where the user depends on backend data or network availability. The goal is to avoid crashes, preserve a useful experience when the device is offline, and prevent actions that could leave the system in an inconsistent state.
+
+
+## Flutter 
+
+
+
+## Kotlin
 
 ### Managed scenarios
 
