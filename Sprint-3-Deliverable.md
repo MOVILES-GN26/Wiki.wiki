@@ -953,6 +953,49 @@ PaintingBinding.instance.imageCache
 
 ## Kotlin
 
+#### 1. Image cache store (Coil)
+
+**Feature:** Every screen that shows store logos or product images uses Coil's built-in caching so images are only downloaded once. After the first download, the image is saved in memory and on disk, and reused even after navigating between screens.
+
+**How it works:**
+- We use Coil's `AsyncImage` composable across the app. Coil automatically handles two cache layers:
+  - **Memory cache:** decoded images are kept in RAM so scrolling back to a previously seen image is instant.
+  - **Disk cache:** compressed images are saved to the device storage so they survive app restarts and work without internet.
+- When a screen requests an image URL, Coil checks the memory cache first, then the disk cache, and only goes to the network if neither has it.
+
+**Where it's used:**
+- `StoreScreen.kt` — store logo displayed as a circular image
+- `CreateStoreScreen.kt` — logo preview after the user picks one from the gallery
+- `LandingPageScreen.kt` — product images in the Recently Added grid
+
+**Why Coil:** Coil is the recommended image loading library for Android with Jetpack Compose. It integrates natively with Kotlin coroutines and handles caching, error states, and placeholders out of the box without any manual configuration.
+
+---
+
+#### 2. Search results LRU cache (HomeLruCache)
+
+**Feature:** When the user searches for a product in the Home screen, the result is stored in an in-memory LRU cache. If the user searches for the same term again, the app responds instantly without making a new network request.
+
+**How it works:**
+- We implemented a `HomeLruCache` object using Android's built-in `LruCache<String, List<Product>>`.
+- The cache holds a maximum of **5 entries**. Each entry maps a search query string to its list of results.
+- When the user searches:
+  1. The app checks `HomeLruCache.get(query)` first.
+  2. If a result exists (cache hit), it updates the UI immediately and skips the network call entirely.
+  3. If the result is not cached (cache miss), it fetches from the API, stores the result with `HomeLruCache.put(query, products)`, and then updates the UI.
+- The cache is scoped to the app session — it lives in memory and is cleared when the app is closed.
+
+**Where to find it:**
+- File: `HomeLruCache.kt`
+- Used in: `HomeViewModel.kt`, method `search()`
+
+**Parameters and decisions:**
+- `maxSize = 5` — we chose 5 because a typical search session involves a small number of distinct queries. Keeping 5 entries covers normal usage while avoiding unnecessary memory consumption.
+- **Key:** the search query string, normalized to lowercase and trimmed to avoid duplicate entries for the same search.
+- **Value:** the full list of `Product` objects returned by the API for that query.
+
+**Why LRU:** LRU eviction ensures the least recently used search result is dropped first when the cache is full, keeping the most relevant recent searches available in memory. This is more efficient than a simple map because it automatically manages memory without manual cleanup.
+
 
 # List of Implemented Features
 
