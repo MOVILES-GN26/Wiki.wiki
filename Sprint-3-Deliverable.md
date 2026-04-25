@@ -20,6 +20,43 @@ For Sprint 3, AndesHub manages eventual connectivity scenarios in the main flows
 
 
 ## Flutter 
+### Managed Scenarios
+
+#### **Offline access to recently viewed products in Home and Catalog**
+
+When the user opens products in detail, the app stores those products locally using Hive. If the user later loses internet connection, the app can still show recently viewed products in the Home and Catalog screens.
+
+**Behavior without connection:**
+- The app does not crash
+- The user can still see products that were previously opened
+- The app shows locally stored data (from `_productStatsBox`) instead of depending only on the backend
+- Cached product images display from phone storage (via CachedNetworkImage)
+
+**Technical Implementation:**
+- **ConnectivityViewModel** monitors WiFi state via `connectivity_plus` plugin
+- **Hive boxes** store product snapshots: `_favoritesBox`, `_productStatsBox`, `_homeBox`
+- **Home screen** queries Hive for recently viewed products when offline
+- **Catalog screen** queries Hive for cached products and applies local filtering
+
+**Reasoning:** This strategy improves availability because users can continue browsing products they recently interacted with, even if the backend or internet connection is unavailable. Students between buildings with WiFi drops can still see what they were searching for.
+
+
+#### **Local filtering in Catalog when offline**
+
+In the Catalog screen, when there is no internet connection, filters are applied over the products stored locally in Hive.
+
+**Behavior without connection:**
+- The user can still filter products locally
+- The filter does not call the backend
+- Results are limited to cached/recently viewed products stored in `_productStatsBox`
+- Filter operations happen in-memory using Dart's Iterable methods
+
+**Technical Implementation:**
+- **Local filtering logic** runs on `_productStatsBox.values` instead of making API calls
+- **ConnectivityViewModel** detects offline state and switches to local filtering
+- **Filter UI remains responsive** - no backend latency
+
+**Reasoning:** This keeps the Catalog screen functional offline while making clear that the app is working with locally available data. Students can refine browsing without WiFi.
 
 
 
