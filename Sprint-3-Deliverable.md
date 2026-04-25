@@ -1,3 +1,13 @@
+# Content
+
+1. [Business Questions](#1-business-questions)
+   * [Flutter](#flutter)
+   * [Kotlin](#kotlin)
+2. [Eventual Connectivity Strategies](#eventual-connectivity-strategies)
+   * [Flutter Scenaries](#flutter-1)
+   * [Kotlin Scenaries](#kotlin-1)
+3. [Team Contributions Index](#sprint-3--team-contributions-index)
+
 # 1. Business Questions
 
 ## Flutter
