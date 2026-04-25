@@ -803,7 +803,24 @@ How it works (in plain words): Instead of waiting for the product list to finish
 
 - **Why it matters:** This significantly reduces the initial loading time by roughly 50%. It maximizes network bandwidth and ensures the UI remains responsive while two heavy network operations happen in parallel.
 
-#### 2. Parallel data loading on the Home screen (async/await with Dispatchers)
+- **Implemented by**
+Ximena Lopez 
+
+
+#### **2. "Fire-and-Forget" Background Persistence & Analytics**
+- **Feature:** Recording a product visit (BQ3) and saving it to the local Room database instantly without blocking screen navigation.
+
+- **How it works (in plain words):** When a user taps on a product, the app needs to do three things: open the detail screen, save the product to the local database for offline use, and notify the backend for analytics. We use a "fire-and-forget" pattern where we launch the persistence and analytics tasks in a background thread pool. The app doesn't wait for these to finish; it immediately pushes the user to the next screen while the heavy work completes silently in the background.
+
+- **Where to find it:** File: app/src/main/java/com/andeshub/ui/product/ProductViewModel.kt
+
+- **Method:** recordProductView()
+
+- **Technique:** Nested launch(Dispatchers.IO) blocks.
+
+- **Why it matters:** This ensures a zero-lag transition between the list and the detail view. The user never feels a "stutter" or delay caused by database I/O or analytic network requests.
+
+#### 3. Parallel data loading on the Home screen (async/await with Dispatchers)
 
 **Feature:** When the user opens the Home screen, the app needs to fetch two things at the same time: the product list and the trending categories. Instead of doing them sequentially, both requests run in parallel on background threads.
 
