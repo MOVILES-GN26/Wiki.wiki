@@ -387,7 +387,7 @@ When the user creates a product offline or their POST request fails, the app sav
 - **Hive (_pendingViewsBox):** View events queued for analytics sync
 
 **How it works under the hood:**
-A draft is two pieces of data — text fields (title, price, etc.) and image files. Each piece is saved differently:
+A draft is two pieces of data: text fields (title, price, etc.) and image files. Each piece is saved differently:
 - **Text fields** go into a Hive queue, where each draft has its own ID and timestamp.
 - **Image files** are physically moved into a private folder (`pending_posts_images/{postId}/`) inside the app's storage. Why move and not copy? Because the original images live in the "drafts" folder, which gets cleaned up when the user starts a new post. Moving them into a per-draft subfolder protects them from being deleted by accident.
 
@@ -416,11 +416,11 @@ When the user logs in, tokens are stored securely so the app can authenticate fu
 - **Secure Storage (lastLoginEmail):** Previously used email for login form convenience (no sensitive data)
 
 **How it works under the hood:**
-Tokens are sensitive — anyone with them can act as the user. So we don't write them to a normal file, we use the platform's encrypted keychain. On iPhone that means the **iOS Keychain** (encrypted by the OS itself), and on Android it means **EncryptedSharedPreferences** (hardware-backed encryption when the phone supports it). Our `StorageService` is a small wrapper that reads/writes through these APIs so the rest of the app doesn't have to know which platform it's on.
+Tokens are sensitiv, anyone with them can act as the user. So we don't write them to a normal file, we use the platform's encrypted keychain. On iPhone that means the **iOS Keychain** (encrypted by the OS itself), and on Android it means **EncryptedSharedPreferences** (hardware-backed encryption when the phone supports it). Our `StorageService` is a small wrapper that reads/writes through these APIs so the rest of the app doesn't have to know which platform it's on.
 
 **When data flows in and out:**
-- We **never** store passwords — only the short-lived tokens the backend gives us after a successful login.
-- When the access token expires (1 hour), the backend replies with a "401 Unauthorized". The app catches this, uses the refresh token to silently get a new access token, and retries the request — the user never notices.
+- We **never** store password,  only the short-lived tokens the backend gives us after a successful login.
+- When the access token expires (1 hour), the backend replies with a "401 Unauthorized". The app catches this, uses the refresh token to silently get a new access token, and retries the request and the user never notices.
 - When the user logs out, all tokens are wiped.
 
 **Why this kind of storage instead of a regular file:**
@@ -442,11 +442,11 @@ When the user changes app settings or the app remembers their last filter, this 
 - **SharedPreferences (lastKnownLocation):** GPS coordinates (device-scoped fallback)
 
 **How it works under the hood:**
-Behind the scenes Flutter uses the platform's built-in lightweight settings store — `SharedPreferences` on Android and `NSUserDefaults` on iOS. We wrap both behind a single `PreferencesService` so the rest of the app just calls things like `prefs.themePreference` without caring about the platform. The only data types we save here are strings, booleans, and small numbers — anything more complex belongs in Hive or SQLite.
+Behind the scenes Flutter uses the platform's built-in lightweight settings store `SharedPreferences` on Android and `NSUserDefaults` on iOS. We wrap both behind a single `PreferencesService` so the rest of the app just calls things like `prefs.themePreference` without caring about the platform. The only data types we save here are strings, booleans, and small numbers, anything more complex belongs in Hive or SQLite.
 
 **When data flows in and out:**
 - These settings **survive logout** because they belong to the phone, not the user (e.g. dark mode shouldn't reset every time you log out).
-- They **stay until cleared** — there's no automatic expiry.
+- They **stay until cleared** there's no automatic expiry.
 - If two people share the same phone, they share these settings (by design).
 
 **Why this and not Hive or SQLite:**
