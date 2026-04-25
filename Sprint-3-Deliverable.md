@@ -54,6 +54,7 @@ This keeps the Catalog screen functional offline while making clear that the app
 
 **Implemented by**
 Ximena Lopez 
+
 ---
 
 #### 3. Payment receipt upload blocked without connection
@@ -70,6 +71,7 @@ Uploading a payment receipt is a critical transactional action. Allowing it with
 
 **Implemented by**
 Ximena Lopez 
+
 ---
 
 #### 4. Product creation blocked without connection
@@ -86,6 +88,7 @@ Creating a product requires synchronizing data with the backend, including produ
 
 **Implemented by**
 Ximena Lopez 
+
 ---
 
 ### General connectivity behavior
