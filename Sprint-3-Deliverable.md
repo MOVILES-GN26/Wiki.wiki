@@ -520,6 +520,22 @@ To support Offline Mode, the app automatically stores every product the user exp
 - **Implemented by**
 Ximena Lopez 
 
+### 3. UI & Filter Preferences (SharedPreferences)
+
+The app remembers the user's interface choices and filtering state to provide a consistent experience across different sessions.
+
+- **What it stores:**
+
+  - Last selected category in the Catalog  
+  - Preferred visualization mode (**Grid** vs **List**)  
+
+- **How it works:** We implemented a `UserPreferencesManager` that uses **SharedPreferences** (Key-Value storage). It saves the selected category as a string and the preferred view mode as a boolean every time the user changes these settings.
+
+- **Why SharedPreferences:** For lightweight data such as filters and interface settings, SharedPreferences is faster and easier to manage than a database. It ensures that if the user filters by **Electronics** and closes the app, the same preference remains active when returning later.
+
+- **Implemented by**
+Ximena Lopez 
+
 
 # Multi-Threading Scenarios
 
