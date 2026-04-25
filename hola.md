@@ -22,6 +22,8 @@ Feature: When a user views a product's statistics (like view counts), the data i
 
 How it works: We implemented a custom ProductCache object using Android’s LruCache<String, ProductStats>.
 
+Logic: The cache checks if the statistics for a specific productId already exist in memory.
+
 Cache Hit: If found, the ViewModel updates the UI immediately and skips the network request.
 
 Cache Miss: If not found, it fetches the data from the API and stores it in the cache for future use. This cache is "Session Scoped," meaning it lives in the RAM and is cleared when the application process is closed by the system.
