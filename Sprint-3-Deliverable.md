@@ -1,5 +1,7 @@
 # Content
 
+[Ethics Video](url)
+
 1. [Business Questions](#1-business-questions)
    * [Flutter](#flutter)
    * [Kotlin](#kotlin)
