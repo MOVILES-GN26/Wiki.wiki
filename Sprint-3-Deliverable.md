@@ -85,7 +85,7 @@ In the Catalog screen, when there is no internet connection, filters are applied
 - Empty results show: "No products match in your offline cache"
 
 **How it works under the hood:**
-When the connectivity listener says we're offline, the Catalog screen stops making API calls and runs the filters directly over the products we already had cached. The filter logic (category, condition, price sort) is a simple client-side `.where(...)` on the in-memory list, so it feels instant — no network latency. The only difference the user sees is the disclaimer that explains they're searching their own browsing history.
+When the connectivity listener says we're offline, the Catalog screen stops making API calls and runs the filters directly over the products we already had cached. The filter logic (category, condition, price sort) is a simple client-side `.where(...)` on the in-memory list, so it feels instant, no network latency. The only difference the user sees is the disclaimer that explains they're searching their own browsing history.
 
 **Behavior when WiFi returns:**
 - The filter the user already applied stays selected. They don't have to reapply anything.
@@ -136,7 +136,7 @@ In the Create Product flow, when there is no internet connection, the user can w
 - SnackBar shows: **"No connection. Your item was saved and will be posted automatically when you're back online."**
 
 **How it works under the hood:**
-The Create Product form is fully usable offline — the user can pick photos, fill in everything, and tap POST. When the upload fails because there's no internet, the app catches the error and instead saves the product as a draft:
+The Create Product form is fully usable offline, the user can pick photos, fill in everything, and tap POST. When the upload fails because there's no internet, the app catches the error and instead saves the product as a draft:
 - The product info goes into a Hive queue (`_pendingPostsBox`).
 - The selected images are moved into a private folder (`pending_posts_images/{postId}/`) so they can't accidentally be deleted while waiting.
 - An event is broadcast through the queue event bus, which triggers the SnackBar that tells the user the item was saved for later.
@@ -337,7 +337,7 @@ When the user browses products in Home and Catalog screens, the app stores produ
 - **SQLite (search_history table):** User's search queries for autocomplete
 
 **How it works under the hood:**
-We split the storage between two tools because they're good at different things. **SQLite** (the same kind of database used inside almost every mobile app) handles the catalog because we need to filter and search by multiple columns at once — *"products in this category, sorted by price, in this building"*. **Hive** (a fast key-value store, similar to a tiny dictionary on disk) handles the snapshots we want to read instantly when the screen first opens.
+We split the storage between two tools because they're good at different things. **SQLite** (the same kind of database used inside almost every mobile app) handles the catalog because we need to filter and search by multiple columns at once, *"products in this category, sorted by price, in this building"*. **Hive** (a fast key-value store, similar to a tiny dictionary on disk) handles the snapshots we want to read instantly when the screen first opens.
 
 The catalog database lives at `andeshub.db` and has indexes on category, building, and price, so even with 1000+ products searches stay fast. Listings older than 30 days are auto-deleted in the background by `purgeStaleListings()` so the database doesn't grow forever.
 
@@ -363,7 +363,7 @@ When the user marks products as favorites or browses the Favorites screen, the a
 - **Hive (_favoritesBox):** Products user marked as favorites (full product objects with metadata)
 
 **How it works under the hood:**
-We use Hive (a tiny key-value database on the phone) because favorites is mostly *"is this product favorited or not?"* — a simple yes/no lookup, repeated many times across screens. Hive answers that instantly without any querying, which is exactly what we need. Each entry stores a full product object so the Favorites screen can render even without internet.
+We use Hive (a tiny key-value database on the phone) because favorites is mostly *"is this product favorited or not?"*, a simple yes/no lookup, repeated many times across screens. Hive answers that instantly without any querying, which is exactly what we need. Each entry stores a full product object so the Favorites screen can render even without internet.
 
 **When data flows in and out:**
 - User taps the heart → product is saved to Hive immediately (the UI feels instant).
