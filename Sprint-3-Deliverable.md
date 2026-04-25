@@ -398,6 +398,28 @@ Register requires backend creation of credentials. Allowing the action offline w
 **Implemented by**
 Santiago Pineda
 
+#### 14. Delete a product blocked without connection
+
+In the `SettingsScreen`, users can manage their published listings and delete products directly from the listings section. If the user attempts to delete a product while there is no internet connection, the app blocks the action before opening the confirmation dialog and displays a clear error message through a snackbar.
+
+**Behavior without connection:**
+- The app checks network availability before allowing the delete flow  
+- If there is no connection, the delete confirmation dialog is not shown  
+- The user sees the message: *"No internet connection. Please try again later."*  
+- No delete request is sent to the backend  
+- The product remains visible in the listings grid with no local changes  
+
+**Behavior with connection:**
+- The user can tap the delete icon on a product  
+- A confirmation dialog appears before deletion  
+- If confirmed, the product is removed through the `ViewModel` backend request  
+
+**Reasoning:**
+Deleting a product requires successful communication with the backend to permanently remove the listing and keep data synchronized across sessions and devices. Allowing deletion while offline could create uncertainty about whether the product was actually removed. Blocking the action early and informing the user clearly provides a safer and more consistent experience.
+
+**Implemented by**  
+Santiago Pineda 
+
 ### General connectivity behavior
 
 Across these scenarios, AndesHub follows these principles:
