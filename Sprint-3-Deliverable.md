@@ -636,6 +636,20 @@ When the user searches for something in the Home screen, the search query is sav
 - **Why DataStore:** Search history is lightweight, unstructured data that doesn't need relational queries. DataStore is the modern replacement for SharedPreferences in Android and handles asynchronous reads and writes safely without blocking the main thread.
 **Implemented by:** María Juliana Ballesteros
 
+### 6. Store Creation Draft (File System)
+When the user starts filling in the Create Store form but exits without submitting, the app saves the draft locally so the fields are pre-filled when the user returns.
+- **What it stores:** Store name, description and category, saved as a JSON file named `store_draft.json` in the app's internal storage.
+- **How it works:** We implemented a `StoreLogger` class that writes the form fields to a JSON file in `context.filesDir` every time the user types. When the user reopens the Create Store screen, the app reads the file and automatically restores the saved fields. If the store is created successfully, the draft is deleted.
+- **Why File System:** Using a JSON file is an efficient solution for storing one temporary draft. It avoids filling the database with incomplete store data and guarantees the information is available even if the app is closed unexpectedly.
+- **Implemented by:** María Juliana Ballesteros
+
+### 7. Trending Categories (DataStore)
+When the user opens the Home screen with an internet connection, the trending categories are saved locally using DataStore. If the user later loses connection, the categories are still displayed.
+- **What it stores:** A list of trending categories with their names and counts, stored as a pipe-separated string.
+- **How it works:** We implemented a `TrendingCategoriesPreferences` class that uses DataStore. Every time the app successfully fetches trending categories from the API, it saves them. When the API call fails due to no connection, the app reads the last saved categories from DataStore instead.
+- **Why DataStore:** Trending categories are simple key-value data that don't need relational structure. DataStore handles async operations safely and is more reliable than SharedPreferences for this use case.
+- **Implemented by:** María Juliana Ballesteros
+
 # Multi-Threading Scenarios
 
 ## Flutter
