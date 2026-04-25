@@ -28,7 +28,7 @@
 | # | Type | Business question | Implemented by | Rationale |
 | --- | --- | --- | --- | --- |
 | 1 | 3  | What percentage of completed transactions select on-campus pickup versus home delivery?| Sofia Rozo  |To analyze the preferred delivery methods of the university community, allowing the app to optimize 'on-campus' meeting point suggestions and determine if the platform is primarily serving local campus needs or broader commercial transactions.  |
-| |  |  |  | 
+| 2 | 3 | What percentage of purchases come from products that were previously saved as favorites? |  | 
 
 ## Kotlin
 | # | Type | Business question | Implemented by | Rationale |
