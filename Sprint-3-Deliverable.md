@@ -464,7 +464,7 @@ When the user uploads a payment receipt for product purchases, the app stores a 
 - **FileSystem (post_drafts/):** Images user picked for new listing but hasn't uploaded yet
 
 **How it works under the hood:**
-Images live in the app's private folder on the phone (`getApplicationDocumentsDirectory()`), so they're invisible to other apps and to the user's photo gallery. Filenames are timestamped (e.g. `1640995200000000.jpg`) so two images picked at the same moment can't accidentally overwrite each other. A small `FileStorageService` is the only thing that talks to the disk — the rest of the app just asks for paths.
+Images live in the app's private folder on the phone (`getApplicationDocumentsDirectory()`), so they're invisible to other apps and to the user's photo gallery. Filenames are timestamped (e.g. `1640995200000000.jpg`) so two images picked at the same moment can't accidentally overwrite each other. A small `FileStorageService` is the only thing that talks to the disk the rest of the app just asks for paths.
 
 **When data flows in and out:**
 - User picks an image for a new product → it's copied into `post_drafts/`.
@@ -474,7 +474,7 @@ Images live in the app's private folder on the phone (`getApplicationDocumentsDi
 - User uploads a payment receipt → a copy is also kept in `payment_proofs/` as a personal backup.
 
 **Why disk and not a database:**
-- Images are big and binary — databases get slow and bloated when used as image storage.
+- Images are big and binary databases get slow and bloated when used as image storage.
 - Mobile platforms expect media files to have actual file paths (for sharing, attaching to emails, etc.).
 - Storing them on disk and only keeping the *path* in the database is the standard pattern.
 
@@ -574,7 +574,7 @@ We deliberately did NOT use `async/await` here. The whole point was to show how 
 
 There are moments where the app needs to save something, but the user shouldn't have to wait for it. Two examples:
 
-**Feature A — Remembering catalog filters between sessions**
+**Feature A - Remembering catalog filters between sessions**
 
 When the user picks a filter in the Catalog (e.g., "Books" + "Lowest Price"), we save that choice to disk so next time they open the app the filter is still applied.
 
@@ -582,7 +582,7 @@ When the user picks a filter in the Catalog (e.g., "Books" + "Lowest Price"), we
 - What we do: call `PreferencesService.setLastCatalogFilters(...)` and chain `.then(...)` to log "saved" and `.catchError(...)` to log "save failed". We do NOT block the UI waiting for the disk write.
 - Why handler-style and not `await`? The user already sees their filter applied on screen. Making them wait for a disk write would feel sluggish for zero benefit. `.then/.catchError` is the idiomatic Dart way of saying *"do this in the background, but at least log errors so we don't lose them silently."*
 
-**Feature B — Uploading a new product (multipart POST with images)**
+**Feature B - Uploading a new product (multipart POST with images)**
 
 When the user hits "POST" on a new listing, we send the product info + images to the backend.
 
@@ -599,7 +599,7 @@ When the user hits "POST" on a new listing, we send the product info + images to
 
 Most ViewModels combine the two: `async/await` to read top-to-bottom for human-friendly logic, and the handler style for things we don't want to block on. A few real examples in AndesHub:
 
-**Home — loading two things at the same time** (`lib/features/home/viewmodels/home_viewmodel.dart`, lines 57-87)
+**Home - loading two things at the same time** (`lib/features/home/viewmodels/home_viewmodel.dart`, lines 57-87)
 
 `HomeViewModel.loadHomeData()` needs to fetch both recent products and trending categories. Instead of doing them one after the other (slow), we kick off both at the same time and then await each:
 
@@ -612,15 +612,15 @@ final trending  = await trendingF;
 
 Both API calls run in parallel. The Hive cache write at the end (`HiveService.putRecentListings(items)`) is fire-and-forget, no `await`, because the screen already has the data.
 
-**Login — strict step-by-step order** (`lib/features/auth/viewmodels/auth_viewmodel.dart`, lines 39-75)
+**Login - strict step-by-step order** (`lib/features/auth/viewmodels/auth_viewmodel.dart`, lines 39-75)
 
 Login is the opposite case: each step depends on the previous one (login → save token → save refresh token → save email → cache user object), so it's pure `async/await`, top to bottom.
 
-**Create Product — happy path + offline fallback** (`lib/features/post/viewmodels/post_viewmodel.dart`, lines 123-177)
+**Create Product - happy path + offline fallback** (`lib/features/post/viewmodels/post_viewmodel.dart`, lines 123-177)
 
 `PostViewModel.createPost()` uses `async/await` for the normal upload, and a `try/catch` around it. If the upload throws (no internet), the `catch` block routes the data into `_enqueueCurrentDraft(...)` which saves the draft to Hive so it can be retried later.
 
-**Catalog — parallel with `Future.wait`** (`lib/features/catalog/viewmodels/catalog_viewmodel.dart`, lines 140-195)
+**Catalog - parallel with `Future.wait`** (`lib/features/catalog/viewmodels/catalog_viewmodel.dart`, lines 140-195)
 
 `CatalogViewModel.loadProducts()` uses `Future.wait([...])` to fetch products and trending in parallel, with a conditional inclusion (only fetch trending if we don't already have it).
 
