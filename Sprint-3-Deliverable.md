@@ -634,6 +634,113 @@ Login is the opposite case: each step depends on the previous one (login → sav
 
 ## Flutter
 
+
+## Flutter
+
+### Managed Caching Scenarios
+
+#### **1. Image cache on disk** (`CachedNetworkImage` + a custom `CacheManager`)
+
+**Feature:** Every screen that shows product photos, user avatars, or payment receipts uses a cached image widget so we only download each image *once*. After the first download, the image is saved to the phone and reused, even after closing and reopening the app.
+
+**How it works (in plain words):**
+- We use the `cached_network_image` package, but we configure it with our own custom "cache manager" so all images across the app share the same storage area.
+- When a screen asks for `image.com/product123.jpg`:
+  1. The cache manager checks the phone's storage. If the image is there and still fresh (less than 30 days old), it loads instantly — no internet needed.
+  2. If it's not there, it downloads it, saves a copy, and shows it.
+  3. While downloading, we show a small spinner. If the download fails, we show a placeholder icon.
+- This is exactly what powers the **"see recently viewed products offline"** feature in the connectivity section.
+
+**Where to find it:**
+- File: `lib/core/cache/image_cache_manager.dart`
+- Class: `AndesHubImageCacheManager` (singleton)
+
+**The 3 settings we tuned:**
+```dart
+Config(
+  'andesHubImages',                       // 1. unique cache name
+  stalePeriod: Duration(days: 30),         // 2. how long an image stays "fresh"
+  maxNrOfCacheObjects: 400,                // 3. how many images we keep at most
+)
+```
+
+- **`'andesHubImages'`** is just a label so our cache doesn't get mixed with caches from other Flutter packages. Think of it like naming your folder so nothing else writes there by accident.
+- **`stalePeriod: 30 days`** means an image is considered "still good" for 30 days after download. After that, the next time it's needed we re-download a fresh copy. We picked 30 days because product images rarely change visually and most students browse the app over multi-week periods (especially when offline between buildings).
+- **`maxNrOfCacheObjects: 400`** caps the cache at 400 images so it doesn't grow forever and fill the phone. When we hit 400, the oldest one gets deleted to make room. 400 covers a normal user's browsing history while staying under ~100 MB on disk.
+
+**Where it's used (8 screens):**
+- Home (`features/home/views/home_view.dart` line 387) — recently-added product grid
+- Catalog (`features/catalog/views/catalog_view.dart` line 790) — product grid
+- Favorites (`features/favorites/views/favorites_view.dart` line 196) — favorited products
+- Product Detail (`features/catalog/views/product_detail_view.dart` lines 170, 381) — main product image + seller avatar
+- Seller Profile (`features/catalog/views/seller_profile_view.dart` lines 189, 281) — avatar + their listings
+- Profile (`features/profile/views/profile_view.dart` line 389) — current user's avatar
+- Settings (`features/profile/views/settings_view.dart` line 329) — avatar in settings
+- Complete Payment (`features/payments/views/complete_payment_view.dart` line 215) — product preview during checkout
+
+**Why this matters:** Without this cache, every time the user scrolls Home → Catalog → Product Detail → back to Home, we'd re-download the same images, wasting their data plan and making the app feel slow. With it, after the first browse the app feels instant *and* works without internet.
+
+---
+
+#### **2. LRU cache in memory** (`LruCache<K, V>` — three different uses)
+
+**What is an LRU cache?** "LRU" stands for **Least Recently Used**. Imagine a small box that fits 30 items. When the box is full and you want to add a new item, you throw out the one you haven't touched in the longest time. Every time you grab an item from the box, you move it to the top so it's "recent" again. That's all it is: a fixed-size box that keeps the things you use most often.
+
+We built our own LRU cache in `lib/core/cache/lru_cache.dart`. It uses a `LinkedHashMap` (a map that remembers the order things were added). The trick: every time you `get(key)`, we remove and re-insert the entry, which moves it to the end of the order. The "least recently used" item is always at the front, so when we need to evict, we drop the front. The constructor takes:
+- `maxSize` — how many items fit in the box (must be > 0).
+- `onEvict` (optional) — a callback that runs whenever something gets thrown out. We use this for the "save it to disk before throwing it away" trick (see below).
+
+We use this LRU cache in three different places, each solving a different problem:
+
+**Use A — Remembering already-parsed product objects** (Home → Product Detail)
+- File: `lib/core/services/api_service.dart` lines 17-19
+- Instance: `listingDetailCache = LruCache<String, Listing>(maxSize: 30)`
+- The problem it solves: When the user taps a product on Home, we'd normally have to re-fetch and re-parse the JSON. Instead, after we load the Home feed, we save each parsed Listing in the LRU (`getRecentProducts`, line 437). Tapping into Product Detail finds it instantly in RAM, no parsing needed.
+- Why size = 30? A typical browsing session opens 5-10 products. 30 gives plenty of headroom without bloating memory.
+
+**Use B — Product stats with a "spill to disk" trick** (Product Detail screen)
+- File: `lib/core/services/api_service.dart` lines 21-27
+- Instance: `productStatsCache = LruCache<String, Map<String, dynamic>>(maxSize: 50, onEvict: (id, stats) → save to Hive)`
+- This one is the most interesting: when the LRU is full and has to throw out an old item, the `onEvict` callback **saves it to Hive (disk) instead of just deleting it**. So we get the speed of a memory cache with the safety of disk persistence.
+- Reading is layered (3 tiers): first check the LRU (super fast), if miss try the network (fresh), if that fails fall back to Hive (offline survival). Every step also warms the upper layers.
+- Why size = 50? Each stats entry is tiny (under 200 bytes), so 50 still fits in less than 10 KB of RAM.
+
+**Use C — Speeding up the catalog category sort** (Catalog screen)
+- File: `lib/features/catalog/viewmodels/catalog_viewmodel.dart` line 42
+- Instance: `_trendingLookup = LruCache<String, bool>(maxSize: 20)`
+- The problem it solves: every time the catalog rebuilds, the `sortedCategories` getter has to figure out which categories are "trending" and which aren't. Instead of recomputing on every build, we cache the boolean answer ("is this category trending? yes/no") in the LRU.
+- The cache is cleared (`_trendingLookup.clear()` in `loadTrending()`, line 94) whenever fresh trending data arrives, so it never serves stale info.
+- Why size = 20? There are 16 product categories. We need 20 to fit both positive (`'category'`) and negated (`'!category'`) lookups with headroom.
+
+**Why we built our own instead of using a package:** The `onEvict` callback (which powers the "spill to Hive" pattern in Use B) isn't available in popular LRU packages like `quiver`. Building our own (under 50 lines of code) gave us that capability with zero extra dependencies.
+
+---
+
+#### **3. Flutter's decoded-image RAM cache** (`PaintingBinding.imageCache`)
+
+**The problem:** Even after an image is downloaded and saved on disk, Flutter still has to *decode* it (turn the JPEG/PNG file into raw pixels) every time it's drawn on screen. This decoding is fast but not free. To avoid doing it over and over, Flutter automatically keeps recently-decoded images in a RAM cache.
+
+**What we did:** We tuned this cache at startup to fit our app's image style. By default Flutter allows 1000 entries and 100 MB. Our product hero images are big (1200 pixels wide), so when decoded each one takes about 5 MB of RAM. Five of those already fills 25 MB, and the default 100 MB ceiling started thrashing when scrolling between Home and Product Detail.
+
+So in `lib/main.dart` lines 25-27, before `runApp()`, we do:
+
+```dart
+PaintingBinding.instance.imageCache
+  ..maximumSize = 200          // up to 200 decoded images
+  ..maximumSizeBytes = 150 * (1 << 20);  // up to 150 MB of decoded pixels
+```
+
+- We **lowered the count** from 1000 → 200 because a typical screen only shows around 20 images and 200 covers normal scroll-back. Holding 1000 is wasteful for our use case.
+- We **raised the byte ceiling** from 100 MB → 150 MB so big product photos don't push smaller useful images out of the cache too fast.
+
+**The 3 layers working together:**
+1. **In RAM (decoded pixels)** → `PaintingBinding.imageCache`. Fastest, but volatile (lost on app close).
+2. **On disk (compressed JPEG/PNG)** → `AndesHubImageCacheManager`. Slower than RAM but persists across restarts.
+3. **On the network (origin server)** → only used if the image isn't in either cache.
+
+**Why this matters:** With only the disk cache, every scroll-back would re-decode the JPEG, which causes micro-stutters. With both caches tuned, scrolling Home → Product Detail → Home feels instant.
+
+
 ## Kotlin
 
 
