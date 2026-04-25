@@ -1129,6 +1129,7 @@ The payment proof image follows the existing image cache strategy: `CachedNetwor
 
 **Implemented by:** María Juliana Ballesteros
 
+---
 
 #### 3. Image Cache Store (Coil)
 
