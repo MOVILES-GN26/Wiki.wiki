@@ -383,6 +383,21 @@ María Juliana Ballesteros
 **Implemented by**
 María Juliana Ballesteros
 
+#### 13. Register blocked without connection
+
+In the register screen, if the user tries to register without an internet connection, the app prevents the action and shows a clear error message.
+
+**Behavior without connection:**
+- The register attempt fails gracefully
+- The user sees a message indicating there is no connection
+- No partial or inconsistent data is sent to the backend
+
+**Reasoning:**
+Register requires backend creation of credentials. Allowing the action offline would leave the user in an uncertain state or waiting for the login to be completed, they wouldn't know if they actually signed in or not. Blocking it and communicating clearly is more honest and less confusing.
+
+**Implemented by**
+Santiago Pineda
+
 ### General connectivity behavior
 
 Across these scenarios, AndesHub follows these principles:
