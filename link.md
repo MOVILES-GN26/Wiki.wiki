@@ -178,8 +178,8 @@ We implemented caching strategies to improve loading speed, reduce unnecessary b
 ```kotlin id="sj8v7z"
 android.util.LruCache
 
- **Design Decision:** Following the 20% memory rule, cache size is dynamically calculated as:
-maxMemory / 5
+- **Design Decision:** Following the 20% memory rule, cache size is dynamically calculated as:
+max Memory / 5
 
 This uses approximately 20% of the available RAM.
 
