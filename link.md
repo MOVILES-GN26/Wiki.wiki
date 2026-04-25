@@ -117,8 +117,8 @@ Stored data enables:
 
 A `DraftManager` stores incomplete product creation forms inside internal storage using a physical file:
 
-```text
-product_draft.txt```
+
+product_draft.txt
 
 Saved fields may include:
 
