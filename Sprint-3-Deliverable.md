@@ -333,6 +333,28 @@ María Juliana Ballesteros
 **Implemented by**
 María Juliana Ballesteros
 
+---
+
+#### 11. Favorite action blocked without connection
+**Behavior without connection:**
+
+- The favorite action is blocked.
+- The app shows a message: "No internet connection. Try again later."
+- The current favorite state is preserved and not modified.
+
+**Behavior when WiFi returns:**
+
+- The favorite button becomes active again automatically.
+- The user can add or remove favorites normally.
+- The action is synced with the backend in real time.
+
+Reasoning: Adding or removing a favorite requires backend synchronization. Allowing the action offline could leave the local and remote states inconsistent. Blocking it and communicating clearly is more honest and less confusing for the user.
+
+**Implemented by**
+María Juliana Ballesteros
+
+---
+
 ### General connectivity behavior
 
 Across these scenarios, AndesHub follows these principles:
