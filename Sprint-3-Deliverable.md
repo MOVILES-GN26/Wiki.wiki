@@ -631,10 +631,6 @@ Login is the opposite case: each step depends on the previous one (login → sav
 
 # Caching Strategies
 
-
-## Flutter
-
-
 ## Flutter
 
 ### Managed Caching Scenarios
@@ -745,8 +741,6 @@ PaintingBinding.instance.imageCache
 
 
 # List of Implemented Features
-
-## Flutter
 
 
 ## Flutter
