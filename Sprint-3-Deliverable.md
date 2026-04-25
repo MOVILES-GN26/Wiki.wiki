@@ -487,13 +487,16 @@ Images live in the app's private folder on the phone (`getApplicationDocumentsDi
 
 When the user starts creating a new product post but does not finish it, the app saves the progress locally so the user can continue later without losing previous work.
 
-- **What it stores:** Raw text content such as product title and description inside a private file named:
-
-product_draft.txt
+- **What it stores:** Raw text content such as product title and description inside a private file named: product_draft.txt
 
 - **How it works:** We implemented a DraftManager class that performs direct file I/O operations. It writes the form fields into a single file located in the app's internal storage (context.filesDir). When the user returns to the Post Product screen, the app reads the file and automatically pre-fills the saved fields.
 
 - **Why File System:** Using a simple text file is an efficient solution for storing one temporary and unstructured draft. It avoids filling the database with incomplete products and guarantees the data remains available even if the app is closed unexpectedly.
+
+- **Implemented by**
+Ximena Lopez 
+
+
 
 # Multi-Threading Scenarios
 
