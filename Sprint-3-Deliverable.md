@@ -35,6 +35,9 @@ When the user opens products in detail, the app stores those products locally us
 **Reasoning:**
 This strategy improves availability because users can continue browsing products they recently interacted with, even if the backend or internet connection is unavailable.
 
+**Implemented by**
+Ximena Lopez 
+
 ---
 
 #### 2. Local filtering in Catalog when offline
@@ -49,6 +52,8 @@ In the Catalog screen, when there is no internet connection, filters are applied
 **Reasoning:**
 This keeps the Catalog screen functional offline while making clear that the app is working with locally available data.
 
+**Implemented by**
+Ximena Lopez 
 ---
 
 #### 3. Payment receipt upload blocked without connection
@@ -63,6 +68,8 @@ In the Product Detail screen, when the user presses **Buy Now**, the app display
 **Reasoning:**
 Uploading a payment receipt is a critical transactional action. Allowing it without connection could create inconsistencies, lost files, or incomplete purchase records. Therefore, the app prevents this action until a stable connection is available.
 
+**Implemented by**
+Ximena Lopez 
 ---
 
 #### 4. Product creation blocked without connection
@@ -77,6 +84,8 @@ In the Create Product flow, if the user is not connected to the internet, the ap
 **Reasoning:**
 Creating a product requires synchronizing data with the backend, including product information and possibly images. Blocking the action offline avoids duplicated, incomplete, or inconsistent product publications.
 
+**Implemented by**
+Ximena Lopez 
 ---
 
 ### General connectivity behavior
