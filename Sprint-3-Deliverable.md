@@ -647,13 +647,13 @@ Login is the opposite case: each step depends on the previous one (login → sav
 
 **Who listens:** A single `StreamSubscription` lives in `_NetworkSyncListener` inside `lib/main.dart` (lines 175-211). It listens for the lifetime of the app and shows a SnackBar through the root `ScaffoldMessenger`. The subscription is cancelled in `dispose()` so we don't leak memory.
 
-**Bonus Stream usage — connectivity:** `ConnectivityViewModel` (`lib/core/viewmodels/connectivity_viewmodel.dart`) listens to `Connectivity().onConnectivityChanged`, which is itself a Stream emitted by the `connectivity_plus` plugin. Every time the device gains/loses network, the ViewModel updates `isOnline`. When it transitions from offline to online, `_NetworkSyncListener` triggers `_flushAllQueues()`.
+**Bonus Stream usage connectivity:** `ConnectivityViewModel` (`lib/core/viewmodels/connectivity_viewmodel.dart`) listens to `Connectivity().onConnectivityChanged`, which is itself a Stream emitted by the `connectivity_plus` plugin. Every time the device gains/loses network, the ViewModel updates `isOnline`. When it transitions from offline to online, `_NetworkSyncListener` triggers `_flushAllQueues()`.
 
 **Why this matters:** Streams are perfect for "events that happen and are then gone" (like notifications). They decouple the producer (the queue flusher) from the consumer (the SnackBar) so neither has to know about the other.
 
 ---
 
-#### **5. `Isolate` (via `compute`) — running heavy parsing on a separate thread**
+#### **5. `Isolate` (via `compute`) running heavy parsing on a separate thread**
 
 **The problem:** Dart runs everything on a single thread by default. So when the catalog API returns a JSON with hundreds of products, calling `jsonDecode` + building Listing objects can take hundreds of milliseconds. That's enough to drop frames and make scrolling stutter on cheaper Android phones.
 
@@ -661,17 +661,17 @@ Login is the opposite case: each step depends on the previous one (login → sav
 
 **Important rule about isolates:** the function we send must be **top-level** (not a method of a class), and the data we send/receive must be plain (no Flutter handles, no Hive references). All our isolate functions live in one file: `lib/core/isolates/json_isolates.dart`.
 
-**Feature A — Parsing the catalog list**
+**Feature A Parsing the catalog list**
 - Function: `parseListingMaps(String body) → List<Map<String, dynamic>>`
 - Caller: `ApiService.getProducts` (`api_service.dart` line 179)
 - Why? The catalog can return hundreds of listings with nested seller info. Parsing on the main thread caused visible stutter.
 
-**Feature B — Parsing products into typed `Listing` objects (Home, Favorites, "My Listings")**
+**Feature B Parsing products into typed `Listing` objects (Home, Favorites, "My Listings")**
 - Function: `parseListings(String body) → List<Listing>`
 - Callers: `getRecentProducts` (Home, line 433), `getUserProducts` (Profile / My Listings, line 461), `getFavorites` (Favorites screen, line 702)
 - Bonus: in `getRecentProducts` we also warm the `listingDetailCache` LRU with the parsed Listings, so tapping into Product Detail is instant.
 
-**Feature C — Decoding the JWT on the Profile screen**
+**Feature C Decoding the JWT on the Profile screen**
 - Function: `decodeJwtPayload(String token) → Map<String, dynamic>?`
 - Caller: `ProfileViewModel._loadUserFromToken` (`profile_viewmodel.dart` line 203)
 - Why? Decoding a JWT means: base64-url-decode → utf8-decode → jsonDecode. Doing this on the main thread every time the user opens Profile delayed the first frame of the screen.
@@ -694,7 +694,7 @@ Login is the opposite case: each step depends on the previous one (login → sav
 **How it works (in plain words):**
 - We use the `cached_network_image` package, but we configure it with our own custom "cache manager" so all images across the app share the same storage area.
 - When a screen asks for `image.com/product123.jpg`:
-  1. The cache manager checks the phone's storage. If the image is there and still fresh (less than 30 days old), it loads instantly — no internet needed.
+  1. The cache manager checks the phone's storage. If the image is there and still fresh (less than 30 days old), it loads instantly, no internet needed.
   2. If it's not there, it downloads it, saves a copy, and shows it.
   3. While downloading, we show a small spinner. If the download fails, we show a placeholder icon.
 - This is exactly what powers the **"see recently viewed products offline"** feature in the connectivity section.
@@ -730,30 +730,30 @@ Config(
 
 ---
 
-#### **2. LRU cache in memory** (`LruCache<K, V>` — three different uses)
+#### **2. LRU cache in memory** (`LruCache<K, V>` - three different uses)
 
 **What is an LRU cache?** "LRU" stands for **Least Recently Used**. Imagine a small box that fits 30 items. When the box is full and you want to add a new item, you throw out the one you haven't touched in the longest time. Every time you grab an item from the box, you move it to the top so it's "recent" again. That's all it is: a fixed-size box that keeps the things you use most often.
 
 We built our own LRU cache in `lib/core/cache/lru_cache.dart`. It uses a `LinkedHashMap` (a map that remembers the order things were added). The trick: every time you `get(key)`, we remove and re-insert the entry, which moves it to the end of the order. The "least recently used" item is always at the front, so when we need to evict, we drop the front. The constructor takes:
-- `maxSize` — how many items fit in the box (must be > 0).
-- `onEvict` (optional) — a callback that runs whenever something gets thrown out. We use this for the "save it to disk before throwing it away" trick (see below).
+- `maxSize`: how many items fit in the box (must be > 0).
+- `onEvict` (optional): a callback that runs whenever something gets thrown out. We use this for the "save it to disk before throwing it away" trick (see below).
 
 We use this LRU cache in three different places, each solving a different problem:
 
-**Use A — Remembering already-parsed product objects** (Home → Product Detail)
+**Use A: Remembering already-parsed product objects** (Home → Product Detail)
 - File: `lib/core/services/api_service.dart` lines 17-19
 - Instance: `listingDetailCache = LruCache<String, Listing>(maxSize: 30)`
 - The problem it solves: When the user taps a product on Home, we'd normally have to re-fetch and re-parse the JSON. Instead, after we load the Home feed, we save each parsed Listing in the LRU (`getRecentProducts`, line 437). Tapping into Product Detail finds it instantly in RAM, no parsing needed.
 - Why size = 30? A typical browsing session opens 5-10 products. 30 gives plenty of headroom without bloating memory.
 
-**Use B — Product stats with a "spill to disk" trick** (Product Detail screen)
+**Use B: Product stats with a "spill to disk" trick** (Product Detail screen)
 - File: `lib/core/services/api_service.dart` lines 21-27
 - Instance: `productStatsCache = LruCache<String, Map<String, dynamic>>(maxSize: 50, onEvict: (id, stats) → save to Hive)`
 - This one is the most interesting: when the LRU is full and has to throw out an old item, the `onEvict` callback **saves it to Hive (disk) instead of just deleting it**. So we get the speed of a memory cache with the safety of disk persistence.
 - Reading is layered (3 tiers): first check the LRU (super fast), if miss try the network (fresh), if that fails fall back to Hive (offline survival). Every step also warms the upper layers.
 - Why size = 50? Each stats entry is tiny (under 200 bytes), so 50 still fits in less than 10 KB of RAM.
 
-**Use C — Speeding up the catalog category sort** (Catalog screen)
+**Use C: Speeding up the catalog category sort** (Catalog screen)
 - File: `lib/features/catalog/viewmodels/catalog_viewmodel.dart` line 42
 - Instance: `_trendingLookup = LruCache<String, bool>(maxSize: 20)`
 - The problem it solves: every time the catalog rebuilds, the `sortedCategories` getter has to figure out which categories are "trending" and which aren't. Instead of recomputing on every build, we cache the boolean answer ("is this category trending? yes/no") in the LRU.
@@ -863,7 +863,7 @@ PaintingBinding.instance.imageCache
 - Logout
 
 ### Navigation
-- Bottom nav bar: 5 tabs — Home, Catalog, Post, Favorites, Profile
+- Bottom nav bar: 5 tabs: Home, Catalog, Post, Favorites, Profile
 - Post tab opens as a full-screen modal dialog (returns to Home on success)
 - IndexedStack preserves state across tab switches
 
