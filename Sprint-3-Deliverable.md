@@ -1129,9 +1129,8 @@ The payment proof image follows the existing image cache strategy: `CachedNetwor
 
 **Implemented by:** María Juliana Ballesteros
 
-# Kotlin Scenarios
 
-## 3. Image Cache Store (Coil)
+#### 3. Image Cache Store (Coil)
 
 **Feature:** Every screen that displays product images or store logos uses Coil's built-in multi-layer caching. This ensures that once an image is downloaded, it is reused instantly without consuming extra data or battery.
 
@@ -1152,7 +1151,7 @@ The payment proof image follows the existing image cache strategy: `CachedNetwor
 
 ---
 
-## 4. Product Stats LRU Cache (ProductCache)
+#### 4. Product Stats LRU Cache (ProductCache)
 
 **Feature:** When a user views a product's statistics (like view counts), the data is stored in a manual in-memory LRU cache. If the user opens the same product again during the same session, the stats appear instantly without an API call.
 
