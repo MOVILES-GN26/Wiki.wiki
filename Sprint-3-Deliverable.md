@@ -313,6 +313,24 @@ Santiago Pineda
 **Implemented by**
 María Juliana Ballesteros
 
+#### 10. Offline access to products and trending categories in Home
+**Behavior without connection:**
+
+- The user can still see products from their last online session, loaded from Room.
+- Trending categories are still displayed, loaded from DataStore.
+- The app does not show a blank screen or a generic error message.
+
+**Behavior when WiFi returns:**
+
+- The Home screen automatically re-fetches fresh products from the backend and updates Room.
+- Trending categories are refreshed and saved to DataStore for the next offline session.
+- The user sees updated content without having to manually refresh.
+
+**Reasoning:** Students at Uniandes move between buildings constantly and WiFi drops frequently. Ensuring the Home screen always shows content (even offline) means the app remains useful regardless of connectivity conditions.
+
+**Implemented by**
+María Juliana Ballesteros
+
 ### General connectivity behavior
 
 Across these scenarios, AndesHub follows these principles:
