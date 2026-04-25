@@ -820,7 +820,26 @@ Ximena Lopez
 
 - **Why it matters:** This ensures a zero-lag transition between the list and the detail view. The user never feels a "stutter" or delay caused by database I/O or analytic network requests.
 
-#### 3. Parallel data loading on the Home screen (async/await with Dispatchers)
+- **Implemented by**
+Ximena Lopez 
+
+#### **3. Non-Blocking Local Draft Persistence**
+
+- **Feature:** Automatically saving the "Post Product" form data to a physical file as the user types.
+
+- **How it works (in plain words):** Every time the user types a character in the title or description fields, the app saves a draft. Since writing to a physical file on disk is a "blocking" operation that can cause UI frames to drop, we offload every save operation to the IO thread pool. This happens thousands of times during a typing session, but the UI remains at a smooth 60 FPS because the main thread is never involved in the disk writing.
+
+- **Where to find it:** File: app/src/main/java/com/andeshub/ui/product/PostProductScreen.kt (Trigger) and ProductViewModel.kt (Method: saveDraft).
+
+- **Technique:** launch(Dispatchers.IO) + DraftManager.
+
+- **Why it matters:** It provides a "safety net" for the user (never losing data) without sacrificing the performance or fluid feel of the text editors.
+
+- **Implemented by**
+Ximena Lopez 
+
+
+#### 4. Parallel data loading on the Home screen (async/await with Dispatchers)
 
 **Feature:** When the user opens the Home screen, the app needs to fetch two things at the same time: the product list and the trending categories. Instead of doing them sequentially, both requests run in parallel on background threads.
 
