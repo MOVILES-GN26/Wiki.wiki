@@ -125,7 +125,7 @@ To keep the wiki organized, each member has an individual section/page with deta
 ## Team Members
 
 | Member | Detailed Section |
-|------|------------------|------------------|
+|--------|------------------|
 | Ximena López | [Ximena López – Sprint 3 Details](link) |
 | Member 2 Name | [Member 2 – Sprint 3 Details](link) |
 | Member 3 Name | [Member 3 – Sprint 3 Details](link) |
