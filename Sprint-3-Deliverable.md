@@ -616,6 +616,25 @@ The app remembers the user's interface choices and filtering state to provide a 
 - **Implemented by**
 Ximena Lopez 
 
+### 4. Favorite Products (Room Database)
+When the user saves products to favorites, the app stores them locally in a Room database. This allows the Favorites screen to display saved products even when there is no internet connection.
+
+- **What it stores:** Full product metadata including the product ID, title, description, price, category, condition, location, seller ID, and a boolean field that indicates whether the product is marked as a favorite.
+- **How it works:** Every time the user adds or removes a favorite, the ProductViewModel calls markAsFavorite or unmarkAsFavorite on the ProductDao, updating the local Room database. When the Favorites screen loads, it first tries to fetch from the API and if that fails due to no connection, it reads from Room instead.
+
+- **Why Room:** Favorites are structured data that need to persist between sessions and be queryable offline. Room allows filtering and retrieving favorite products efficiently without depending on the backend.
+
+
+**Implemented by:** María Juliana Ballesteros
+
+### 5. Search History (DataStore)
+When the user searches for something in the Home screen, the search query is saved locally using DataStore. The next time the user taps the search bar, their previous searches appear as suggestions.
+
+- **What it stores:** A list of up to 5 recent search queries, stored as a pipe-separated string.
+
+- **How it works:** We implemented a SearchPreferences class that uses DataStore (key-value storage). Every time the user presses search, the query is saved. When the user taps the search bar, the history is loaded and displayed as a dropdown list below the search bar.
+- **Why DataStore:** Search history is lightweight, unstructured data that doesn't need relational queries. DataStore is the modern replacement for SharedPreferences in Android and handles asynchronous reads and writes safely without blocking the main thread.
+**Implemented by:** María Juliana Ballesteros
 
 # Multi-Threading Scenarios
 
