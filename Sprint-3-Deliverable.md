@@ -624,11 +624,10 @@ Login is the opposite case: each step depends on the previous one (login → sav
 
 `CatalogViewModel.loadProducts()` uses `Future.wait([...])` to fetch products and trending in parallel, with a conditional inclusion (only fetch trending if we don't already have it).
 
-**Why this matters:** This is the "rubric trio" — Future, handler, async/await — combined in real features. We use the cleanest tool for each piece: `async/await` when steps depend on the previous one, parallel handles when they're independent, and handlers when we don't care about the result.
 
 ---
 
-#### **4. `Stream` — telling the whole app "your draft was just published"** 
+#### **4. `Stream`: telling the whole app "your draft was just published"** 
 
 **Feature:** When the user creates a product offline, AndesHub saves it to a queue. When WiFi comes back, the queue flushes in the background. We need to show a SnackBar that says *"1 pending item was published"*, but that SnackBar lives at the root of the app, not inside the screen that did the upload.
 
@@ -717,14 +716,14 @@ Config(
 - **`maxNrOfCacheObjects: 400`** caps the cache at 400 images so it doesn't grow forever and fill the phone. When we hit 400, the oldest one gets deleted to make room. 400 covers a normal user's browsing history while staying under ~100 MB on disk.
 
 **Where it's used (8 screens):**
-- Home (`features/home/views/home_view.dart` line 387) — recently-added product grid
-- Catalog (`features/catalog/views/catalog_view.dart` line 790) — product grid
-- Favorites (`features/favorites/views/favorites_view.dart` line 196) — favorited products
-- Product Detail (`features/catalog/views/product_detail_view.dart` lines 170, 381) — main product image + seller avatar
-- Seller Profile (`features/catalog/views/seller_profile_view.dart` lines 189, 281) — avatar + their listings
-- Profile (`features/profile/views/profile_view.dart` line 389) — current user's avatar
-- Settings (`features/profile/views/settings_view.dart` line 329) — avatar in settings
-- Complete Payment (`features/payments/views/complete_payment_view.dart` line 215) — product preview during checkout
+- Home (`features/home/views/home_view.dart` line 387) - recently-added product grid
+- Catalog (`features/catalog/views/catalog_view.dart` line 790) - product grid
+- Favorites (`features/favorites/views/favorites_view.dart` line 196) - favorited products
+- Product Detail (`features/catalog/views/product_detail_view.dart` lines 170, 381) - main product image + seller avatar
+- Seller Profile (`features/catalog/views/seller_profile_view.dart` lines 189, 281) - avatar + their listings
+- Profile (`features/profile/views/profile_view.dart` line 389) - current user's avatar
+- Settings (`features/profile/views/settings_view.dart` line 329) - avatar in settings
+- Complete Payment (`features/payments/views/complete_payment_view.dart` line 215) - product preview during checkout
 
 **Why this matters:** Without this cache, every time the user scrolls Home → Catalog → Product Detail → back to Home, we'd re-download the same images, wasting their data plan and making the app feel slow. With it, after the first browse the app feels instant *and* works without internet.
 
