@@ -1,6 +1,6 @@
 # Content
 
-[Ethics Video](url)
+[Ethics Video](https://youtu.be/L8WqRAT1awM)
 
 1. [Business Questions](#1-business-questions)
    * [Flutter](#flutter)
@@ -18,9 +18,6 @@
    * [Flutter Scenarios](#flutter-4)
    * [Kotlin Scenarios](#kotlin-4)
 6. [List of Implemented Features](#list-of-implemented-features)
-   * [Flutter](#flutter-5)
-   * [Kotlin](#kotlin-5)
-7. [Team Contributions Index](#sprint-3--team-contributions-index)
 
 # 1. Business Questions
 
@@ -876,9 +873,6 @@ PaintingBinding.instance.imageCache
 
 # List of Implemented Features
 
-
-## Flutter
-
 ### Authentication
 - **Onboarding:** 3-slide intro with page indicators and navigation
 - **Registration:** university email validation (`@uniandes.edu.co`), major autocomplete, password strength validation, phone number
@@ -985,25 +979,3 @@ PaintingBinding.instance.imageCache
 - Stream-based event bus for cross-screen offline-sync notifications
 - Optimistic UI with rollback (favorites add/remove)
 - Stale-while-revalidate caching on Home and Favorites screens
-
-## Kotlin
-
-
-
-
-# Sprint 3 – Team Contributions Index
-
-To keep the wiki organized, each member has an individual section/page with detailed implementations, evidence, screenshots, architecture decisions, and code explanations.
-
-## Team Members
-
-| Member | Detailed Section |
-|--------|------------------|
-| Ximena López | [Ximena López – Sprint 3 Details](link) |
-| Member 2 Name | [Member 2 – Sprint 3 Details](link) |
-| Member 3 Name | [Member 3 – Sprint 3 Details](link) |
-| Member 4 Name | [Member 4 – Sprint 3 Details](link) |
-| Member 5 Name | [Member 5 – Sprint 3 Details](link) |
-| Member 6 Name | [Member 6 – Sprint 3 Details](link) |
-
-
