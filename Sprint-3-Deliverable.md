@@ -1032,6 +1032,21 @@ PaintingBinding.instance.imageCache
 
 **Why this matters:** With only the disk cache, every scroll-back would re-decode the JPEG, which causes micro-stutters. With both caches tuned, scrolling Home → Product Detail → Home feels instant.
 
+---
+
+#### **4.Seller order data cached in Hive**
+
+Orders fetched for a product are persisted in a dedicated Hive box (`product_orders_box`) using the same envelope pattern as product stats: the API response list is stored alongside a `_cached_at` timestamp so we always know how stale the data is.
+
+The two methods added to `HiveService`:
+
+`putProductOrders(productId, orders)` — saves the list + timestamp.
+`getProductOrders(productId)` — returns the list and when it was last fetched, or null if never cached.
+The box is cleared on logout (via `wipeUserScoped`) so a different seller account never sees another user's order data. Max lifetime of the cache is effectively the session — it refreshes every time the detail screen is opened with a working connection.
+
+The payment proof image follows the existing image cache strategy: `CachedNetworkImage` + `AndesHubImageCacheManager` (30-day stale period, 400-image cap), so no extra work was needed there.
+
+**Why this matters:** It allows to fast render the images and the components, even having them available without internet.
 
 ## Kotlin
 
