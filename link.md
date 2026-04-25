@@ -175,7 +175,6 @@ We implemented caching strategies to improve loading speed, reduce unnecessary b
 
 - **Manual In-Memory Cache – LRU Cache:** We implemented a custom `ProductCache` using:
 
-```kotlin id="sj8v7z"
 android.util.LruCache
 
 - **Design Decision:** Following the 20% memory rule, cache size is dynamically calculated as:
