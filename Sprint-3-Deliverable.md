@@ -487,9 +487,144 @@ Images live in the app's private folder on the phone (`getApplicationDocumentsDi
 
 # Multi-Threading Scenarios
 
-
-
 ## Flutter
+
+### Managed Multi-Threading Scenarios
+
+#### **1. Pre-loading Home and Catalog data in the background** (raw `Future`)
+
+**Feature:** When the app first opens, we want Home (recent products + trending categories) to feel instant. Instead of waiting until the user taps "Home", we start downloading that data in the background as soon as the app boots.
+
+**How it works (in plain words):**
+- The app launches and the splash/login screen appears.
+- We tell Flutter: *"wait 2 seconds (so the splash can render comfortably), then download the trending categories AND the recent products **at the same time**, and quietly fill the cache."*
+- If the network fails, no problem, the user never sees an error because they didn't ask for anything yet. It's a free optimization.
+
+**Where to find it:**
+- File: `lib/core/services/prefetch_service.dart`
+- Method: `PrefetchService.warmHomeCaches()`
+- Triggered from: `lib/main.dart` line 39, right after `runApp()`
+
+**The Future pieces we use here (and why this counts as "raw Future"):**
+- `Future.delayed(2 seconds)` → "wait 2 seconds before starting"
+- `.then(...)` → "when the wait is done, run this next step"
+- `Future.wait([call A, call B])` → "run both API calls at the same time and wait for both to finish"
+- `.catchError(...)` → "if anything goes wrong, log it and move on, don't crash"
+- `Future.value(true)` → "return an already-finished Future" (used in `PrefetchService.isEnabled()`)
+
+We deliberately did NOT use `async/await` here. The whole point was to show how Futures chain together using `.then` / `.catchError`, the building blocks that `async/await` hides under the hood.
+
+**Why this matters:** By the time the user logs in and lands on Home, the data is already in the local cache. The screen feels instant.
+
+---
+
+#### **2. Saving things "in the background" with `.then` / `.catchError`** (Future + handler)
+
+There are moments where the app needs to save something, but the user shouldn't have to wait for it. Two examples:
+
+**Feature A — Remembering catalog filters between sessions**
+
+When the user picks a filter in the Catalog (e.g., "Books" + "Lowest Price"), we save that choice to disk so next time they open the app the filter is still applied.
+
+- File: `lib/features/catalog/viewmodels/catalog_viewmodel.dart`, method `_persistFilters` (lines 257-269)
+- What we do: call `PreferencesService.setLastCatalogFilters(...)` and chain `.then(...)` to log "saved" and `.catchError(...)` to log "save failed". We do NOT block the UI waiting for the disk write.
+- Why handler-style and not `await`? The user already sees their filter applied on screen. Making them wait for a disk write would feel sluggish for zero benefit. `.then/.catchError` is the idiomatic Dart way of saying *"do this in the background, but at least log errors so we don't lose them silently."*
+
+**Feature B — Uploading a new product (multipart POST with images)**
+
+When the user hits "POST" on a new listing, we send the product info + images to the backend.
+
+- File: `lib/core/services/api_service.dart`, method `createPost` (lines 238-253). Same pattern in `updateAvatar` (lines 548-563) for avatar uploads.
+- Why mixed style? The method has two phases:
+  1. **Setup phase** (read the auth token, read each image file, build the request) → uses `await` because each step needs the result of the previous one.
+  2. **Send phase** (actually upload the request and read the response) → uses `.then(...)` to convert the response into `true/false`, and `.catchError(...)` to turn network errors into a graceful `false` instead of an unhandled exception.
+
+**Why this matters:** Splitting setup and send like this makes each phase use the simplest tool for the job, and the `.catchError` guarantees the calling ViewModel never crashes on a flaky network.
+
+---
+
+#### **3. The everyday pattern: `async/await` mixed with handlers**
+
+Most ViewModels combine the two: `async/await` to read top-to-bottom for human-friendly logic, and the handler style for things we don't want to block on. A few real examples in AndesHub:
+
+**Home — loading two things at the same time** (`lib/features/home/viewmodels/home_viewmodel.dart`, lines 57-87)
+
+`HomeViewModel.loadHomeData()` needs to fetch both recent products and trending categories. Instead of doing them one after the other (slow), we kick off both at the same time and then await each:
+
+```dart
+final productsF  = _apiService.getRecentProducts();    // starts immediately
+final trendingF  = _apiService.getTrendingCategories(); // starts immediately, in parallel
+final items     = await productsF;
+final trending  = await trendingF;
+```
+
+Both API calls run in parallel. The Hive cache write at the end (`HiveService.putRecentListings(items)`) is fire-and-forget, no `await`, because the screen already has the data.
+
+**Login — strict step-by-step order** (`lib/features/auth/viewmodels/auth_viewmodel.dart`, lines 39-75)
+
+Login is the opposite case: each step depends on the previous one (login → save token → save refresh token → save email → cache user object), so it's pure `async/await`, top to bottom.
+
+**Create Product — happy path + offline fallback** (`lib/features/post/viewmodels/post_viewmodel.dart`, lines 123-177)
+
+`PostViewModel.createPost()` uses `async/await` for the normal upload, and a `try/catch` around it. If the upload throws (no internet), the `catch` block routes the data into `_enqueueCurrentDraft(...)` which saves the draft to Hive so it can be retried later.
+
+**Catalog — parallel with `Future.wait`** (`lib/features/catalog/viewmodels/catalog_viewmodel.dart`, lines 140-195)
+
+`CatalogViewModel.loadProducts()` uses `Future.wait([...])` to fetch products and trending in parallel, with a conditional inclusion (only fetch trending if we don't already have it).
+
+**Why this matters:** This is the "rubric trio" — Future, handler, async/await — combined in real features. We use the cleanest tool for each piece: `async/await` when steps depend on the previous one, parallel handles when they're independent, and handlers when we don't care about the result.
+
+---
+
+#### **4. `Stream` — telling the whole app "your draft was just published"** 
+
+**Feature:** When the user creates a product offline, AndesHub saves it to a queue. When WiFi comes back, the queue flushes in the background. We need to show a SnackBar that says *"1 pending item was published"*, but that SnackBar lives at the root of the app, not inside the screen that did the upload.
+
+**The problem with using normal state (Provider/ChangeNotifier):** Provider re-broadcasts on *every* state change. That would make the SnackBar appear multiple times for the same event. We want a *one-shot notification*, not a state change.
+
+**The solution: a custom event bus built on top of `StreamController.broadcast()`.**
+- File: `lib/core/services/queue_events.dart`
+- We define three event types: `PostQueued` (a draft was just saved), `PostsFlushed(count)` (N drafts were just uploaded), `ViewsFlushed(count)` (N analytics events were sent).
+- Anyone in the app can do `QueueEventBus.instance.emit(PostsFlushed(3))` to broadcast.
+- Anyone in the app can subscribe with `QueueEventBus.instance.stream.listen(handler)`.
+
+**Who emits events:**
+- `PostViewModel.createPost` emits `PostQueued` when offline (`post_viewmodel.dart` line 210)
+- `PostViewModel.flushPendingPosts` emits `PostsFlushed(count)` (line 253)
+- `ApiService.flushPendingViews` emits `ViewsFlushed(count)` (`api_service.dart` line 371)
+
+**Who listens:** A single `StreamSubscription` lives in `_NetworkSyncListener` inside `lib/main.dart` (lines 175-211). It listens for the lifetime of the app and shows a SnackBar through the root `ScaffoldMessenger`. The subscription is cancelled in `dispose()` so we don't leak memory.
+
+**Bonus Stream usage — connectivity:** `ConnectivityViewModel` (`lib/core/viewmodels/connectivity_viewmodel.dart`) listens to `Connectivity().onConnectivityChanged`, which is itself a Stream emitted by the `connectivity_plus` plugin. Every time the device gains/loses network, the ViewModel updates `isOnline`. When it transitions from offline to online, `_NetworkSyncListener` triggers `_flushAllQueues()`.
+
+**Why this matters:** Streams are perfect for "events that happen and are then gone" (like notifications). They decouple the producer (the queue flusher) from the consumer (the SnackBar) so neither has to know about the other.
+
+---
+
+#### **5. `Isolate` (via `compute`) — running heavy parsing on a separate thread**
+
+**The problem:** Dart runs everything on a single thread by default. So when the catalog API returns a JSON with hundreds of products, calling `jsonDecode` + building Listing objects can take hundreds of milliseconds. That's enough to drop frames and make scrolling stutter on cheaper Android phones.
+
+**The solution: send the heavy work to a "second thread" using Flutter's `compute()` helper.** Behind the scenes, `compute` spawns an `Isolate` (Dart's word for a separate thread with its own memory), runs the function there, and ships the result back.
+
+**Important rule about isolates:** the function we send must be **top-level** (not a method of a class), and the data we send/receive must be plain (no Flutter handles, no Hive references). All our isolate functions live in one file: `lib/core/isolates/json_isolates.dart`.
+
+**Feature A — Parsing the catalog list**
+- Function: `parseListingMaps(String body) → List<Map<String, dynamic>>`
+- Caller: `ApiService.getProducts` (`api_service.dart` line 179)
+- Why? The catalog can return hundreds of listings with nested seller info. Parsing on the main thread caused visible stutter.
+
+**Feature B — Parsing products into typed `Listing` objects (Home, Favorites, "My Listings")**
+- Function: `parseListings(String body) → List<Listing>`
+- Callers: `getRecentProducts` (Home, line 433), `getUserProducts` (Profile / My Listings, line 461), `getFavorites` (Favorites screen, line 702)
+- Bonus: in `getRecentProducts` we also warm the `listingDetailCache` LRU with the parsed Listings, so tapping into Product Detail is instant.
+
+**Feature C — Decoding the JWT on the Profile screen**
+- Function: `decodeJwtPayload(String token) → Map<String, dynamic>?`
+- Caller: `ProfileViewModel._loadUserFromToken` (`profile_viewmodel.dart` line 203)
+- Why? Decoding a JWT means: base64-url-decode → utf8-decode → jsonDecode. Doing this on the main thread every time the user opens Profile delayed the first frame of the screen.
+
+**Why this matters:** Isolates give us *true parallelism*. The cost of spawning one isn't worth it for tiny payloads, but for the catalog and JWT decode it keeps the UI buttery-smooth.
 
 ## Kotlin
 
