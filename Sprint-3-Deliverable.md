@@ -293,6 +293,26 @@ A seller checking their own listings is a common action. Showing cached data in 
 **Implemented by**
 Santiago Pineda
 
+---
+#### 9. Offline access to favorites
+**Behavior without connection:**
+
+- The app does not crash.
+- The user can still see all their previously saved favorite products.
+- The app shows locally stored data from Room instead of depending only on the backend.
+- The favorite state (filled heart) is preserved on the Product Detail screen, loaded from the local Room database.
+
+**Behavior when WiFi returns:**
+
+- The Favorites screen automatically re-fetches fresh data from the backend.
+- The local Room database is updated with the latest favorites.
+- The user keeps browsing without interruption.
+
+**Reasoning:** A student checking their saved products is a common action. Showing cached favorites is more useful than showing an empty screen or an error. The data is recent enough to be helpful, and it keeps the Favorites screen functional even offline.
+
+**Implemented by**
+María Juliana Ballesteros
+
 ### General connectivity behavior
 
 Across these scenarios, AndesHub follows these principles:
