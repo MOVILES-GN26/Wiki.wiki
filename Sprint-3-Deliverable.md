@@ -850,8 +850,24 @@ Ximena Lopez
 - **Implemented by**
 Ximena Lopez 
 
+#### **4. Asynchronous State Synchronization (IO to Main)**
 
-#### 4. Parallel data loading on the Home screen (async/await with Dispatchers)
+- **Feature:** Safely updating the screen once background operations like "Buy Now" or "Post Item" are finished.
+
+- **How it works (in plain words):** Android rules forbid updating the UI from a background thread. When we perform a heavy operation (like uploading an image for a new post), we use the IO dispatcher. However, once the server responds, we must "jump back" to the Main thread to show the success message or navigate away. We use structured concurrency to handle this context switching safely, ensuring the data flows from the background to the UI without crashes.
+
+- **Where to find it:** File: app/src/main/java/com/andeshub/ui/product/ProductViewModel.kt
+
+- **Method:** createProduct() and getWhatsAppContactUrl().
+
+- **Technique:** withContext(Dispatchers.Main) or viewModelScope default context.
+
+- **Why it matters:** This prevents "IllegalStateExceptions" and thread-related crashes, ensuring that the UI always receives its updates on the correct thread.
+
+- **Implemented by**
+Ximena Lopez
+
+#### 5. Parallel data loading on the Home screen (async/await with Dispatchers)
 
 **Feature:** When the user opens the Home screen, the app needs to fetch two things at the same time: the product list and the trending categories. Instead of doing them sequentially, both requests run in parallel on background threads.
 
