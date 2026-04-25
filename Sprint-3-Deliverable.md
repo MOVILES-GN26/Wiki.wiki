@@ -11,3 +11,96 @@
 | --- | --- | --- | --- | --- |
 | 3 | What percentage of product visits come from Home vs Catalog vs Favorites? | |  Ximena Lopez  |  |
 | |  |  |  | 
+
+
+# Eventual Connectivity Strategies
+
+## Flutter 
+
+## Kotlin
+
+For Sprint 3, AndesHub manages eventual connectivity scenarios in the main flows where the user depends on backend data or network availability. The goal is to avoid crashes, preserve a useful experience when the device is offline, and prevent actions that could leave the system in an inconsistent state.
+
+### Managed scenarios
+
+#### 1. Offline access to recently viewed products in Home and Catalog
+
+When the user opens products in detail, the app stores those products locally using Room. If the user later loses internet connection, the app can still show recently viewed products in the Home and Catalog screens.
+
+**Behavior without connection:**
+- The app does not crash.
+- The user can still see products that were previously opened.
+- The app shows locally stored data instead of depending only on the backend.
+
+**Reasoning:**
+This strategy improves availability because users can continue browsing products they recently interacted with, even if the backend or internet connection is unavailable.
+
+---
+
+#### 2. Local filtering in Catalog when offline
+
+In the Catalog screen, when there is no internet connection, filters are applied over the products stored locally.
+
+**Behavior without connection:**
+- The user can still filter products locally.
+- The filter does not call the backend.
+- Results are limited to cached/recently viewed products.
+
+**Reasoning:**
+This keeps the Catalog screen functional offline while making clear that the app is working with locally available data.
+
+---
+
+#### 3. Payment receipt upload blocked without connection
+
+In the Product Detail screen, when the user presses **Buy Now**, the app displays the payment receipt upload flow. However, if there is no internet connection, the app does not allow the user to upload or submit the payment receipt.
+
+**Behavior without connection:**
+- The upload action is blocked.
+- The submit/payment confirmation action is blocked.
+- The app shows a message explaining that this action requires internet connection.
+
+**Reasoning:**
+Uploading a payment receipt is a critical transactional action. Allowing it without connection could create inconsistencies, lost files, or incomplete purchase records. Therefore, the app prevents this action until a stable connection is available.
+
+---
+
+#### 4. Product creation blocked without connection
+
+In the Create Product flow, if the user is not connected to the internet, the app does not allow the product to be posted.
+
+**Behavior without connection:**
+- The user can be informed that posting is unavailable offline.
+- The app prevents the final post action.
+- The product is not sent partially or incorrectly to the backend.
+
+**Reasoning:**
+Creating a product requires synchronizing data with the backend, including product information and possibly images. Blocking the action offline avoids duplicated, incomplete, or inconsistent product publications.
+
+---
+
+### General connectivity behavior
+
+Across these scenarios, AndesHub follows these principles:
+
+- Read-only features can use local data when possible.
+- Critical write actions are blocked when there is no connection.
+- The app shows clear feedback instead of failing silently.
+- Local storage is used to preserve recently viewed product information.
+- The user experience remains stable even when the backend is unavailable.
+
+### Summary
+
+The eventual connectivity strategy separates features into two groups:
+
+| Feature | Offline behavior |
+|---|---|
+| Home product browsing | Shows recently viewed local products |
+| Catalog product browsing | Shows recently viewed local products |
+| Catalog filters | Filters local products |
+| Product detail | Can show stored product information when available |
+| Buy Now receipt upload | Blocked without connection |
+| Receipt submission | Blocked without connection |
+| Create product | Blocked without connection |
+
+This design balances usability and data consistency. The app remains useful for browsing previously accessed products, while preventing sensitive actions such as payments or product creation from being executed without internet connection.
