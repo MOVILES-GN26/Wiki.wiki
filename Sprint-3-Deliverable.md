@@ -239,6 +239,73 @@ Ximena Lopez
 
 ---
 
+#### 5. Login blocked without connection
+
+In the Login screen, if the user tries to sign in without an internet connection, the app prevents the action and shows a clear error message.
+
+**Behavior without connection:**
+- The login attempt fails gracefully
+- The user sees a message indicating there is no connection
+- No partial or inconsistent data is sent to the backend
+
+**Reasoning:**
+Login requires backend validation of credentials. Allowing the action offline would leave the user in an uncertain state or waiting for the login to be completed, they wouldn't know if they actually signed in or not. Blocking it and communicating clearly is more honest and less confusing.
+
+**Implemented by**
+Santiago Pineda
+
+---
+
+#### 6. Login session preservation
+
+If the user is already signed in and loses internet connection, the app uses locally cached credentials and user data to keep the session active.
+
+**Behavior without connection:**
+- The session remains active
+- The app loads user data from local cache
+- The user is not forced to sign in again
+
+**Reasoning:**
+Losing connection shouldn't mean losing access to the app. Since the user already authenticated, their data is stored securely in EncryptedSharedPreferences and an in-memory LRU cache. This lets them continue using the app without interruption.
+
+**Implemented by**
+Santiago Pineda
+
+---
+
+#### 7. Edit profile offline
+
+If the user edits their profile without internet connection, the changes are saved locally and automatically synced with the backend when the connection is restored.
+
+**Behavior without connection:**
+- The user can still edit and save profile changes
+- Changes are stored locally in EncryptedSharedPreferences
+- The app navigates back normally, without showing an error
+- When connection returns, changes sync automatically in the background
+
+**Reasoning:**
+Blocking profile edits offline felt unnecessarily restrictive. Since profile data is lightweight, saving it locally and syncing later is a better experience, the user gets their work done, and the backend catches up when it can.
+
+**Implemented by**
+Santiago Pineda
+
+---
+
+#### 8. My Listings offline
+
+In the Profile screen, if the user has no internet connection, the app displays their previously loaded listings from the local Room database instead of failing.
+
+**Behavior without connection:**
+- The listings section loads from the local Room cache
+- The user can still see their published products
+- No error is shown if cached data is available
+
+**Reasoning:**
+A seller checking their own listings is a common action. Showing cached data in this case is more useful than showing an empty screen or an error, the data is recent enough to be helpful, and it keeps the profile screen functional even offline.
+
+**Implemented by**
+Santiago Pineda
+
 ### General connectivity behavior
 
 Across these scenarios, AndesHub follows these principles:
