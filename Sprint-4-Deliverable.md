@@ -81,9 +81,12 @@ Explain why the app provides value to its users and how the implemented features
 
 ### 5.1 Sprint 2 Business Questions
 
-| BQ | Description | Data used | Evidence |
-|---|---|---|---|
-| `<BQ>` | `<description>` | `<data>` | `<screenshot / dashboard>` |
+#### Flutter
+| # | Type | Business question | Implemented by | Rationale |
+| --- | --- | --- | --- | --- |
+| 1 | 2 | Which categories are currently trending based on recent searches? | Sofia Rozo | Knowing which categories buyers search most frequently allows sellers to prioritize what they list and helps the platform surface relevant content, increasing the likelihood of a successful transaction. |
+| 2 | 2 | For a posted product, in the seller view, how many total views has it received? | Sofia Rozo | View count gives sellers a direct signal of their listing's visibility. If a product has many views but no buyers, the seller can adjust the price or description; if it has few views, they know discoverability is the problem. |
+| 3 | 2 | How many users have saved one of your posted products as a favorite? | Nicolás Murillo | Knowing how many users have saved yur products in favorites gives the user an  idea of how likely is that he or she can sell the product in the future, or how good option is her or his product, providing a better experience by reducing the user uncertainity | 
 
 ### 5.2 Sprint 3 Business Questions
 
