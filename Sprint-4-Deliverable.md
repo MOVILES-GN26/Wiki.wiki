@@ -68,9 +68,111 @@ Explain why the app provides value to its users and how the implemented features
 
 ### 2.1 Sprint 2 Features
 
-| Feature | Description | Platform | Responsible member | Evidence |
-|---|---|---|---|---|
-| `<feature name>` | `<description>` | Flutter / Kotlin / Both | `<name>` | `<screenshots / link>` |
+#### Flutter 
+
+##### 1. Authentication
+- Onboarding: 3-slide intro with page indicators and navigation
+- Registration: university email validation (@uniandes.edu.co), major autocomplete, password strength validation
+- Login: JWT-based session with access/refresh tokens, password visibility toggle
+- Auth Gate: determines initial screen on startup, validates token, auto-refreshes when expired, handles logout
+
+##### 2. Home
+- Hero banner with gradient overlay
+- Trending categories fetched from API with Material icons
+- Recent listings carousel: horizontal scroll, cached images, tap to detail
+
+##### 3. Catalog
+- Product grid: 2-column layout, pull-to-refresh, loading/error states
+- Search bar: text input for product search
+- Filters: category chips, price sort (low/high), condition filter, multi-filter bottom sheet with clear all
+- Category strip: horizontal scrollable icons with selection highlight
+- Location-based "Near you" section: shows products near user's current campus building via GPS
+
+##### 4. Product Detail
+- Full product info: hero image, title, price, condition, description, location
+- Seller info: name, major, avatar
+- View count badge: visible only to the product owner
+- Automatic view registration: registered only when a non-owner opens the product
+
+##### 5. Post an Item
+- Photo capture: camera or gallery, preview, remove
+- Form: title, description, category autocomplete, condition chips, building location autocomplete, price
+- Post as: choose between Personal Profile or a Store
+- Full validation: all fields required, character limits enforced
+- Auto-navigate to Home on successful submission
+
+##### 6. Profile
+- Profile display: avatar, name, major, email
+- My listings grid: 2-column, tap to detail
+- Edit profile: name, major, avatar upload from gallery, optional password change
+- Delete listing: confirmation dialog, auto-removes from list
+- Logout
+
+##### 7. Navigation
+- Bottom nav bar: 5 tabs (Home, Catalog, Post, Favorites, Profile)
+- Post tab opens as full-screen modal dialog
+- IndexedStack preserves state across tab switches
+
+##### 8. Core Services
+- API Service: auth, products, profile, image upload, trending, stats endpoints
+- Storage Service: secure token persistence
+- Location Service: GPS permission handling, campus boundary check, nearest building + nearby buildings calculation
+- Image Picker: camera/gallery with compression
+
+##### 9. Design
+- Context-aware theme: light mode 6 AM–6 PM, dark mode 6 PM–6 AM
+- Custom color scheme: gold/olive accents, Plus Jakarta Sans font, Material 3
+- Consistent feedback: loading spinners, inline validation errors, snackbars, pull-to-refresh
+
+##### 10. Technical / Architectural Features
+- RESTful API integration (NestJS backend)
+- MVVM architecture
+
+#### Kotlin 
+ 
+Below is the list of all implemented features in AndesHub, grouped by functionality domain.
+
+##### 1. User Authentication & Security
+- User authentication and authorization via REST API
+- Secure session management using EncryptedSharedPreferences
+- Automatic authorization interceptor (Bearer token injection)
+- User profile retrieval and display
+
+
+##### 2. Product Discovery & Management
+- Dynamic product catalog with pagination
+- Advanced filtering (category, condition, keyword search)
+- Sorting products by price (ascending/descending)
+- Product detail view with descriptions and location
+- Remote image loading and caching using Coil
+
+
+##### 3. Seller Tools & Inventory
+- Product creation flow (title, description, price)
+- Image upload from camera and gallery
+- Seller dashboard for product monitoring
+- Store creation and management
+
+
+##### 4. Engagement & Social Features
+- Favorites system (save products)
+- Favorites counter per product
+- Interaction tracking (views analytics excluding owner)
+- External contact via WhatsApp
+
+
+##### 5. Advanced UI/UX Features
+- Context-aware dynamic theming (light/dark mode)
+- State-driven UI using LCE pattern
+- Reactive UI updates with Kotlin Flows
+- Material Design 3 implementation
+
+
+##### 6. Technical / Architectural Features
+- RESTful API integration (NestJS backend)
+- MVVM architecture with UDF
+- Asynchronous processing using Kotlin Coroutines
+
 
 ### 2.2 Sprint 3 Features
 
