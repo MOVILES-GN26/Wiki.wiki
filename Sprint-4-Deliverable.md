@@ -90,9 +90,18 @@ Explain why the app provides value to its users and how the implemented features
 
 ### 5.2 Sprint 3 Business Questions
 
-| BQ | Description | Data used | Evidence |
-|---|---|---|---|
-| `<BQ>` | `<description>` | `<data>` | `<screenshot / dashboard>` |
+#### Flutter
+| # | Type | Business question | Implemented by | Rationale |
+| --- | --- | --- | --- | --- |
+| 1 | 3  | What percentage of completed transactions select on-campus pickup versus home delivery?| Sofia Rozo  |To analyze the preferred delivery methods of the university community, allowing the app to optimize 'on-campus' meeting point suggestions and determine if the platform is primarily serving local campus needs or broader commercial transactions.  |
+| 2 | * (1&4) | How do the amounts of each purchase behave according to the categories? | Nicolás Murillo | Combine Type 1 to track telemetry data on money spent in the app and Type 4 to benefit from data that discriminates and compares earnings in different categories to properly focus future efforts | 
+
+#### Kotlin
+| # | Type | Business question | Implemented by | Rationale |
+| --- | --- | --- | --- | --- |
+| 1| 3 | What percentage of product visits come from Home vs Catalog vs Favorites? |  Ximena Lopez  | To understand which section of the app most effectively drives product discovery and user engagement. By comparing visits coming from Home, Catalog, and Favorites, the team can optimize navigation design, prioritize high-performing entry points, and improve the overall marketplace experience for university students. |
+| 2 | 3 | What percentage of purchases come from products that were previously saved as favorites? | María Juliana Ballesteros | To analyze whether the favorites feature effectively drives purchasing decisions among university students, allowing the app to optimize the discovery experience and determine if saving a product to favorites is a meaningful step in the buying journey or simply a passive browsing behavior. |
+| 3 | 3 | What is the ratio of NFC logins versus standard email/password logins? | Santiago Pineda | To understand how students prefer to authenticate in the app, allowing the team to evaluate the adoption of the NFC feature and determine whether investing further in hardware based authentication is worthwhile. |
 
 ### 5.3 Sprint 4 Business Questions
 
