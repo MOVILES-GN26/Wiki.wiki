@@ -1,5 +1,50 @@
 [Ethics Video]()
 
+## Table of Contents
+
+1. [Value Proposition](#1-value-proposition)
+   - [1.1 App Value Proposition](#11-app-value-proposition)
+   - [1.2 Justification](#12-justification)
+2. [Implemented Features](#2-implemented-features)
+   - [2.1 Sprint 2 Features](#21-sprint-2-features)
+   - [2.2 Sprint 3 Features](#22-sprint-3-features)
+   - [2.3 Sprint 4 New Features](#23-sprint-4-new-features)
+3. [Sprint 4 Features by Platform](#3-sprint-4-features-by-platform)
+   - [3.1 Flutter Subgroup](#31-flutter-subgroup)
+   - [3.2 Kotlin Subgroup](#32-kotlin-subgroup)
+4. [New Views Implemented](#4-new-views-implemented)
+   - [4.1 Flutter Views](#41-flutter-views)
+   - [4.2 Kotlin Views](#42-kotlin-views)
+5. [Business Questions](#5-business-questions)
+   - [5.1 Business Question Types Reference](#51-business-question-types-reference)
+   - [5.2 Sprint 2 Business Questions](#52-sprint-2-business-questions)
+   - [5.3 Sprint 3 Business Questions](#53-sprint-3-business-questions)
+   - [5.4 Sprint 4 Business Questions](#54-sprint-4-business-questions)
+   - [5.5 Business Questions Review Notes](#55-business-questions-review-notes)
+6. [Eventual Connectivity Strategy](#6-eventual-connectivity-strategy)
+   - [6.1 General Strategy](#61-general-strategy)
+   - [6.2 Flutter Eventual Connectivity Strategy](#62-flutter-eventual-connectivity-strategy)
+   - [6.3 Kotlin Eventual Connectivity Strategy](#63-kotlin-eventual-connectivity-strategy)
+7. [Local Storage Strategy](#7-local-storage-strategy)
+   - [7.1 General Local Storage Strategy](#71-general-local-storage-strategy)
+   - [7.2 Flutter Local Storage Strategy](#72-flutter-local-storage-strategy)
+   - [7.3 Kotlin Local Storage Strategy](#73-kotlin-local-storage-strategy)
+8. [Multi-threading / Concurrency Strategy](#8-multi-threading--concurrency-strategy)
+   - [8.1 General Concurrency Strategy](#81-general-concurrency-strategy)
+   - [8.2 Flutter Concurrency Strategy](#82-flutter-concurrency-strategy)
+   - [8.3 Kotlin Concurrency Strategy](#83-kotlin-concurrency-strategy)
+9. [Caching Strategy](#9-caching-strategy)
+   - [9.1 General Caching Strategy](#91-general-caching-strategy)
+   - [9.2 Flutter Caching Strategy](#92-flutter-caching-strategy)
+   - [9.3 Kotlin Caching Strategy](#93-kotlin-caching-strategy)
+10. [Micro-optimization Strategies](#10-micro-optimization-strategies)
+    - [10.1 Selected Feature or Component for Micro-optimization](#101-selected-feature-or-component-for-micro-optimization)
+    - [10.2 Profiling Before Optimization](#102-profiling-before-optimization)
+    - [10.3 Optimization Implementation](#103-optimization-implementation)
+    - [10.4 Profiling After Optimization](#104-profiling-after-optimization)
+    - [10.5 Results Comparison](#105-results-comparison)
+
+---
 ## 1. Value Proposition
 
 ### 1.1 App Value Proposition
@@ -79,46 +124,76 @@ Explain why the app provides value to its users and how the implemented features
 
 > The Wiki must specify the Business Questions for this sprint and differentiate Sprint 2, Sprint 3, and Sprint 4 BQs. Sprint 4 BQs must be different from the previous ones.
 
-### 5.1 Sprint 2 Business Questions
+### 5.1 Business Question Types Reference
+
+| Type | Name | Purpose |
+| --- | --- | --- |
+| 1 | App's telemetry | Questions related to crashes, bugs, performance, stability issues, device-related statistics, and app monitoring. |
+| 2 | Direct user experience improvement | Questions whose answers are shown directly to the user in the app/device to improve daily usage or interaction. |
+| 3 | Features analysis | Questions that help the business decide whether to add, remove, update, or redesign a feature. |
+| 4 | Benefits from data | Questions that help the business understand how to obtain value from its data, including possible benefits involving third parties. |
+| * | Mixed type | Questions that answer more than one topic from the previous types. |
+
+### 5.2 Sprint 2 Business Questions
 
 #### Flutter
+
 | # | Type | Business question | Implemented by | Rationale |
 | --- | --- | --- | --- | --- |
 | 1 | 2 | Which categories are currently trending based on recent searches? | Sofia Rozo | Knowing which categories buyers search most frequently allows sellers to prioritize what they list and helps the platform surface relevant content, increasing the likelihood of a successful transaction. |
 | 2 | 2 | For a posted product, in the seller view, how many total views has it received? | Sofia Rozo | View count gives sellers a direct signal of their listing's visibility. If a product has many views but no buyers, the seller can adjust the price or description; if it has few views, they know discoverability is the problem. |
-| 3 | 2 | How many users have saved one of your posted products as a favorite? | Nicolás Murillo | Knowing how many users have saved yur products in favorites gives the user an  idea of how likely is that he or she can sell the product in the future, or how good option is her or his product, providing a better experience by reducing the user uncertainity | 
+| 3 | 2 | How many users have saved one of your posted products as a favorite? | Nicolás Murillo | Knowing how many users have saved your products in favorites gives the user an idea of how likely it is that the product can be sold in the future, providing a better experience by reducing user uncertainty. |
 
 #### Kotlin
+
 | # | Type | Business question | Implemented by | Rationale |
 | --- | --- | --- | --- | --- |
 | 1 | 2 | For a user who has posted a product, how many minutes have passed since the last interaction with that product? | Santiago Pineda | This metric allows sellers to understand how recently users have interacted with their products. A recent interaction indicates active interest, while longer inactivity may suggest the need to update or promote the listing. |
-| 2 | 2 | For a posted product, in the seller view, how many total views has it received? | Ximena Lopez| This metric helps sellers evaluate the visibility and reach of their products. A higher number of views indicates greater exposure, allowing sellers to assess product attractiveness and adjust pricing or descriptions accordingly. |
-| 3 | 2 | Which categories are currently trending based on recent searches?  | Ximena Lopez| This insight allows users to identify which categories are currently popular based on recent search activity. It improves product discovery and helps both buyers and sellers focus on high-demand categories. |
+| 2 | 2 | For a posted product, in the seller view, how many total views has it received? | Ximena Lopez | This metric helps sellers evaluate the visibility and reach of their products. A higher number of views indicates greater exposure, allowing sellers to assess product attractiveness and adjust pricing or descriptions accordingly. |
+| 3 | 2 | Which categories are currently trending based on recent searches? | Ximena Lopez | This insight allows users to identify which categories are currently popular based on recent search activity. It improves product discovery and helps both buyers and sellers focus on high-demand categories. |
 | 4 | 2 | How many users have saved one of your posted products as a favorite? | María Juliana Ballesteros | By showing this count to sellers directly on the product detail screen, they can identify which listings generate the most engagement and make informed decisions about pricing or promotion. |
 
-
-### 5.2 Sprint 3 Business Questions
+### 5.3 Sprint 3 Business Questions
 
 #### Flutter
+
 | # | Type | Business question | Implemented by | Rationale |
 | --- | --- | --- | --- | --- |
-| 1 | 3  | What percentage of completed transactions select on-campus pickup versus home delivery?| Sofia Rozo  |To analyze the preferred delivery methods of the university community, allowing the app to optimize 'on-campus' meeting point suggestions and determine if the platform is primarily serving local campus needs or broader commercial transactions.  |
-| 2 | * (1&4) | How do the amounts of each purchase behave according to the categories? | Nicolás Murillo | Combine Type 1 to track telemetry data on money spent in the app and Type 4 to benefit from data that discriminates and compares earnings in different categories to properly focus future efforts | 
+| 1 | 3 | What percentage of completed transactions select on-campus pickup versus home delivery? | Sofia Rozo | To analyze the preferred delivery methods of the university community, allowing the app to optimize on-campus meeting point suggestions and determine if the platform is primarily serving local campus needs or broader commercial transactions. |
+| 2 | * (1 & 4) | How do the amounts of each purchase behave according to the categories? | Nicolás Murillo | Combines Type 1 to track telemetry data on money spent in the app and Type 4 to benefit from data that discriminates and compares earnings in different categories to properly focus future efforts. |
 
 #### Kotlin
+
 | # | Type | Business question | Implemented by | Rationale |
 | --- | --- | --- | --- | --- |
-| 1| 3 | What percentage of product visits come from Home vs Catalog vs Favorites? |  Ximena Lopez  | To understand which section of the app most effectively drives product discovery and user engagement. By comparing visits coming from Home, Catalog, and Favorites, the team can optimize navigation design, prioritize high-performing entry points, and improve the overall marketplace experience for university students. |
+| 1 | 3 | What percentage of product visits come from Home vs Catalog vs Favorites? | Ximena Lopez | To understand which section of the app most effectively drives product discovery and user engagement. By comparing visits coming from Home, Catalog, and Favorites, the team can optimize navigation design, prioritize high-performing entry points, and improve the overall marketplace experience for university students. |
 | 2 | 3 | What percentage of purchases come from products that were previously saved as favorites? | María Juliana Ballesteros | To analyze whether the favorites feature effectively drives purchasing decisions among university students, allowing the app to optimize the discovery experience and determine if saving a product to favorites is a meaningful step in the buying journey or simply a passive browsing behavior. |
-| 3 | 3 | What is the ratio of NFC logins versus standard email/password logins? | Santiago Pineda | To understand how students prefer to authenticate in the app, allowing the team to evaluate the adoption of the NFC feature and determine whether investing further in hardware based authentication is worthwhile. |
+| 3 | 3 | What is the ratio of NFC logins versus standard email/password logins? | Santiago Pineda | To understand how students prefer to authenticate in the app, allowing the team to evaluate the adoption of the NFC feature and determine whether investing further in hardware-based authentication is worthwhile. |
 
-### 5.3 Sprint 4 Business Questions
+### 5.4 Sprint 4 Business Questions
 
 #### Flutter
+
 | # | Type | Business question | Implemented by | Rationale |
 | --- | --- | --- | --- | --- |
-| 1 | 2  | How many of the seller’s published products have received at least one interaction in the last 24 hours? | Sofia Rozo  |This question helps sellers quickly identify whether their published products are currently receiving attention. By showing the number of active listings with recent interactions, the app gives sellers a direct and actionable insight to decide whether they should update, promote, or adjust inactive products. |
-|  |  |  | Nicolás Murillo |  | 
+| 1 | 2 | How many of the seller’s published products have received at least one interaction in the last 24 hours? | Sofia Rozo | This question helps sellers quickly identify whether their published products are currently receiving attention. By showing the number of active listings with recent interactions, the app gives sellers a direct and actionable insight to decide whether they should update, promote, or adjust inactive products. |
+| 2 | `<type>` | `<business question>` | Nicolás Murillo | `<rationale>` |
+
+#### Kotlin
+
+| # | Type | Business question | Implemented by | Rationale |
+| --- | --- | --- | --- | --- |
+| 1 | `<type>` | `<business question>` | Ximena Lopez | `<rationale>` |
+| 2 | `<type>` | `<business question>` | María Juliana Ballesteros | `<rationale>` |
+| 3 | `<type>` | `<business question>` | Santiago Pineda | `<rationale>` |
+
+### 5.5 Business Questions Review Notes
+
+- The Sprint 4 Business Questions must be different from the Sprint 2 and Sprint 3 Business Questions.
+- Sofia's Sprint 4 Business Question is different from the previous ones because it measures how many products from a seller received recent activity within a fixed time window, instead of measuring total views, total favorites, trending categories, delivery preferences, product visit sources, purchases from favorites, NFC login ratio, or time since the last interaction of a single product.
+- Sofia's Sprint 4 Business Question is classified as Type 2 because the answer is presented directly to the seller inside the app and supports daily decision-making about published products.
+- Avoid subjective words unless they are defined with a measurable scale.
+- Avoid yes/no questions unless they validate a clear hypothesis and include enough context to make the answer useful.
 
 ---
 
