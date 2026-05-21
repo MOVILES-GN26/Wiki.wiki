@@ -68,81 +68,81 @@ Explain why the app provides value to its users and how the implemented features
 
 ### 2.1 Sprint 2 Features
 
-##### 1. Authentication
+#### 1. Authentication
 - Onboarding: 3-slide intro with page indicators and navigation
 - Registration: university email validation (@uniandes.edu.co), major autocomplete, password strength validation
 - Login: JWT-based session with access/refresh tokens, password visibility toggle
 - Auth Gate: determines initial screen on startup, validates token, auto-refreshes when expired, handles logout
 
-##### 2. Home
+#### 2. Home
 - Hero banner with gradient overlay
 - Trending categories fetched from API with Material icons
 - Recent listings carousel: horizontal scroll, cached images, tap to detail
 
-##### 3. Catalog
+#### 3. Catalog
 - Product grid: 2-column layout, pull-to-refresh, loading/error states
 - Search bar: text input for product search
 - Filters: category chips, price sort (low/high), condition filter, multi-filter bottom sheet with clear all
 - Category strip: horizontal scrollable icons with selection highlight
 - Location-based "Near you" section: shows products near user's current campus building via GPS
 
-##### 4. Product Detail
+#### 4. Product Detail
 - Full product info: hero image, title, price, condition, description, location
 - Seller info: name, major, avatar
 - View count badge: visible only to the product owner
 - Automatic view registration: registered only when a non-owner opens the product
 
-##### 5. Post an Item
+#### 5. Post an Item
 - Photo capture: camera or gallery, preview, remove
 - Form: title, description, category autocomplete, condition chips, building location autocomplete, price
 - Post as: choose between Personal Profile or a Store
 - Full validation: all fields required, character limits enforced
 - Auto-navigate to Home on successful submission
 
-##### 6. Profile
+#### 6. Profile
 - Profile display: avatar, name, major, email
 - My listings grid: 2-column, tap to detail
 - Edit profile: name, major, avatar upload from gallery, optional password change
 - Delete listing: confirmation dialog, auto-removes from list
 - Logout
 
-##### 7. Navigation
+#### 7. Navigation
 - Bottom nav bar: 5 tabs (Home, Catalog, Post, Favorites, Profile)
 - Post tab opens as full-screen modal dialog
 - IndexedStack preserves state across tab switches
 
-##### 8. Core Services
+#### 8. Core Services
 - API Service: auth, products, profile, image upload, trending, stats endpoints
 - Storage Service: secure token persistence
 - Location Service: GPS permission handling, campus boundary check, nearest building + nearby buildings calculation
 - Image Picker: camera/gallery with compression
 
-##### 9. Design
+#### 9. Design
 - Context-aware theme: light mode 6 AM–6 PM, dark mode 6 PM–6 AM
 - Custom color scheme: gold/olive accents, Plus Jakarta Sans font, Material 3
 - Consistent feedback: loading spinners, inline validation errors, snackbars, pull-to-refresh
 
-##### 10. Technical / Architectural Features
+#### 10. Technical / Architectural Features
 - RESTful API integration (NestJS backend)
 - MVVM architecture
 
 ### 2.2 Sprint 3 Features
 
-### Authentication
+#### Authentication
 - **Onboarding:** 3-slide intro with page indicators and navigation
 - **Registration:** university email validation (`@uniandes.edu.co`), major autocomplete, password strength validation, phone number
 - **Login:** JWT-based session with access/refresh tokens, password visibility toggle, pre-filled email from last successful login
 - **Forgot Password:** request reset link by email
 - **Auth Gate:** validates stored token on startup, auto-refreshes when expired, routes the user to onboarding / login / home as appropriate; full logout flow
 
-### Home
+#### Home
 - Hero banner with gradient overlay
 - Trending categories carousel (fetched from API, populated with Material icons)
 - Recent listings horizontal carousel (cached images, tap to detail)
 - Stale-while-revalidate strategy: paints the cached snapshot instantly, then refreshes
 - Background prefetch warms the Home cache on app start
 
-### Catalog
+#### Catalog
 - Product grid: 2-column layout, pull-to-refresh, loading/error states
 - Search bar with text input
 - Search history persisted locally (recent searches surface for autocomplete)
@@ -151,7 +151,7 @@ Explain why the app provides value to its users and how the implemented features
 - Trending categories sorted to the top
 - Location-based "Near you" section: products in the user's current campus building / nearby buildings (via GPS), with a freshness indicator (cached vs. live location)
 
-### Product Detail
+#### Product Detail
 - Full product info: hero image, title, price, condition, description, building location
 - Seller info: name, major, avatar; tap navigates to Seller Profile
 - Owner-only badges: view count + favorites count visible only to the product owner
@@ -160,7 +160,7 @@ Explain why the app provides value to its users and how the implemented features
 - Buy Now: opens the payment flow (only enabled when online)
 - Offline: shows cached product info with a banner explaining checkout is unavailable
 
-### Post an Item
+#### Post an Item
 - Photo capture: camera or gallery, preview, remove (drafts persisted on disk so they survive app crashes / restarts)
 - Form: title, description, category autocomplete, condition chips, building location autocomplete, price
 - "Post as": choose between Personal Profile or one of the user's Stores (last choice remembered for next post)
@@ -168,18 +168,18 @@ Explain why the app provides value to its users and how the implemented features
 - Auto-navigate back to Home on successful submission
 - Offline support: form is fully usable offline; on POST without internet the draft is queued (with images) and auto-published when WiFi returns
 
-### Favorites
+#### Favorites
 - Dedicated bottom-nav tab
 - Grid of favorited products (cached locally for instant offline display)
 - Optimistic add/remove with backend sync; rolls back if the API call fails
 
-### Payments
+#### Payments
 - Complete Payment screen: receipt/screenshot upload from gallery, delivery option (pickup / other)
 - Order creation against the backend, then receipt upload tied to the order
 - Local copy of every receipt archived for the buyer's records
 - Order Success screen on completion
 
-### Profile
+#### Profile
 - Profile display: avatar, name, major, email
 - My listings grid: 2-column, tap to detail
 - Edit Profile: first/last name, major, phone number, optional password change, avatar upload from gallery (multipart upload)
@@ -187,18 +187,18 @@ Explain why the app provides value to its users and how the implemented features
 - Delete listing: confirmation dialog, auto-removes from list
 - Logout (resets every ViewModel + clears tokens, Hive boxes, draft files, and prefs)
 
-### Settings
+#### Settings
 - Theme picker: Auto / Light / Dark (persisted)
 - Edit Profile shortcut
 - Manage listings (delete from here as well)
 - Logout
 
-### Navigation
+#### Navigation
 - Bottom nav bar: 5 tabs: Home, Catalog, Post, Favorites, Profile
 - Post tab opens as a full-screen modal dialog (returns to Home on success)
 - IndexedStack preserves state across tab switches
 
-### Connectivity & Offline (cross-cutting)
+#### Connectivity & Offline (cross-cutting)
 - Offline banner shown automatically when no network
 - Recently viewed products + trending categories stay browsable offline
 - Catalog filters work over the local cache when offline
@@ -206,7 +206,7 @@ Explain why the app provides value to its users and how the implemented features
 - Product creation queued offline; auto-publishes on reconnect with user-facing confirmation SnackBar
 - Reconnect listener also flushes queued analytics view events
 
-### Core Services
+#### Core Services
 - **API Service:** auth, products, profile, image/avatar/receipt upload, trending, stats, favorites, stores, orders endpoints
 - **Storage Service:** secure token persistence (iOS Keychain / Android EncryptedSharedPreferences)
 - **Hive Service:** favorites box, recent product stats, pending posts queue, pending views queue, user cache, home snapshot
@@ -219,12 +219,12 @@ Explain why the app provides value to its users and how the implemented features
 - **Prefetch Service:** background warm-up of Home / Catalog caches
 - **Queue Event Bus:** app-wide stream for offline-sync notifications
 
-### Design
+#### Design
 - Context-aware theme: defaults to Auto (light 6 AM–6 PM, dark 6 PM–6 AM); user can override to Light or Dark in Settings
 - Custom color scheme: gold/olive accents, Plus Jakarta Sans font, Material 3
 - Consistent feedback: loading spinners, inline validation errors, snackbars, pull-to-refresh, offline banner
 
-## Technical / Architectural Features
+#### Technical / Architectural Features
 - RESTful API integration (NestJS backend)
 - MVVM architecture (Provider + ChangeNotifier)
 - Layered local storage (Secure Storage / SharedPreferences / Hive / SQLite / FileSystem)
@@ -234,6 +234,7 @@ Explain why the app provides value to its users and how the implemented features
 - Stream-based event bus for cross-screen offline-sync notifications
 - Optimistic UI with rollback (favorites add/remove)
 - Stale-while-revalidate caching on Home and Favorites screens
+
 ### 2.3 Sprint 4 New Features
 
 
