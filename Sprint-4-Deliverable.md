@@ -68,8 +68,6 @@ Explain why the app provides value to its users and how the implemented features
 
 ### 2.1 Sprint 2 Features
 
-#### Flutter 
-
 ##### 1. Authentication
 - Onboarding: 3-slide intro with page indicators and navigation
 - Registration: university email validation (@uniandes.edu.co), major autocomplete, password strength validation
@@ -127,52 +125,6 @@ Explain why the app provides value to its users and how the implemented features
 ##### 10. Technical / Architectural Features
 - RESTful API integration (NestJS backend)
 - MVVM architecture
-
-#### Kotlin 
- 
-Below is the list of all implemented features in AndesHub, grouped by functionality domain.
-
-##### 1. User Authentication & Security
-- User authentication and authorization via REST API
-- Secure session management using EncryptedSharedPreferences
-- Automatic authorization interceptor (Bearer token injection)
-- User profile retrieval and display
-
-
-##### 2. Product Discovery & Management
-- Dynamic product catalog with pagination
-- Advanced filtering (category, condition, keyword search)
-- Sorting products by price (ascending/descending)
-- Product detail view with descriptions and location
-- Remote image loading and caching using Coil
-
-
-##### 3. Seller Tools & Inventory
-- Product creation flow (title, description, price)
-- Image upload from camera and gallery
-- Seller dashboard for product monitoring
-- Store creation and management
-
-
-##### 4. Engagement & Social Features
-- Favorites system (save products)
-- Favorites counter per product
-- Interaction tracking (views analytics excluding owner)
-- External contact via WhatsApp
-
-
-##### 5. Advanced UI/UX Features
-- Context-aware dynamic theming (light/dark mode)
-- State-driven UI using LCE pattern
-- Reactive UI updates with Kotlin Flows
-- Material Design 3 implementation
-
-
-##### 6. Technical / Architectural Features
-- RESTful API integration (NestJS backend)
-- MVVM architecture with UDF
-- Asynchronous processing using Kotlin Coroutines
-
 
 ### 2.2 Sprint 3 Features
 
