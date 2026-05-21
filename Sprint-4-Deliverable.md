@@ -93,9 +93,11 @@ Explain why the app provides value to its users and how the implemented features
 
 ### 5.3 Sprint 4 Business Questions
 
-| BQ | Description | Data used | Responsible member | Evidence |
-|---|---|---|---|---|
-| `<BQ>` | `<description>` | `<data>` | `<name>` | `<screenshot / dashboard>` |
+## Flutter
+| # | Type | Business question | Implemented by | Rationale |
+| --- | --- | --- | --- | --- |
+| 1 | 2  | How many of the seller’s published products have received at least one interaction in the last 24 hours? | Sofia Rozo  |This question helps sellers quickly identify whether their published products are currently receiving attention. By showing the number of active listings with recent interactions, the app gives sellers a direct and actionable insight to decide whether they should update, promote, or adjust inactive products. |
+|  |  |  | Nicolás Murillo |  | 
 
 ---
 
