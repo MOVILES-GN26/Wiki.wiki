@@ -245,9 +245,3 @@ Describe what data is cached and why.
 |---|---|---|---|
 | Flutter | `<metric>` | `<metric>` | `<explanation>` |
 | Kotlin | `<metric>` | `<metric>` | `<explanation>` |
-
----
-
-## 11. Repository and Process Evidence
-
-### 11.1 Kanban Board
