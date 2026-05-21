@@ -88,6 +88,15 @@ Explain why the app provides value to its users and how the implemented features
 | 2 | 2 | For a posted product, in the seller view, how many total views has it received? | Sofia Rozo | View count gives sellers a direct signal of their listing's visibility. If a product has many views but no buyers, the seller can adjust the price or description; if it has few views, they know discoverability is the problem. |
 | 3 | 2 | How many users have saved one of your posted products as a favorite? | Nicolás Murillo | Knowing how many users have saved yur products in favorites gives the user an  idea of how likely is that he or she can sell the product in the future, or how good option is her or his product, providing a better experience by reducing the user uncertainity | 
 
+#### Kotlin
+| # | Type | Business question | Implemented by | Rationale |
+| --- | --- | --- | --- | --- |
+| 1 | 2 | For a user who has posted a product, how many minutes have passed since the last interaction with that product? | Santiago Pineda | This metric allows sellers to understand how recently users have interacted with their products. A recent interaction indicates active interest, while longer inactivity may suggest the need to update or promote the listing. |
+| 2 | 2 | For a posted product, in the seller view, how many total views has it received? | Ximena Lopez| This metric helps sellers evaluate the visibility and reach of their products. A higher number of views indicates greater exposure, allowing sellers to assess product attractiveness and adjust pricing or descriptions accordingly. |
+| 3 | 2 | Which categories are currently trending based on recent searches?  | Ximena Lopez| This insight allows users to identify which categories are currently popular based on recent search activity. It improves product discovery and helps both buyers and sellers focus on high-demand categories. |
+| 4 | 2 | How many users have saved one of your posted products as a favorite? | María Juliana Ballesteros | By showing this count to sellers directly on the product detail screen, they can identify which listings generate the most engagement and make informed decisions about pricing or promotion. |
+
+
 ### 5.2 Sprint 3 Business Questions
 
 #### Flutter
