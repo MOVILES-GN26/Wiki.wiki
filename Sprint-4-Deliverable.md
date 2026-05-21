@@ -187,14 +187,6 @@ Explain why the app provides value to its users and how the implemented features
 | 2 | `<type>` | `<business question>` | María Juliana Ballesteros | `<rationale>` |
 | 3 | `<type>` | `<business question>` | Santiago Pineda | `<rationale>` |
 
-### 5.5 Business Questions Review Notes
-
-- The Sprint 4 Business Questions must be different from the Sprint 2 and Sprint 3 Business Questions.
-- Sofia's Sprint 4 Business Question is different from the previous ones because it measures how many products from a seller received recent activity within a fixed time window, instead of measuring total views, total favorites, trending categories, delivery preferences, product visit sources, purchases from favorites, NFC login ratio, or time since the last interaction of a single product.
-- Sofia's Sprint 4 Business Question is classified as Type 2 because the answer is presented directly to the seller inside the app and supports daily decision-making about published products.
-- Avoid subjective words unless they are defined with a measurable scale.
-- Avoid yes/no questions unless they validate a clear hypothesis and include enough context to make the answer useful.
-
 ---
 
 ## 6. Eventual Connectivity Strategy
