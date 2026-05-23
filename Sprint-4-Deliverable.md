@@ -404,7 +404,11 @@ Describe the general strategy used for concurrency, multi-threading, or asynchro
 
 | Feature | Concurrency strategy | Reason for using it | Evidence |
 |---|---|---|---|
-| Product Activity Notification Settings | WorkManager CoroutineWorker with parallel async/await using Dispatchers.IO. For each seller product, two async coroutines are launched simultaneously, one fetching view stats (GET /products/:id/stats) and one fetching favorites count (GET /products/:id/favorites/count), and both are awaited before comparing with stored counts. DataStore reads and writes also run on Dispatchers.IO via viewModelScope.launch. | Network calls and DataStore operations are blocking I/O tasks that must not run on the main thread. Parallelizing the two API calls per product reduces total worker execution time significantly compared to sequential calls. WorkManager ensures the worker runs on a background thread automatically and retries on failure. | ProductActivityWorker.kt, NotificationPreferences.kt |
+| Product Activity Notification Settings | WorkManager CoroutineWorker with parallel async/await using Dispatchers.IO. For each seller product, two async coroutines are launched simultaneously, one fetching view stats (GET /products/:id/stats) and one fetching favorites count (GET /products/:id/favorites/count), and both are awaited before comparing with stored counts. DataStore reads and writes also run on Dispatchers.IO via viewModelScope.launch. | Network calls and DataStore operations are blocking I/O tasks that must not run on the main thread. Parallelizing the two API calls per product reduces total worker execution time significantly compared to sequential calls. WorkManager ensures the worker runs on a background thread automatically and retries on failure. | ProductActivityWorker.kt 
+<img width="1335" height="428" alt="image" src="https://github.com/user-attachments/assets/f33ddbcc-6eca-48ae-8c9c-db74a88f6419" />
+, NotificationPreferences.kt: 
+<img width="1077" height="478" alt="image" src="https://github.com/user-attachments/assets/8387cd5f-6eea-4e0b-80f5-41369bcbcd83" />
+ |
 | `<feature>` | `<strategy>` | `<justification>` | `<code / screenshot>` |
 
 ---
