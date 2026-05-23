@@ -854,7 +854,7 @@ The App CPU increasing from 0% to 13% after the optimization is the key indicato
 ### 10.4 Micro-optimization 3 — Home Screen Product Filter with derivedStateOf
 
 #### Overview
-This micro optimization focused on the product filtering logic in `LandingPageScreen.kt`. When users type in the search bar on the Home screen, the app filters the product list to match the search query and selected category. The original implementation recomputed this filter on every recomposition, even when the search query and category had not changed.
+This micro optimization focused on the product filtering logic in LandingPageScreen.kt. When users type in the search bar on the Home screen, the app filters the product list to match the search query and selected category. The original implementation recomputed this filter on every recomposition, even when the search query and category had not changed.
 
 #### Profiling Tool Used
 The optimization process was analyzed using:
@@ -880,7 +880,7 @@ Before the optimization, the product filter ran directly inside the composable w
 
 This meant that:
 - The full filter iterated over every product on every recomposition
-- Unrelated state changes (like `showHistory`) also triggered the filter
+- Unrelated state changes (like showHistory) also triggered the filter
 - The main thread performed unnecessary work on every keystroke
 
 **Initial Profiling Results**
