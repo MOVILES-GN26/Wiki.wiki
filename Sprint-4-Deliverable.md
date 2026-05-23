@@ -479,22 +479,19 @@ Describe what data is cached and why.
 
 
 
-
-
 ### Flutter
 ### 10.1 Selected Feature or Component for Micro-optimization
 
 | Platform | Feature / Component | Reason for optimization |
 |---|---|---|
 | Flutter | `Home View`, `Catalog View`, `Product Detail View` | `There are four potential problems that can be solved with render micro-optimizations: the Home hero and search bar can be extracted as top-level widgets passed through the Consumer's child widget, preventing them from being rebuilt in each notifyListener. In the Catalog, the per-key setState can be replaced with a ValueNotifier limited to the × icon. In the product details, the global context.watch can be reduced to a Selector that only repaints the core of the AppBar. Finally, a RepaintBoundary in the IndexedStack isolates the tabs from the navbar repaints.` |
-| Kotlin | `<feature or component>` | `<justification>` |
 
 
 #### 10.2 Profiling Before Optimization
 - **Profiling tool used:** `Dart Dev Tools`
 - **Initial results:** 
-Memory used: 107 MB
-<img width="533" height="429" alt="image" src="https://github.com/user-attachments/assets/abe06130-53cc-411b-8ed8-e45ef691c0f8" />
+Memory used: 163 MB
+<img width="527" height="388" alt="image" src="https://github.com/user-attachments/assets/61f58653-8f0c-4adf-bf71-595a5342e459" />
 
 Performance: 50 fps (Average)
 
@@ -502,6 +499,13 @@ Performance: 50 fps (Average)
 
 #### 10.3 Optimization Implementation
 #### 10.4 Profiling After Optimization
+Memory used: 126 MB
+<img width="525" height="452" alt="image" src="https://github.com/user-attachments/assets/28486cda-d640-4c86-9b3f-9f3a2f91a896" />
+
+Performance: 58 fps (Average)
+
+<img width="827" height="195" alt="image" src="https://github.com/user-attachments/assets/bcb5b311-9e5a-441d-894a-26836eaf8f16" />
+
 #### 10.5 Results Comparison
 
 | Platform | Before optimization | After optimization | Improvement |
