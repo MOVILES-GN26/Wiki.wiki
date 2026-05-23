@@ -411,6 +411,9 @@ Evidence for Product Interaction Notification Settings:
 - NotificationPreferences.kt
 <img width="1077" height="478" alt="image" src="https://github.com/user-attachments/assets/8387cd5f-6eea-4e0b-80f5-41369bcbcd83" />
 
+- ProductRepository.kt
+<img width="822" height="461" alt="image" src="https://github.com/user-attachments/assets/3c2d6f9e-53d4-490c-8c85-662d4e58b314" />
+
 
 
 ## 9. Caching Strategy
