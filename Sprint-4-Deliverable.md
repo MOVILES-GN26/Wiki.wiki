@@ -749,4 +749,100 @@ This indicates that the optimization reduced the impact of large image processin
 |---|---|---|---|
 | Kotlin | The app processed the original 8.5 MB image directly, generating a visible memory peak during upload preparation. | The image was resized to a maximum dimension of 1200 px and compressed at 80% quality. Memory increased approximately from ~180 MB to ~210 MB and then remained stable. | The publication flow became more predictable, with a controlled memory increase of around ~30 MB and no continuous memory growth after processing. |
 
+## 10.X Micro-optimization — Home Screen Data Loading Dispatcher Optimization
 
+### Overview
+
+This micro-optimization focused on the Home screen data loading flow inside AndesHub.
+
+When users open the Home screen, the app needs to fetch two data sources simultaneously: the product list and the trending categories. The original implementation launched the parent coroutine using `Dispatchers.Main`, which caused unnecessary work to run on the UI thread.
+
+### Profiling Tool Used
+
+The optimization process was analyzed using:
+- Android Studio Profiler
+- Live Telemetry (CPU and Memory)
+
+---
+
+### Profiling Before Optimization
+
+#### Scenario Tested
+
+The test scenario consisted of:
+1. Opening the Home screen from a cold start
+2. Waiting for products and trending categories to load
+3. Navigating between screens
+
+#### Initial Implementation
+
+Before the optimization, `loadData()` used `viewModelScope.launch(Dispatchers.Main)` as the parent coroutine. This meant that:
+- All coroutine setup code ran on the Main thread
+- State updates like `_uiState.value = HomeUiState.Loading` blocked the UI thread
+- The Main thread was occupied with non-UI work during data loading
+
+#### Code Before Optimization
+
+
+
+#### Initial Profiling Results
+
+[Imagen ANTES — Live Telemetry screenshot]
+
+Observed metrics before optimization:
+
+| Metric | Observed value |
+|---|---|
+| Total memory | 154.5 MB |
+| Java heap | 14.7 MB |
+| Graphics memory | 60.2 MB |
+| Threads | 75 |
+| App CPU | 0% (Main thread blocked) |
+
+The App CPU showing 0% indicates the Main thread was occupied with coroutine setup work instead of rendering the UI.
+
+---
+
+### Optimization Description
+
+The optimization was implemented in `HomeViewModel.kt`, specifically inside the `loadData()` method.
+
+Instead of launching the parent coroutine on `Dispatchers.Main`, the new implementation:
+1. Launches the parent coroutine without an explicit dispatcher
+2. Uses `withContext(Dispatchers.Main)` only when updating UI state
+3. Keeps all data loading work on `Dispatchers.IO`
+
+### Code After Optimization
+
+
+### Why This Optimization Improves Performance
+
+The optimized implementation improves the Home screen loading flow because:
+- The Main thread is no longer occupied with coroutine setup work
+- UI state updates are explicitly switched to the Main thread only when needed
+- The app follows Android best practices for coroutine dispatcher usage
+- The rendering pipeline stays unblocked during data loading
+
+---
+
+### Profiling After Optimization
+
+#### Final Profiling Scenario
+
+The same test was repeated:
+1. Opening the Home screen from a cold start
+2. Waiting for products and trending categories to load
+3. Navigating between screens
+
+#### Final Results
+
+[Imagen DESPUÉS — Live Telemetry screenshot]
+
+| Metric | Before | After |
+|---|---|---|
+| Total memory | 154.5 MB | ~128-140 MB |
+| Threads | 75 | 79 |
+| App CPU | 0% | 13% |
+| CPU pattern | Irregular frequent spikes | Concentrated ordered spikes |
+
+The App CPU increasing from 0% to 13% after the optimization is the key indicator — it shows the Main thread is now correctly used only for UI rendering instead of being blocked by coroutine setup work. The more ordered CPU spike pattern also indicates that the IO work is properly isolated from the Main thread.
