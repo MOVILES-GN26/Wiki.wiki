@@ -515,7 +515,6 @@ Performance: 58 fps (Average)
 | Flutter | `163 MB used` | `126 MB Used` | `Since we re-organized the items in order to show the same UI while having to render less separated items, now the memory recognizes less elements at the same time, this change represents a 22% of reduction in the memory needed` |
 | Flutter| `50 FPS Average)` | `58 FPS Average` | `Due to the decrease in the number of repaints done in the UI, now the system can have a smoother behaviour, specially in actions like scrolling or moments when the system shows animations, the change represents a 16% of increase in the average FPS` |
 
-
 ### Kotlin
 
 ### 10.1 Selected Feature or Component for Micro-optimization
@@ -527,43 +526,52 @@ Performance: 58 fps (Average)
 
 ### 10.2 Micro-optimization 1 — Product Creation Image Upload Optimization
 
-- Micro-optimization 1 — Product Creation Image Upload Optimization
+### Overview
 
-- **Profiling tool used:** Android Studio Profiler y Memory Profiler
-- **Initial results:** `<screenshots / metrics>`
+This micro-optimization focused on the product creation flow inside AndesHub.
 
-#### Profiling Before Optimization
+When sellers publish products, they can select images directly from their device gallery. Modern smartphones usually generate high-resolution images with large file sizes, which means the application needs to process large amounts of image data before sending the multipart request to the backend.
 
-**Scenario tested:** Publishing a product using the same image with a size of 8.5 MB.
+Because of this, the image upload process became a good candidate for optimization.
 
-**Initial behavior:** Before the optimization, the app uploaded the original image directly to the backend. The image was converted into a ByteArray before creating the multipart request.
+---
 
-**This caused:**
+### Profiling Tool Used
 
-* increased memory pressure during publication,
-* larger request payloads,
-* backend rejection with HTTP 413 Payload Too Large.
+The optimization process was analyzed using:
 
-**Evidence**
-Figure X — Memory profiler before optimization
-Figure Y — HTTP 413 error during publication
+- Android Studio Profiler
+- Memory Profiler
 
-#### Optimization Implementation
+The profiling session focused on the product publication flow while uploading the same image during all tests.
 
-**Description of the optimization** : The optimization compresses and resizes images before upload.
+---
 
-**The implementation:**
+### Profiling Before Optimization
 
-* limits the maximum image dimension to 1200 px,
-* compresses the image as JPEG at 80% quality,
-* reduces the payload size before creating the multipart request,
-* releases bitmap memory after compression.
-This reduces memory pressure and prevents oversized upload requests.
+#### Scenario Tested
 
-#### - Profiling After Optimization
+The same product image with a size of **8.5 MB** was used during all profiling tests.
 
+The test scenario consisted of:
+1. Opening the `Post an Item` screen.
+2. Selecting a product image from the device gallery.
+3. Publishing the product.
 
-- **Final results:** `<screenshots / metrics>`
+---
+
+#### Initial Implementation
+
+Before the optimization, the selected image was converted directly into a `ByteArray` using `readBytes()` before creating the multipart request.
+
+This meant that:
+- the application loaded the complete image into memory,
+- the multipart payload used the original image size,
+- large images generated higher memory usage during publication.
+
+---
+
+#### Code Before Optimization
 
 #### Results Comparison 
 
