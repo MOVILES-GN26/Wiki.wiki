@@ -8,7 +8,6 @@
 2. [Implemented Features](#2-implemented-features)
    - [2.1 Sprint 2 Features](#21-sprint-2-features)
    - [2.2 Sprint 3 Features](#22-sprint-3-features)
-   - [2.3 Sprint 4 New Features](#23-sprint-4-new-features)
 3. [Sprint 4 Features by Platform](#3-sprint-4-features-by-platform)
    - [3.1 Flutter Subgroup](#31-flutter-subgroup)
    - [3.2 Kotlin Subgroup](#32-kotlin-subgroup)
@@ -240,8 +239,6 @@ The collected analytics and Business Questions demonstrate that the platform is 
 - Stream-based event bus for cross-screen offline-sync notifications
 - Optimistic UI with rollback (favorites add/remove)
 - Stale-while-revalidate caching on Home and Favorites screens
-
-### 2.3 Sprint 4 New Features
 
 
 ---
