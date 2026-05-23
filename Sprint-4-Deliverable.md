@@ -269,7 +269,9 @@ The collected analytics and Business Questions demonstrate that the platform is 
 
 | View | Description | Related feature | Responsible member | Evidence |
 |---|---|---|---|---|
-| Edit Listing Screen | Form screen that mirrors the post-creation design with all fields pre-populated from the existing listing (title, description, category, building location, price, condition). Includes a photo section with three states: new locally-picked image, existing network image with a "Change Photo" overlay, and an empty placeholder. Accessible via a pencil icon overlay on each card in the seller's profile grid and via an "Edit Listing" button in the product detail screen. On save, navigates back immediately whether the request succeeded or was queued offline. | Edit Product | Sofia Rozo| `<screenshot>` |
+| Edit Listing Screen | Form screen that mirrors the post-creation design with all fields pre-populated from the existing listing (title, description, category, building location, price, condition). Includes a photo section with three states: new locally-picked image, existing network image with a "Change Photo" overlay, and an empty placeholder. Accessible via a pencil icon overlay on each card in the seller's profile grid and via an "Edit Listing" button in the product detail screen. On save, navigates back immediately whether the request succeeded or was queued offline. | Edit Product | Sofia Rozo| 
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/a789f224-b619-44ce-af9a-9ec9f185dbbc" />
+|
 
 
 ### 4.2 Kotlin Views
