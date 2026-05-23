@@ -606,9 +606,8 @@ Figure X. Memory profiling before optimization.
 Figure Y. Product publication flow before optimization.
 ---
 
-### Optimization Implementation
 
-#### Optimization Description
+### Optimization Description
 
 The optimization was implemented in ProductRepository.kt, specifically inside the createProduct() method.
 
@@ -624,9 +623,8 @@ The optimization performs the following steps:
 
 This approach significantly reduces the amount of image data processed during publication while maintaining acceptable image quality for marketplace products.
 
----
 
-### Code after Optimization
+#### Code after Optimization
 
 <img width="921" height="650" alt="image" src="https://github.com/user-attachments/assets/589effed-2ef6-4730-a249-d1022301286a" />
 
