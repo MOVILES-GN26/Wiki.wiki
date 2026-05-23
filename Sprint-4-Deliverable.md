@@ -354,17 +354,13 @@ Explain why the app provides value to its users and how the implemented features
 
 > Every functionality in the apps must have its corresponding eventual connectivity strategy implemented.
 
-### 6.1 General Strategy
-
-Describe the general eventual connectivity strategy used by the team.
-
-### 6.2 Flutter Eventual Connectivity Strategy
+### 6.1 Flutter Eventual Connectivity Strategy
 
 | Functionality | Online behavior | Offline behavior | Synchronization behavior | Evidence |
 |---|---|---|---|---|
-| Edit Product | `The seller fills the edit form and taps "Save Changes". EditPostViewModel.updatePost() builds a multipart PATCH request using the two-phase async pattern and sends it to the backend. On success, the LRU cache and SQLite listings table are updated immediately and ProductPosted is emitted to refresh every listing grid. The screen pops back instantly. | The PATCH request throws a network exception. Instead of showing a blocking error, _enqueuePendingEdit() persists all six edited fields plus the optional new image path to the pending_edits SQLite table using INSERT OR REPLACE — so if the seller edits the same product multiple times offline, only the latest intent is kept. The status changes to queued, a teal SnackBar informs the seller the change will sync automatically, and the screen pops back immediately so the seller is never blocked.| When connectivity is restored, _flushAllQueues() in main.dart calls ApiService.flushPendingEdits(). This reads the queue oldest-first, and for each row retries the PATCH request. If the locally-picked image file still exists on disk it is re-attached; if the OS purged it the text fields are still updated. On success the row is deleted from SQLite, the LRU cache is refreshed with the updated listing, and ProductPosted is emitted to reload all listing grids. On network failure the loop breaks immediately and the rows stay for the next reconnect cycle | `<evidence>` |
+| Edit Product | `The seller fills the edit form and taps "Save Changes". EditPostViewModel.updatePost() builds a multipart PATCH request using the two-phase async pattern and sends it to the backend. On success, the LRU cache and SQLite listings table are updated immediately and ProductPosted is emitted to refresh every listing grid. The screen pops back instantly. | The PATCH request throws a network exception. Instead of showing a blocking error, _enqueuePendingEdit() persists all six edited fields plus the optional new image path to the pending_edits SQLite table using INSERT OR REPLACE, so if the seller edits the same product multiple times offline, only the latest intent is kept. The status changes to queued, a teal SnackBar informs the seller the change will sync automatically, and the screen pops back immediately so the seller is never blocked.| When connectivity is restored, _flushAllQueues() in main.dart calls ApiService.flushPendingEdits(). This reads the queue oldest-first, and for each row retries the PATCH request. If the locally-picked image file still exists on disk it is re-attached; if the OS purged it the text fields are still updated. On success the row is deleted from SQLite, the LRU cache is refreshed with the updated listing, and ProductPosted is emitted to reload all listing grids. On network failure the loop breaks immediately and the rows stay for the next reconnect cycle | `<evidence>` |
 
-### 6.3 Kotlin Eventual Connectivity Strategy
+### 6.2 Kotlin Eventual Connectivity Strategy
 
 | Functionality | Online behavior | Offline behavior | Synchronization behavior | Evidence |
 |---|---|---|---|---|
@@ -379,17 +375,13 @@ Describe the general eventual connectivity strategy used by the team.
 
 > At least one new feature must implement a local storage strategy per mobile app.
 
-### 7.1 General Local Storage Strategy
-
-Describe what data is stored locally and why.
-
-### 7.2 Flutter Local Storage Strategy
+### 7.1 Flutter Local Storage Strategy
 
 | Feature | Data stored locally | Purpose | Technology used | Evidence |
 |---|---|---|---|---|
 | `<feature>` | `<data>` | `<purpose>` | `<technology>` | `<evidence>` |
 
-### 7.3 Kotlin Local Storage Strategy
+### 7.2 Kotlin Local Storage Strategy
 
 | Feature | Data stored locally | Purpose | Technology used | Evidence |
 |---|---|---|---|---|
