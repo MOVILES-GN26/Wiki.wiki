@@ -497,7 +497,9 @@ Performance: 50 fps (Average)
 
 #### 10.3 Optimization Implementation
 #### 10.4 Profiling After Optimization
+
 Memory used: 126 MB
+
 <img width="525" height="452" alt="image" src="https://github.com/user-attachments/assets/28486cda-d640-4c86-9b3f-9f3a2f91a896" />
 
 Performance: 58 fps (Average)
@@ -509,7 +511,7 @@ Performance: 58 fps (Average)
 
 | Platform | Before optimization | After optimization | Improvement |
 |---|---|---|---|
-| Flutter | `163 MB used` | `126 MB Used` | `Since we re-organized the items in order to show the same UI while having to render less separated items, now the memory recognizes less elements at the same time, achieving a better memory management` |
+| Flutter | `163 MB used` | `126 MB Used` | `Since we re-organized the items in order to show the same UI while having to render less separated items, now the memory recognizes less elements at the same time, this change represents a 22% of reduction in the memory needed` |
 | Flutter| `50 FPS Average)` | `58 FPS Average` | `Due to the decrease in the number of repaints done in the UI, now the system can have a smoother behaviour, specially in actions like scrolling or moments when the system shows animations, the change represents a 16% of increase in the average FPS` |
 
 
