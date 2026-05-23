@@ -646,6 +646,19 @@ The optimized implementation improves the product publication flow because:
 - memory behavior becomes more stable during publication,
 - the application becomes more suitable for real mobile devices with limited memory resources.
 
+---
+
+### Profiling After Optimization
+#### Final Profiling Scenario
+
+After implementing the optimization, the same publication test was repeated using the exact same image of 8.5 MB.
+
+The same user flow was executed:
+
+1. Open product publication screen.
+2. Select image from gallery.
+3. Publish product.
+
 ### Results Comparison 
 
 | Platform | Before optimization | After optimization | Improvement |
