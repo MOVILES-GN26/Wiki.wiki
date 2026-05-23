@@ -397,6 +397,25 @@ Explain why the app provides value to its users and how the implemented features
 | Edit Product | Two-phase Future composition: setup phase with async/await (sequential, each step depends on the previous) + submit phase with .then()/.catchError() (handler-chained stream processing). Both phases run on the same Dart event loop thread without blocking the UI isolate. | The method has two structurally different phases that call for different async styles. The setup phase (getAccessToken() → build MultipartRequest → MultipartFile.fromPath()) is strictly sequential, if the token fetch fails there is no point building the request, so async/await makes each dependency explicit and bails out early on the first failure. The submit phase (request.send()) returns a StreamedResponse whose body must be consumed asynchronously from a stream; chaining .then()/.catchError() keeps the success path and the error path visually separated and lets .catchError re-throw so EditPostViewModel can distinguish a server rejection (null return) from a network failure (throw → queue the edit offline). Using only async/await for both phases would have been 5 pts; the explicit two-phase combo is 10 pts. Isolates were not used because the PATCH response is a single small JSON object, the overhead of spawning an isolate outweighs the benefit. compute() is already used in the project where it matters (parsing large product lists in parseListings). | api_service.dart, edit_post_viewmodel.dart |
 
 
+- Evidence for Edit Product:
+
+ApiService.updatePost() implements a two-phase Future composition pattern. The setup phase uses async/await for the sequential steps that depend on each other: fetching the auth token, building the MultipartRequest, setting the six form fields, and conditionally attaching the image file from disk, if any of these fail, execution stops immediately without proceeding to the next step.
+
+<img width="771" height="772" alt="image" src="https://github.com/user-attachments/assets/43af8105-4dbf-4f0f-987e-ba653a424c62" />
+
+The submit phase switches to .then()/.catchError() handler chaining on request.send(), because the HTTP response arrives as a StreamedResponse stream that is naturally expressed as a composed Future: .then() consumes the stream, parses the JSON body, and returns the updated Listing, while .catchError() re-throws any network exception so the calling ViewModel can distinguish a server rejection (null return) from a connectivity failure (thrown exception) and decide whether to queue the edit for offline retry.
+
+<img width="743" height="881" alt="image" src="https://github.com/user-attachments/assets/ab07fffb-4d13-44b9-b555-28dbf30fc5e6" />
+
+Now, EditPostViewModel.updatePost() is the one who calls ApiService.updatePost() and decides what to do with the result. There are three possible outcomes: if everything went well, the listing gets updated in the caches and the screen closes. If the server responded but rejected the edit, an error message is shown. If the network was completely unreachable, the edit gets saved locally to SQLite so it can be retried automatically when the connection comes back. That third case only works because ApiService was designed to throw the error instead of silently ignoring it, without that, the ViewModel would never know the network failed and the edit would be lost.
+
+A portion of Try:
+
+<img width="758" height="557" alt="image" src="https://github.com/user-attachments/assets/5bdb8708-054a-4b54-b4e0-c396d0e26822" />
+
+A portion of Catch:
+<img width="807" height="616" alt="image" src="https://github.com/user-attachments/assets/6f953018-abeb-46c2-8202-313419fb9f28" />
+
 ### 8.2 Kotlin Concurrency Strategy
 
 | Feature | Concurrency strategy | Reason for using it | Evidence |
