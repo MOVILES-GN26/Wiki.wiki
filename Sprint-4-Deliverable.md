@@ -459,9 +459,9 @@ Memory used: 107 MB
 <img width="533" height="429" alt="image" src="https://github.com/user-attachments/assets/abe06130-53cc-411b-8ed8-e45ef691c0f8" />
 
 Performance: 50 fps (Average)
-<img width="1913" height="226" alt="image" src="https://github.com/user-attachments/assets/3f199f94-b393-4537-9c85-669b57fd7e38" />
+<img width="569" height="138" alt="image" src="https://github.com/user-attachments/assets/1f700ad5-97c9-4e56-974c-cf678dbfc919" />
 
-`
+
 
 #### Kotlin
 
