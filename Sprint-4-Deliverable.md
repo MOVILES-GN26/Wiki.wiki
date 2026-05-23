@@ -448,8 +448,15 @@ Evidence for Product Interaction Notification Settings:
 
 - ProductRepository.kt
 <img width="822" height="461" alt="image" src="https://github.com/user-attachments/assets/3c2d6f9e-53d4-490c-8c85-662d4e58b314" />
+This fragment runs the image processing task using async(Dispatchers.Default). This dispatcher is used for CPU-related work, such as preparing or compressing an image before saving it locally.
+
+By using async, the image task can run in parallel while the rest of the draft saving logic continues. This prevents the UI from freezing when the user saves a draft with an image.
 
 <img width="737" height="154" alt="image" src="https://github.com/user-attachments/assets/d79dfdc8-2acb-401f-9e1c-52df45b5e9c4" />
+
+This fragment saves the draft into the local database using Dispatchers.IO. Database operations are input/output tasks, so they should not run on the main thread.
+
+The method insertWithLimit(draft, limit = 10) also works as a local storage strategy because it keeps a maximum of 10 drafts stored locally. This prevents unlimited local storage growth.
 
 
 
