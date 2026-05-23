@@ -362,10 +362,7 @@ The collected analytics and Business Questions demonstrate that the platform is 
 | Functionality | Online behavior | Offline behavior | Synchronization behavior | Evidence | 
 |---|---|---|---|---|
 | Edit Product | `The seller fills the edit form and taps "Save Changes". EditPostViewModel.updatePost() builds a multipart PATCH request using the two-phase async pattern and sends it to the backend. On success, the LRU cache and SQLite listings table are updated immediately and ProductPosted is emitted to refresh every listing grid. The screen pops back instantly. | The PATCH request throws a network exception. Instead of showing a blocking error, _enqueuePendingEdit() persists all six edited fields plus the optional new image path to the pending_edits SQLite table using INSERT OR REPLACE, so if the seller edits the same product multiple times offline, only the latest intent is kept. The status changes to queued, a teal SnackBar informs the seller the change will sync automatically, and the screen pops back immediately so the seller is never blocked.| When connectivity is restored, _flushAllQueues() in main.dart calls ApiService.flushPendingEdits(). This reads the queue oldest-first, and for each row retries the PATCH request. If the locally-picked image file still exists on disk it is re-attached; if the OS purged it the text fields are still updated. On success the row is deleted from SQLite, the LRU cache is refreshed with the updated listing, and ProductPosted is emitted to reload all listing grids. On network failure the loop breaks immediately and the rows stay for the next reconnect cycle | 
-<img width="1000"  alt="image" src="https://github.com/user-attachments/assets/58a0f6bb-f9bf-4ddc-9abd-668ab62597fd" /> 
-<img width="1000"  alt="image" src="https://github.com/user-attachments/assets/42a8b192-e129-4921-a96c-284d7b8574f5" />
-
-|
+<img width="1000"  alt="image" src="https://github.com/user-attachments/assets/58a0f6bb-f9bf-4ddc-9abd-668ab62597fd" /> <img width="1000"  alt="image" src="https://github.com/user-attachments/assets/42a8b192-e129-4921-a96c-284d7b8574f5" />|
 
 ### 6.2 Kotlin Eventual Connectivity Strategy
 
