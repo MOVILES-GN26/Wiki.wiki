@@ -484,7 +484,7 @@ This method saves a list of listings to the local SQLite database. The key decis
 
 | Feature | Cached data | Cache usage | Cache invalidation/update strategy | Evidence |
 |---|---|---|---|---|
-| `<feature>` | `<data>` | `<description>` | `<description>` | `<evidence>` |
+| Recently Viewed Products | List of up to 10 recently viewed products, stored as Product objects in memory. | Used in the Home screen when the user toggles to "Recently Viewed" mode. Products are first checked in the LRU cache for instant loading. If the cache is empty, products are loaded from Room (filtered by wasViewedByUser = true) and then stored in the cache for future access. | LRU (Least Recently Used) policy: the cache holds a maximum of 10 products. When the user views a new product and the cache is full, the least recently used product is evicted automatically. The cache is also updated every time the user opens a product detail. | RecentlyViewedLruCache.kt, HomeViewModel.kt (loadRecentlyViewed(), addToRecentlyViewed()), LandingPageScreen.kt (toggle between Recently Added and Recently Viewed). |
 | Intelligent Draft & Media Manager | Bitmap thumbnails of product draft images. | Used in the "My Drafts" screen to display product previews instantly during list scrolling. | LRU (Least Recently Used) policy: The system automatically evicts the oldest thumbnails when the memory limit (1/8 of available RAM) is reached. | DraftImageCache.kt and MyDraftsScreen.kt. |
 
 ---
