@@ -363,10 +363,19 @@ The collected analytics and Business Questions demonstrate that the platform is 
 | Functionality | Online behavior | Offline behavior | Synchronization behavior |
 |---|---|---|---|
 | Edit Product | The seller fills the edit form and taps "Save Changes". EditPostViewModel.updatePost() builds a multipart PATCH request and sends it to the backend. On success, the LRU cache and the local SQLite listings table are updated immediately, the ProductPosted event is emitted so every listing grid refreshes, and the screen pops back. The whole thing feels instant. | Before even attempting the request, the View reads ConnectivityViewModel.isOffline and forwards the flag to the ViewModel. If offline, the ViewModel skips the HTTP call entirely, no spinner, no waiting for a timeout, and writes all six edited fields plus the new image path (if any) into the pending_edits SQLite table using INSERT OR REPLACE, so if the seller edits the same product several times offline only the latest version is kept. The status becomes queued, the screen pops back instantly, and a global teal SnackBar tells the seller: "No connection, your changes were saved. We'll apply them when you're back online." The seller is never blocked, never sees a red error, and never sees a stuck spinner.| When the device regains internet, _NetworkSyncListener detects the offline→online transition and calls _flushAllQueues(), which invokes ApiService.flushPendingEdits(). The queue is read oldest-first; for each row the PATCH is retried, re-attaching the locally-picked image if it still exists on disk (text-only edits go through if the OS purged the temp file). On success the row is deleted from SQLite, the LRU cache is refreshed with the updated listing, and ProductPosted is emitted so Home, Catalog and Profile grids reload automatically. A confirmation SnackBar appears: "1 pending edit was applied." If the network drops again mid-flush, the loop breaks and the remaining rows stay in the queue for the next reconnect cycle.| 
+|Chat|The recent messages are loaded from cache first, then the app makes an API call to have the messages according to the web and update the view if necessary|The last messages are loaded from caché, the older messages are loaded from local storage. If a user sends a message, the system saves the message and waits until the conection is restored to send it|When the conection is restored the data is pulled from the web and updated in the UI if necessary, the events that identify a restored conection triggers the API call of sending the msessage.|
 
 - Evidence - Edit Product:
 
 <img width="300" src="https://github.com/user-attachments/assets/58a0f6bb-f9bf-4ddc-9abd-668ab62597fd" /> <img width="300" src="https://github.com/user-attachments/assets/42a8b192-e129-4921-a96c-284d7b8574f5" />
+
+- Evidence - Chat
+
+<img  alt="image" src="https://github.com/user-attachments/assets/c4146787-2b5f-4352-b540-554b68351b7f" />
+
+<img  alt="image" src="https://github.com/user-attachments/assets/9ccd926e-c0a1-4ea0-b8cc-207e303e64f4" />
+
+
 
 ### 6.2 Kotlin Eventual Connectivity Strategy
 
