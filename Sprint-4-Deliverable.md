@@ -371,9 +371,9 @@ The collected analytics and Business Questions demonstrate that the platform is 
 
 - Evidence - Chat
 
-<img  alt="image" src="https://github.com/user-attachments/assets/c4146787-2b5f-4352-b540-554b68351b7f" />
+<img  width="300" alt="image" src="https://github.com/user-attachments/assets/c4146787-2b5f-4352-b540-554b68351b7f" />
 
-<img  alt="image" src="https://github.com/user-attachments/assets/9ccd926e-c0a1-4ea0-b8cc-207e303e64f4" />
+<img  width="300" alt="image" src="https://github.com/user-attachments/assets/9ccd926e-c0a1-4ea0-b8cc-207e303e64f4" />
 
 
 
