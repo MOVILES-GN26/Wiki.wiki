@@ -455,7 +455,8 @@ Describe what data is cached and why.
 
 | Platform | Feature / Component | Reason for optimization |
 |---|---|---|
-| Flutter / Kotlin | `<feature or component>` | `<justification>` |
+| Flutter | `Home View` | `<justification>` |
+| Kotlin | `<feature or component>` | `<justification>` |
 
 #### 10.2 Profiling Before Optimization
 - **Profiling tool used:** `Dart Dev Tools`
