@@ -454,8 +454,13 @@ Describe what data is cached and why.
 #### Flutter
 
 - **Profiling tool used:** `Dart Dev Tools`
-- **Initial results:** `
+- **Initial results:** 
+Memory used: 107 MB
 <img width="533" height="429" alt="image" src="https://github.com/user-attachments/assets/abe06130-53cc-411b-8ed8-e45ef691c0f8" />
+
+Performance: 50 fps (Average)
+<img width="1913" height="226" alt="image" src="https://github.com/user-attachments/assets/3f199f94-b393-4537-9c85-669b57fd7e38" />
+
 `
 
 #### Kotlin
