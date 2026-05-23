@@ -505,10 +505,12 @@ Performance: 58 fps (Average)
 
 #### 10.5 Results Comparison
 
+
 | Platform | Before optimization | After optimization | Improvement |
 |---|---|---|---|
-| Flutter | `<metric>` | `<metric>` | `<explanation>` |
-| Kotlin | `<metric>` | `<metric>` | `<explanation>` |
+| Flutter | `163 MB used` | `126 MB Used` | `Since we re-organized the items in order to show the same UI while having to render less separated items, now the memory recognizes less elements at the same time, achieving a better memory management` |
+| Flutter| `50 FPS Average)` | `58 FPS Average` | `Due to the decrease in the number of repaints done in the UI, now the system can have a smoother behaviour, specially in actions like scrolling or moments when the system shows animations, the change represents a 16% of increase in the average FPS` |
+
 
 ### Kotlin
 
