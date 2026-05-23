@@ -837,7 +837,7 @@ The same test was repeated:
 
 #### Final Results
 
-[Imagen DESPUÉS — Live Telemetry screenshot]
+<img width="900" height="400" alt="Captura de pantalla 2026-05-23 005309" src="https://github.com/user-attachments/assets/da286d2f-f9f2-4c9a-9682-c63a22bf3b8f" />
 
 | Metric | Before | After |
 |---|---|---|
