@@ -412,11 +412,14 @@ This method is called inside the catch block of updatePost(), meaning it only ru
 
 - Evidence for Edit Product:
 
-ApiService.updatePost() implements a two-phase Future composition pattern. The setup phase uses async/await for the sequential steps that depend on each other: fetching the auth token, building the MultipartRequest, setting the six form fields, and conditionally attaching the image file from disk, if any of these fail, execution stops immediately without proceeding to the next step.
+When the seller taps "Save Changes", the app needs to do several things before it can send the request: get the authentication token, build the HTTP request, add the form fields, and attach the photo if the seller changed it. These steps must happen one at a time and in order, you cannot attach a photo before building the request, a
+- Evidence for Edit Product:
+
+When the seller taps "Save Changes", the app needs to do several things before it can send the request: get the authentication token, build the HTTP request, add the form fields, and attach the photo if the seller changed it. These steps must happen one at a time and in order, you cannot attach a photo before building the request, and you cannot build the request before having the token. async/await is used here because it makes that sequential dependency explicit and safe: if any step fails, the code stops immediately and never reaches the next line.
 
 <img width="771" height="772" alt="image" src="https://github.com/user-attachments/assets/43af8105-4dbf-4f0f-987e-ba653a424c62" />
 
-The submit phase switches to .then()/.catchError() handler chaining on request.send(), because the HTTP response arrives as a StreamedResponse stream that is naturally expressed as a composed Future: .then() consumes the stream, parses the JSON body, and returns the updated Listing, while .catchError() re-throws any network exception so the calling ViewModel can distinguish a server rejection (null return) from a connectivity failure (thrown exception) and decide whether to queue the edit for offline retry.
+Once the request is ready, it gets sent to the server. The server's response comes back as a stream, not a simple value, so instead of waiting for it with await, the code uses .then() to say "when the response arrives, read it and return the updated listing" and .catchError() to say "if the network dies before it arrives, throw the error up to whoever called this." That throw is intentional because it is what allows the ViewModel to know the difference between the server saying no (returns null) and the network being completely unreachable (throws), so it can decide whether to save the edit offline.
 
 <img width="743" height="881" alt="image" src="https://github.com/user-attachments/assets/ab07fffb-4d13-44b9-b555-28dbf30fc5e6" />
 
@@ -428,7 +431,6 @@ A portion of Try:
 
 A portion of Catch:
 <img width="807" height="616" alt="image" src="https://github.com/user-attachments/assets/6f953018-abeb-46c2-8202-313419fb9f28" />
-
 ### 8.2 Kotlin Concurrency Strategy
 
 | Feature | Concurrency strategy | Reason for using it | Evidence |
