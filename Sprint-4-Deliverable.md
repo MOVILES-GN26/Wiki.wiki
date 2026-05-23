@@ -365,7 +365,8 @@ Describe the general eventual connectivity strategy used by the team.
 
 | Functionality | Online behavior | Offline behavior | Synchronization behavior | Evidence |
 |---|---|---|---|---|
-| `<functionality>` | `<description>` | `<description>` | `<description>` | `<evidence>` |
+| Draft Creation (Post Screen) | The draft is saved in Room and an analytics event (recordDraftCreated) is recorded on the server. | The draft and its processed image are saved in Room and internal storage. No error is shown to the user. | Drafts remain in a pending state until the user decides to sync them or a network is detected. | `<evidence>` |
+
 
 ---
 
