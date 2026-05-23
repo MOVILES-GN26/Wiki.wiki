@@ -446,15 +446,17 @@ Describe what data is cached and why.
 
 > The sprint requires profiling before the micro-optimization, implementation of the optimization, and profiling after the optimization. The Wiki must show code and profiling results before and after.
 
+
+
+
+
+### Flutter
 ### 10.1 Selected Feature or Component for Micro-optimization
 
 | Platform | Feature / Component | Reason for optimization |
 |---|---|---|
 | Flutter / Kotlin | `<feature or component>` | `<justification>` |
 
-
-
-### Flutter
 #### 10.2 Profiling Before Optimization
 - **Profiling tool used:** `Dart Dev Tools`
 - **Initial results:** 
@@ -475,6 +477,12 @@ Performance: 50 fps (Average)
 | Kotlin | `<metric>` | `<metric>` | `<explanation>` |
 
 ### Kotlin
+
+### 10.1 Selected Feature or Component for Micro-optimization
+
+| Platform | Feature / Component | Reason for optimization |
+|---|---|---|
+| Flutter / Kotlin | `<feature or component>` | `<justification>` |
 
 - **Profiling tool used:** `<tool>`
 - **Initial results:** `<screenshots / metrics>`
