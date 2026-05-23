@@ -539,6 +539,12 @@ home_view.dart
 
 2. In the Catalog, the per-key setState was replaced with a ValueNotifier limited to the × icon. 
 
+catalog_view.dart
+
+<img  alt="WhatsApp Image 2026-05-22 at 11 58 47 PM" src="https://github.com/user-attachments/assets/c877ba21-044f-41d9-93d6-852a860d878d" />
+
+<img  alt="WhatsApp Image 2026-05-22 at 11 59 29 PM" src="https://github.com/user-attachments/assets/0deef963-6d7b-46ab-89dc-8f35c8104d72" />
+
 3. In the product details, the global context.watch was reduced to a Selector that only repaints the core of the AppBar. 
 
 4. A RepaintBoundary in the IndexedStack isolates the tabs from the navbar repaints.
