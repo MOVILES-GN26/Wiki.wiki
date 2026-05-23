@@ -529,13 +529,13 @@ Four micro-optimizations were applied:
 
 home_view.dart
 
-<img width="1302" height="567" alt="WhatsApp Image 2026-05-22 at 11 58 16 PM" src="https://github.com/user-attachments/assets/145cc73e-29e4-4455-a684-5425ee0511c4" />
+<img alt="WhatsApp Image 2026-05-22 at 11 58 16 PM" src="https://github.com/user-attachments/assets/145cc73e-29e4-4455-a684-5425ee0511c4" />
 
-<img width="1523" height="310" alt="WhatsApp Image 2026-05-22 at 11 56 14 PM" src="https://github.com/user-attachments/assets/a30ce994-8fed-4fd7-b89e-ac1429f73a67" />
+<img  alt="WhatsApp Image 2026-05-22 at 11 56 14 PM" src="https://github.com/user-attachments/assets/a30ce994-8fed-4fd7-b89e-ac1429f73a67" />
 
-<img width="1271" height="278" alt="WhatsApp Image 2026-05-22 at 11 57 03 PM" src="https://github.com/user-attachments/assets/d7da4dab-7fc0-4ee3-b5d9-c394d188853d" />
+<img  alt="WhatsApp Image 2026-05-22 at 11 57 03 PM" src="https://github.com/user-attachments/assets/d7da4dab-7fc0-4ee3-b5d9-c394d188853d" />
 
-<img width="1296" height="751" alt="WhatsApp Image 2026-05-22 at 11 57 31 PM" src="https://github.com/user-attachments/assets/5b06c869-48df-461c-b638-50083b70fe82" />
+<img  alt="WhatsApp Image 2026-05-22 at 11 57 31 PM" src="https://github.com/user-attachments/assets/5b06c869-48df-461c-b638-50083b70fe82" />
 
 2. In the Catalog, the per-key setState was replaced with a ValueNotifier limited to the × icon. 
 
