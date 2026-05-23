@@ -526,14 +526,15 @@ Four micro-optimizations were applied:
 
 1. The Home hero and search bar were extracted as top-level widgets passed through the Consumer's child widget, preventing them from being rebuilt in each notifyListener.
 
-´home_view.dart´
-<img alt="image" src="https://github.com/user-attachments/assets/fe996ad9-8b31-4886-a874-a939f705cf8a" />
+home_view.dart
 
-<img width="1271" height="278" alt="image" src="https://github.com/user-attachments/assets/1d71a40a-4975-4993-91ff-369491006b7f" />
+<img width="1302" height="567" alt="WhatsApp Image 2026-05-22 at 11 58 16 PM" src="https://github.com/user-attachments/assets/145cc73e-29e4-4455-a684-5425ee0511c4" />
 
-<img width="1296" height="751" alt="image" src="https://github.com/user-attachments/assets/a5b31eda-8f50-475b-9e94-69790cb3109f" />
+<img width="1523" height="310" alt="WhatsApp Image 2026-05-22 at 11 56 14 PM" src="https://github.com/user-attachments/assets/a30ce994-8fed-4fd7-b89e-ac1429f73a67" />
 
-<img width="1302" height="567" alt="image" src="https://github.com/user-attachments/assets/d9322d43-cb64-4a47-95b3-997d7879bf97" />
+<img width="1271" height="278" alt="WhatsApp Image 2026-05-22 at 11 57 03 PM" src="https://github.com/user-attachments/assets/d7da4dab-7fc0-4ee3-b5d9-c394d188853d" />
+
+<img width="1296" height="751" alt="WhatsApp Image 2026-05-22 at 11 57 31 PM" src="https://github.com/user-attachments/assets/5b06c869-48df-461c-b638-50083b70fe82" />
 
 2. In the Catalog, the per-key setState was replaced with a ValueNotifier limited to the × icon. 
 
