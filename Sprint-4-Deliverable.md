@@ -749,7 +749,7 @@ This indicates that the optimization reduced the impact of large image processin
 |---|---|---|---|
 | Kotlin | The app processed the original 8.5 MB image directly, generating a visible memory peak during upload preparation. | The image was resized to a maximum dimension of 1200 px and compressed at 80% quality. Memory increased approximately from ~180 MB to ~210 MB and then remained stable. | The publication flow became more predictable, with a controlled memory increase of around ~30 MB and no continuous memory growth after processing. |
 
-## 10.X Micro-optimization — Home Screen Data Loading Dispatcher Optimization
+## 10.3 Micro-optimization 2 — Home Screen Data Loading Dispatcher Optimization
 
 ### Overview
 
