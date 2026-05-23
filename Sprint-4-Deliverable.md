@@ -399,6 +399,9 @@ The collected analytics and Business Questions demonstrate that the platform is 
 |---|---|---|---|---|
 | Edit Product | All six listing fields (title, description, category, building location, price, condition) and the local file path of a replacement image if the seller picked one (image_path TEXT, nullable). Each row is keyed by product_id TEXT PRIMARY KEY with a queued_at timestamp for oldest-first flush ordering. | Preserve the seller's edit intent when the PATCH request fails due to no connectivity, so the change can be retried automatically on reconnect without the seller having to re-fill the form. product_id as PRIMARY KEY guarantees that editing the same product multiple times offline collapses to a single row, only the latest intent is kept via INSERT OR REPLACE. | SQLite via sqflite, a new pending_edits table added to the existing LocalDbService database (andeshub.db, schema v2). SQLite was chosen over Hive because the deduplication-by-key constraint (PRIMARY KEY + ON CONFLICT REPLACE) is a relational guarantee that cannot be expressed cleanly in a key-value store. | local_db_service.dart, edit_post_viewmodel.dart |
 
+| Chat| Chat metadata (chat_id TEXT PRIMARY KEY, last_message) and locally cached messages linked by chat_id. Pending outgoing messages are stored with a temporary local_id and sync status. | Keep conversations available offline. Using chat_id as PRIMARY KEY ensures that cached chat state is updated instead of duplicated. | SQLite via sqflite using a local chats table and related messages table inside andeshub.db. SQLite was selected because relational links between chats and messages, along with conflict handling and indexed queries, provide more reliable synchronization than a simple key-value store. | local_db_service.dart, chat_room_view.dart, chat_viewmodel.dart|
+
+
 - Edit Product Local Storage Evidences
 
 This method defines the pending_edits table schema inside the existing SQLite database. The most important design decision is product_id TEXT PRIMARY KEY, by making the product ID the primary key, SQLite automatically enforces that there can only be one pending edit per product at a time. If the seller edits the same product twice while offline, the second edit simply replaces the first one via INSERT OR REPLACE, so only the latest intent is ever sent to the server. The image_path column is nullable because the seller may edit only the text fields without changing the photo. SQLite was chosen over Hive specifically because this deduplication guarantee requires a relational constraint. Hive has no concept of unique keys with conflict resolution.
@@ -410,6 +413,11 @@ This method is called inside the catch block of updatePost(), meaning it only ru
 <img width="723" height="599" alt="image" src="https://github.com/user-attachments/assets/9e548e4b-d9e0-4b1a-9b0e-95eebc26e120" />
 
 
+- Chat Local Storage Evidence
+
+The ChatViewModel constructor is where local storage becomes the primary data source, it runs synchronously before any network calls.
+
+<img width="620" height="309" alt="image" src="https://github.com/user-attachments/assets/a0033a8e-ae0f-4b54-8019-1d4549a7a2b5" />
 
 
 ### 7.2 Kotlin Local Storage Strategy
@@ -431,6 +439,8 @@ This method is called inside the catch block of updatePost(), meaning it only ru
 | Feature | Concurrency strategy | Reason for using it | Evidence |
 |---|---|---|---|
 | Edit Product | Two-phase Future composition: setup phase with async/await (sequential, each step depends on the previous) + submit phase with .then()/.catchError() (handler-chained stream processing). Both phases run on the same Dart event loop thread without blocking the UI isolate. | The method has two structurally different phases that call for different async styles. The setup phase (getAccessToken() → build MultipartRequest → MultipartFile.fromPath()) is strictly sequential, if the token fetch fails there is no point building the request, so async/await makes each dependency explicit and bails out early on the first failure. The submit phase (request.send()) returns a StreamedResponse whose body must be consumed asynchronously from a stream; chaining .then()/.catchError() keeps the success path and the error path visually separated and lets .catchError re-throw so EditPostViewModel can distinguish a server rejection (null return) from a network failure (throw → queue the edit offline). Using only async/await for both phases would have been 5 pts; the explicit two-phase combo is 10 pts. Isolates were not used because the PATCH response is a single small JSON object, the overhead of spawning an isolate outweighs the benefit. compute() is already used in the project where it matters (parsing large product lists in parseListings). | api_service.dart, edit_post_viewmodel.dart |
+| Chat | Synchronous Hive read in constructor + fire-and-forget Future.delayed warm-up. The constructor calls HiveService.getChatConversations() synchronously (no await, no async) and sets _convStatus = ChatStatus.loaded before the first frame. In parallel, PrefetchService.warmChatCaches() fires 3 s after main() with Future.delayed + .then()/.catchError(), fetching from the API and writing back to Hive without blocking the UI isolate. | Two phases with different constraints: the paint phase must be instant (zero latency) so it cannot touch the network at all, synchronous Hive access is the only option. The refresh phase has no deadline and must not block startup, so a detached Future chain (no await in main) is correct; if it fails the cached data is still shown. Using async/await in main() for the warm-up would delay runApp. Using FutureBuilder in the view would show a spinner on every cold-start even when cache exists. | chat_viewmodel.dart constructor (lines 34–46), prefetch_service.dart warmChatCaches() |
+
 
 
 - Evidence for Edit Product:
@@ -451,6 +461,13 @@ A portion of Try:
 
 A portion of Catch:
 <img width="807" height="616" alt="image" src="https://github.com/user-attachments/assets/6f953018-abeb-46c2-8202-313419fb9f28" />
+
+- Evidence for chat 
+
+<img width="655" height="382" alt="image" src="https://github.com/user-attachments/assets/70261f6f-42c3-4fa1-939f-6d63407eeca1" />
+
+Chat constructor and prfetch_service.dart are in charge of get conversations in an async way
+
 ### 8.2 Kotlin Concurrency Strategy
 
 | Feature | Concurrency strategy | Reason for using it | Evidence |
