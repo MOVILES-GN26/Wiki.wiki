@@ -268,7 +268,6 @@ Explain why the app provides value to its users and how the implemented features
 | View | Description | Related feature | Responsible member | Evidence |
 |---|---|---|---|---|
 | Edit Listing Screen | Form screen that mirrors the post-creation design with all fields pre-populated from the existing listing (title, description, category, building location, price, condition). Includes a photo section with three states: new locally-picked image, existing network image with a "Change Photo" overlay, and an empty placeholder. Accessible via a pencil icon overlay on each card in the seller's profile grid and via an "Edit Listing" button in the product detail screen. On save, navigates back immediately whether the request succeeded or was queued offline. | Edit Product | Sofia Rozo| `<screenshot>` |
-| NotificationSettings | A floating dialog that allows sellers to enable or disable local notifications for new views and favorites on their products. Contains two toggle switches with icons, reads and writes preferences using DataStore, and syncs changes with the backend when online. | Product Activity Notification Settings | Santiago Pineda | `<screenshot>` |
 
 
 ### 4.2 Kotlin Views
@@ -276,7 +275,7 @@ Explain why the app provides value to its users and how the implemented features
 | View | Description | Related feature | Responsible member | Evidence |
 |---|---|---|---|---|
 | EditProductScreen | Screen that allows sellers to edit their own published products. It is pre-filled with the current product data and includes form validation for title, description and price. Shows an offline banner when there is no internet connection and disables the save button. Automatically saves a local draft when the user exits without saving, and restores it when returning. | Edit Product | María Juliana Ballesteros | `<screenshot>` |
-| MyDraftScreen | Screen that allows sellers to manage multiple saved product drafts. Users can view their unfinished product posts, continue editing a selected draft, delete drafts, and publish them once the product information is complete. The drafts are stored locally, supporting offline usage and preventing users from losing partially completed product posts. | Product Drafts Manager | Ximena Lopez | <img width="500" alt="MyDraftScreen" src="https://github.com/user-attachments/assets/ad5d1558-9510-4696-8afa-2b3a4f022578" /> |
+| MyDraftScreen | Screen that allows sellers to manage multiple saved product drafts. Users can view their unfinished product posts, continue editing a selected draft, delete drafts, and publish them once the product information is complete. The drafts are stored locally, supporting offline usage and preventing users from losing partially completed product posts. | Product Drafts Manager | Ximena Lopez | <img width="500" alt="MyDraftScreen" src="https://github.com/user-attachments/assets/ad5d1558-9510-4696-8afa-2b3a4f022578" /> | | NotificationSettings | A floating dialog that allows sellers to enable or disable local notifications for new views and favorites on their products. Contains two toggle switches with icons, reads and writes preferences using DataStore, and syncs changes with the backend when online. | Product Activity Notification Settings | Santiago Pineda | `<screenshot>` |
 
 
 ---
