@@ -339,7 +339,7 @@ Explain why the app provides value to its users and how the implemented features
 | # | Type | Business question | Implemented by | Rationale |
 | --- | --- | --- | --- | --- |
 | 1 | 3 | What percentage of the product drafts created is published? | Ximena Lopez | `<rationale>` |
-| 2 | `<type>` | `<business question>` | María Juliana Ballesteros | `<rationale>` |
+| 2 | 3 | What percentage of sellers edit their products after publishing them? | María Juliana Ballesteros | Helps to analyze how frequently sellers use the edit feature to update their listings, allowing the platform to understand if sellers are actively managing their products and whether the edit functionality is adding value to the marketplace. |
 | 3 | `<type>` | `<business question>` | Santiago Pineda | `<rationale>` |
 
 ---
