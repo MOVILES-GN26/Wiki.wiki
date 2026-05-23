@@ -342,7 +342,7 @@ The collected analytics and Business Questions demonstrate that the platform is 
 | # | Type | Business question | Implemented by | Rationale |
 | --- | --- | --- | --- | --- |
 | 1 | 3 | What percentage of sellers edit their products after publishing them? | Sofia Rozo | Helps to analyze how frequently sellers use the edit feature to update their listings, allowing the platform to understand if sellers are actively managing their products and whether the edit functionality is adding value to the marketplace. |
-| 2 | `<type>` | `<business question>` | Nicolás Murillo | `<rationale>` |
+| 2 | 4 | Which are the categories whose products have been marked most times as favorites? | Nicolás Murillo | This question helps to identify which are the caterogries whose people is more interested in and have intentios of buying later. We can take benefit of this data by focusing efforts on incentivating students to post more products of the post popular categories according to the favorites of the users. |
 
 #### Kotlin
 
