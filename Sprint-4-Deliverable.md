@@ -671,6 +671,26 @@ Evidence:
 <img width="921" height="396" alt="image" src="https://github.com/user-attachments/assets/d398e459-0567-4493-8f89-8227a3ff8b32" />
 Figure. Memory profiling after optimization.
 
+#### Quantitative analysis
+
+Using Android Studio Memory Profiler, the memory usage after the optimization stayed within a stable range during the product publication flow.
+
+From the profiling graph:
+
+| Metric | Observed value |
+|---|---|
+| Image tested | 8.5 MB |
+| Memory before interaction | ~180 MB |
+| Memory after image processing | ~210 MB |
+| Approximate memory increase | ~30 MB |
+| Memory behavior after processing | Stable, without continuous growth |
+| Threads during test | 84 |
+| RenderThread state | Sleeping most of the time |
+
+The optimized implementation showed a controlled memory increase of approximately **30 MB** during image processing. After the image was compressed and prepared for upload, memory usage remained stable instead of continuously increasing.
+
+This indicates that the optimization reduced the impact of large image processing during product publication and avoided unnecessary memory growth after the upload preparation stage.
+
 # Results Comparison 
 
 | Platform | Before optimization | After optimization | Improvement |
