@@ -575,7 +575,6 @@ The test scenario consisted of:
 2. Selecting a product image from the device gallery.
 3. Publishing the product.
 
----
 
 #### Initial Implementation
 
@@ -588,12 +587,12 @@ This meant that:
 
 ---
 
-#### Code Before Optimization
+### Code Before Optimization
 
 <img width="921" height="460" alt="image" src="https://github.com/user-attachments/assets/09f9da60-4cd0-4d4b-b8ff-16adbd4b85b1" />
 ---
 
-#### Initial Profiling Results
+### Initial Profiling Results
 
 During the publication flow, the Memory Profiler showed a visible memory increase while the image was being processed.
 
@@ -621,15 +620,16 @@ The optimization performs the following steps:
 5. Creates the multipart request using the compressed image.
 
 This approach significantly reduces the amount of image data processed during publication while maintaining acceptable image quality for marketplace products.
+
 ---
 
-#### Code after Optimization
+### Code after Optimization
 
 <img width="921" height="650" alt="image" src="https://github.com/user-attachments/assets/589effed-2ef6-4730-a249-d1022301286a" />
 
 ---
 
-#### Why This Optimization Improves Performance
+### Why This Optimization Improves Performance
 
 The optimized implementation improves the product publication flow because:
 
@@ -639,7 +639,7 @@ The optimized implementation improves the product publication flow because:
 - memory behavior becomes more stable during publication,
 - the application becomes more suitable for real mobile devices with limited memory resources.
 
-#### Results Comparison 
+### Results Comparison 
 
 | Platform | Before optimization | After optimization | Improvement |
 |---|---|---|---|
