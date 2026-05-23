@@ -452,10 +452,10 @@ Describe what data is cached and why.
 |---|---|---|
 | Flutter / Kotlin | `<feature or component>` | `<justification>` |
 
-### 10.2 Profiling Before Optimization
 
-#### Flutter
 
+### Flutter
+#### 10.2 Profiling Before Optimization
 - **Profiling tool used:** `Dart Dev Tools`
 - **Initial results:** 
 Memory used: 107 MB
@@ -465,25 +465,24 @@ Performance: 50 fps (Average)
 
 <img width="569" height="138" alt="image" src="https://github.com/user-attachments/assets/1f700ad5-97c9-4e56-974c-cf678dbfc919" />
 
+#### 10.3 Optimization Implementation
+#### 10.4 Profiling After Optimization
+#### 10.5 Results Comparison
 
+| Platform | Before optimization | After optimization | Improvement |
+|---|---|---|---|
+| Flutter | `<metric>` | `<metric>` | `<explanation>` |
+| Kotlin | `<metric>` | `<metric>` | `<explanation>` |
 
-#### Kotlin
+### Kotlin
 
 - **Profiling tool used:** `<tool>`
 - **Initial results:** `<screenshots / metrics>`
 
+#### 10.2 Profiling Before Optimization
 ### 10.3 Optimization Implementation
 
-#### Flutter
 
-- **Description of the optimization:** `<description>`
-- **Code snippets:**
-
-```dart
-// Insert relevant Flutter code snippet
-```
-
-#### Kotlin
 
 - **Description of the optimization:** `<description>`
 - **Code snippets:**
@@ -494,11 +493,6 @@ Performance: 50 fps (Average)
 
 ### 10.4 Profiling After Optimization
 
-#### Flutter
-
-- **Final results:** `<screenshots / metrics>`
-
-#### Kotlin
 
 - **Final results:** `<screenshots / metrics>`
 
