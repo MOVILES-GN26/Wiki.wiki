@@ -271,7 +271,7 @@ Explain why the app provides value to its users and how the implemented features
 
 | View | Description | Related feature | Responsible member | Evidence |
 |---|---|---|---|---|
-| `<view name>` | `<description>` | `<feature>` | `<name>` | `<screenshot>` |
+| EditProductScreen | Screen that allows sellers to edit their own published products. It is pre-filled with the current product data and includes form validation for title, description and price. Shows an offline banner when there is no internet connection and disables the save button. Automatically saves a local draft when the user exits without saving, and restores it when returning. | Edit Product | María Juliana Ballesteros | `<screenshot>` |
 
 ---
 
