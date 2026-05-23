@@ -275,7 +275,7 @@ Explain why the app provides value to its users and how the implemented features
 | View | Description | Related feature | Responsible member | Evidence |
 |---|---|---|---|---|
 | EditProductScreen | Screen that allows sellers to edit their own published products. It is pre-filled with the current product data and includes form validation for title, description and price. Shows an offline banner when there is no internet connection and disables the save button. Automatically saves a local draft when the user exits without saving, and restores it when returning. | Edit Product | María Juliana Ballesteros | `<screenshot>` |
-| MyDraftScreen | Screen that allows sellers to manage multiple saved product drafts. Users can view their unfinished product posts, continue editing a selected draft, delete drafts, and publish them once the product information is complete. The drafts are stored locally, supporting offline usage and preventing users from losing partially completed product posts. | Product Drafts Manager | Ximena Lopez | <img width="500" alt="MyDraftScreen" src="https://github.com/user-attachments/assets/ad5d1558-9510-4696-8afa-2b3a4f022578" /> | 
+| MyDraftScreen | Screen that allows sellers to manage multiple saved product drafts. Users can view their unfinished product posts, continue editing a selected draft, delete drafts, and publish them once the product information is complete. The drafts are stored locally, supporting offline usage and preventing users from losing partially completed product posts. | Product Drafts Manager | Ximena Lopez | <img width="1000" alt="MyDraftScreen" src="https://github.com/user-attachments/assets/ad5d1558-9510-4696-8afa-2b3a4f022578" /> | 
 | NotificationSettings | A floating dialog that allows sellers to enable or disable local notifications for new views and favorites on their products. Contains two toggle switches with icons, reads and writes preferences using DataStore, and syncs changes with the backend when online. | Product Activity Notification Settings | Santiago Pineda | `<screenshot>` |
 
 
@@ -337,7 +337,7 @@ Explain why the app provides value to its users and how the implemented features
 
 | # | Type | Business question | Implemented by | Rationale |
 | --- | --- | --- | --- | --- |
-| 1 | 2 | How many of the seller’s published products have received at least one interaction in the last 24 hours? | Sofia Rozo | This question helps sellers quickly identify whether their published products are currently receiving attention. By showing the number of active listings with recent interactions, the app gives sellers a direct and actionable insight to decide whether they should update, promote, or adjust inactive products. |
+| 1 | 3 | What percentage of sellers edit their products after publishing them? | Sofia Rozo | Helps to analyze how frequently sellers use the edit feature to update their listings, allowing the platform to understand if sellers are actively managing their products and whether the edit functionality is adding value to the marketplace. |
 | 2 | `<type>` | `<business question>` | Nicolás Murillo | `<rationale>` |
 
 #### Kotlin
