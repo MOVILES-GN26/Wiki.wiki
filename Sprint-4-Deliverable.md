@@ -601,9 +601,8 @@ This behavior occurred because the app worked with the original image size throu
 Evidence:
 
 <img width="921" height="396" alt="image" src="https://github.com/user-attachments/assets/f6aef39f-f1aa-4dba-b2b3-2ba16c3ccae0" />
-Figure X. Memory profiling before optimization.
+Figure. Memory profiling before optimization.
 
-Figure Y. Product publication flow before optimization.
 ---
 
 
@@ -655,6 +654,11 @@ The same user flow was executed:
 1. Open product publication screen.
 2. Select image from gallery.
 3. Publish product.
+
+Evidence: 
+
+<img width="1826" height="785" alt="image" src="https://github.com/user-attachments/assets/d398e459-0567-4493-8f89-8227a3ff8b32" />
+Figure. Memory profiling after optimization.
 
 # Results Comparison 
 
