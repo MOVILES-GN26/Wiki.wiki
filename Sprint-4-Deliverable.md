@@ -339,7 +339,7 @@ Explain why the app provides value to its users and how the implemented features
 
 | # | Type | Business question | Implemented by | Rationale |
 | --- | --- | --- | --- | --- |
-| 1 | 3 | What percentage of the product drafts created is published? | Ximena Lopez | `<rationale>` |
+| 1 | 3 | What percentage of the product drafts created is published? | Ximena Lopez | This business question helps AndesHub understand seller engagement and the effectiveness of the product creation flow. By analyzing how many drafts are eventually published, the app can identify whether users are successfully completing the selling process or abandoning drafts before publication. This information can be used to improve the user experience, reduce friction during product creation, and optimize future marketplace features. |
 | 2 | 3 | What percentage of sellers edit their products after publishing them? | María Juliana Ballesteros | Helps to analyze how frequently sellers use the edit feature to update their listings, allowing the platform to understand if sellers are actively managing their products and whether the edit functionality is adding value to the marketplace. |
 | 3 | `<type>` | `<business question>` | Santiago Pineda | `<rationale>` |
 
