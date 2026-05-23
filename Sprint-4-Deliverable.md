@@ -655,6 +655,17 @@ The same user flow was executed:
 2. Select image from gallery.
 3. Publish product.
 
+#### Final Results
+
+After the optimization:
+
+- the image was resized before upload,
+- the multipart payload became smaller,
+- the publication flow behaved more smoothly,
+- memory usage became more stable during image processing.
+
+The Memory Profiler showed a more controlled memory behavior after the image compression stage because the app processed a reduced version of the image instead of the original full-resolution image.
+
 Evidence: 
 
 <img width="1826" height="785" alt="image" src="https://github.com/user-attachments/assets/d398e459-0567-4493-8f89-8227a3ff8b32" />
