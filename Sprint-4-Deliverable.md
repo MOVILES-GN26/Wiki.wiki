@@ -663,6 +663,6 @@ The same user flow was executed:
 
 | Platform | Before optimization | After optimization | Improvement |
 |---|---|---|---|
-| Flutter | `<metric>` | `<metric>` | `<explanation>` |
-| Kotlin | `<metric>` | `<metric>` | `<explanation>` |
+| Kotlin | The app processed the original image size directly during product publication. Large images generated visible memory increases during the multipart preparation stage. | The image is resized and compressed before creating the multipart request. The app processes a smaller image version during publication. | Reduced image payload size, improved memory stability during upload preparation, and better behavior on real mobile devices. |
+
 
