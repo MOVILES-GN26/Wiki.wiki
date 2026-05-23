@@ -784,6 +784,10 @@ Before the optimization, `loadData()` used `viewModelScope.launch(Dispatchers.Ma
 
 #### Code Before Optimization
 
+<img width="896" height="719" alt="Captura de pantalla 2026-05-23 013927" src="https://github.com/user-attachments/assets/2c34c623-be01-4d6e-9730-1b41ea090d62" />
+
+<img width="692" height="280" alt="Captura de pantalla 2026-05-23 013935" src="https://github.com/user-attachments/assets/8a598498-ebfb-42bf-848b-617130a89763" />
+
 
 
 #### Initial Profiling Results
@@ -814,6 +818,10 @@ Instead of launching the parent coroutine on `Dispatchers.Main`, the new impleme
 3. Keeps all data loading work on `Dispatchers.IO`
 
 ### Code After Optimization
+
+<img width="876" height="739" alt="Captura de pantalla 2026-05-23 014045" src="https://github.com/user-attachments/assets/807f5a2b-4b6b-4624-9058-47d698cc821b" />
+
+<img width="755" height="345" alt="Captura de pantalla 2026-05-23 014053" src="https://github.com/user-attachments/assets/809d1755-ddaf-4399-b9dd-f26b16117d1f" />
 
 
 ### Why This Optimization Improves Performance
