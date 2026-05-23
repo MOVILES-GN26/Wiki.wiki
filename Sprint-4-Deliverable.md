@@ -851,6 +851,60 @@ The same test was repeated:
 
 The App CPU increasing from 0% to 13% after the optimization is the key indicator — it shows the Main thread is now correctly used only for UI rendering instead of being blocked by coroutine setup work. The more ordered CPU spike pattern also indicates that the IO work is properly isolated from the Main thread.
 
+### 10.4 Micro-optimization 3 — Home Screen Product Filter with derivedStateOf
+
+#### Overview
+This micro-optimization focused on the product filtering logic in `LandingPageScreen.kt`. When users type in the search bar on the Home screen, the app filters the product list to match the search query and selected category. The original implementation recomputed this filter on every recomposition, even when the search query and category had not changed.
+
+#### Profiling Tool Used
+The optimization process was analyzed using:
+- Android Studio Profiler
+- Find CPU Hotspots (Java/Kotlin Method Recording)
+
+The profiling session focused on the Home screen while typing in the search bar.
+
+#### Profiling Before Optimization
+
+**Scenario Tested**
+
+The test scenario consisted of:
+- Opening the Home screen
+- Typing several characters in the search bar rapidly
+- Observing CPU activity in the Flame Chart
+
+**Initial Implementation**
+
+Before the optimization, the product filter ran directly inside the composable with no caching:
+
+<img width="640" height="164" alt="image" src="https://github.com/user-attachments/assets/26d05cf0-f99b-4847-a9ec-4ce259976a73" />
+
+This meant that:
+- The full filter iterated over every product on every recomposition
+- Unrelated state changes (like `showHistory`) also triggered the filter
+- The main thread performed unnecessary work on every keystroke
+
+**Initial Profiling Results**
+
+<img width="1277" height="556" alt="image" src="https://github.com/user-attachments/assets/1c7c41ae-4965-4efd-9e04-2de325ffa13f" />
+
+#### Optimization Description
+
+The optimization was implemented in `LandingPageScreen.kt`. Instead of running the filter on every recomposition, it is now wrapped in `remember + derivedStateOf` so it only recomputes when `state.products`, `searchQuery`, or `selectedCategory` actually change.
+
+**Code After Optimization**
+
+
+#### Why This Optimization Improves Performance
+- The filter no longer runs on every recomposition
+- Only meaningful state changes trigger a recomputation
+- The main thread is freed from redundant work during typing
+- The user experience remains identical — the filter result is the same
+
+#### Profiling After Optimization
+
+<img width="909" height="371" alt="image" src="https://github.com/user-attachments/assets/070560f0-5777-4e88-943b-9997a26dcc91" />
+
+
 # Results Comparison 
 
 | Platform | Before optimization | After optimization | Improvement |
