@@ -463,6 +463,23 @@ Evidence for Product Interaction Notification Settings:
 |---|---|---|---|---|
 | Edit Product | Two layers: (1) the updated Listing object (title, description, category, building location, price, condition, image URLs, seller info) stored in the in-memory LRU cache keyed by product ID; (2) the same listing persisted to the SQLite listings table for offline access; (3) the old image's raw bytes stored on disk by CachedNetworkImage. | When the seller or any other user opens the product detail screen after an edit, the app hits the LRU cache first and gets the updated data instantly without making a network request. When browsing offline, the SQLite cache serves the updated listing with the new values. CachedNetworkImage serves image bytes from disk so the photo renders without downloading it again. | When an edit succeeds, the stale LRU entry is replaced immediately via listingDetailCache.put(id, updatedListing). The SQLite row is updated via LocalDbService.upsertListings([updatedListing]). If the seller replaced the photo, the old image URL's bytes are explicitly evicted from the disk cache via AndesHubImageCacheManager.instance.removeFile(oldUrl), without this, the device would keep showing the old photo even though the URL in the LRU already points to the new one. The new image URL caches itself automatically the first time any CachedNetworkImage widget renders it. | edit_post_viewmodel.dart, api_service.dart, local_db_service.dart, image_cache_manager.dart |
 
+
+- Evidence for Post Product:
+
+After the server confirms the edit was saved, three things happen in sequence. First, the updated listing is placed into the in-memory LRU cache so that the next time anyone opens that product's detail screen, the app already has the new data in RAM and does not need to make a network request. Second, the same updated listing is written to the local SQLite database so that if the seller browses their own products without internet, they see the new title, price, and description instead of the old ones. Third, if the seller replaced the photo, the old image's bytes are deleted from the disk cache, this is necessary because CachedNetworkImage stores images on disk by URL, and the old URL's file would still be there serving the wrong photo even though the listing now points to a new one. All three updates happen together so the app never shows a mix of old and new data across different screens.
+
+<img width="674" height="502" alt="image" src="https://github.com/user-attachments/assets/4d95efa6-99b3-4fa3-a123-5566a3ef55d8" />
+
+The LRU cache is built on a LinkedHashMap, which is a map that remembers the order in which items were inserted or last accessed. Every time an item is read, it gets moved to the end of the map. Every time a new item is added and the cache is full, the item at the front, the one that has not been used for the longest time, is removed to make space. This means the 30 most recently viewed listings always stay in memory, and listings nobody has looked at recently are quietly dropped. The size of 30 was chosen because each listing object is roughly 2 KB, so 30 listings use about 60 KB of RAM, enough to cover a normal browsing session without putting pressure on the device's memory.
+
+<img width="526" height="339" alt="image" src="https://github.com/user-attachments/assets/2b40eb64-bc28-466d-b6b9-e8d8082b1afc" />
+
+This method saves a list of listings to the local SQLite database. The key decision is using ConflictAlgorithm.replace, which means if a listing with the same ID already exists in the database, it gets completely replaced with the new version instead of throwing an error or being ignored. This is what makes it an "upsert", insert if new, replace if it already exists. For the Edit Product feature this matters because the product was already cached when the seller first viewed it, so the update needs to overwrite that old row with the fresh data from the server, ensuring that offline browsing always shows the latest version the seller saved.
+
+
+<img width="701" height="417" alt="image" src="https://github.com/user-attachments/assets/b96c8e69-a0cd-422b-bce8-3527e4eec8e3" />
+
+
 ### 9.2 Kotlin Caching Strategy
 
 | Feature | Cached data | Cache usage | Cache invalidation/update strategy | Evidence |
