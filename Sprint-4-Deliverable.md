@@ -390,17 +390,13 @@ Explain why the app provides value to its users and how the implemented features
 
 > At least one new feature must implement a multi-threading or concurrency strategy per mobile app, and this functionality has to exist in both platforms.
 
-### 8.1 General Concurrency Strategy
-
-Describe the general strategy used for concurrency, multi-threading, or asynchronous processing.
-
-### 8.2 Flutter Concurrency Strategy
+### 8.1 Flutter Concurrency Strategy
 
 | Feature | Concurrency strategy | Reason for using it | Evidence |
 |---|---|---|---|
 | `<feature>` | `<strategy>` | `<justification>` | `<code / screenshot>` |
 
-### 8.3 Kotlin Concurrency Strategy
+### 8.2 Kotlin Concurrency Strategy
 
 | Feature | Concurrency strategy | Reason for using it | Evidence |
 |---|---|---|---|
