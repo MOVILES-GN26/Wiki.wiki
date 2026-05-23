@@ -658,7 +658,7 @@ The same user flow was executed:
 2. Select image from gallery.
 3. Publish product.
 
-### Results Comparison 
+## Results Comparison 
 
 | Platform | Before optimization | After optimization | Improvement |
 |---|---|---|---|
