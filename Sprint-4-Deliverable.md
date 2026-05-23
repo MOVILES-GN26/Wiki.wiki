@@ -377,6 +377,19 @@ Explain why the app provides value to its users and how the implemented features
 |---|---|---|---|---|
 | Edit Product | All six listing fields (title, description, category, building location, price, condition) and the local file path of a replacement image if the seller picked one (image_path TEXT, nullable). Each row is keyed by product_id TEXT PRIMARY KEY with a queued_at timestamp for oldest-first flush ordering. | Preserve the seller's edit intent when the PATCH request fails due to no connectivity, so the change can be retried automatically on reconnect without the seller having to re-fill the form. product_id as PRIMARY KEY guarantees that editing the same product multiple times offline collapses to a single row, only the latest intent is kept via INSERT OR REPLACE. | SQLite via sqflite, a new pending_edits table added to the existing LocalDbService database (andeshub.db, schema v2). SQLite was chosen over Hive because the deduplication-by-key constraint (PRIMARY KEY + ON CONFLICT REPLACE) is a relational guarantee that cannot be expressed cleanly in a key-value store. | local_db_service.dart, edit_post_viewmodel.dart |
 
+- Edit Product Local Storage Evidences
+
+This method defines the pending_edits table schema inside the existing SQLite database. The most important design decision is product_id TEXT PRIMARY KEY, by making the product ID the primary key, SQLite automatically enforces that there can only be one pending edit per product at a time. If the seller edits the same product twice while offline, the second edit simply replaces the first one via INSERT OR REPLACE, so only the latest intent is ever sent to the server. The image_path column is nullable because the seller may edit only the text fields without changing the photo. SQLite was chosen over Hive specifically because this deduplication guarantee requires a relational constraint. Hive has no concept of unique keys with conflict resolution.
+
+<img width="727" height="439" alt="image" src="https://github.com/user-attachments/assets/4b76dfaa-a8bf-4f0b-8b6e-9f850b5804a8" />
+
+This method is called inside the catch block of updatePost(), meaning it only runs when the network request failed completely. It takes all six edited fields plus the image file path and writes them to the pending_edits table by calling LocalDbService.insertPendingEdit(). It also emits an EditQueued event on the QueueEventBus so the rest of the app knows an edit is waiting. The key decision here is storing the image as a file path string rather than the actual image bytes, the file already exists on disk from when the seller picked it, so there is no need to duplicate it in the database.
+
+<img width="723" height="599" alt="image" src="https://github.com/user-attachments/assets/9e548e4b-d9e0-4b1a-9b0e-95eebc26e120" />
+
+
+
+
 ### 7.2 Kotlin Local Storage Strategy
 
 | Feature | Data stored locally | Purpose | Technology used | Evidence |
