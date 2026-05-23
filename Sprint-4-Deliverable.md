@@ -554,6 +554,11 @@ product_detail.dart
 
 4. A RepaintBoundary in the IndexedStack isolates the tabs from the navbar repaints.
 
+main_screen.dart
+
+<img  alt="image" src="https://github.com/user-attachments/assets/a5a0a385-f319-4624-bcdf-9dbb2165a5da" />
+
+
 #### 10.4 Profiling After Optimization
 
 Memory used: 126 MB
