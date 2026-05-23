@@ -412,9 +412,6 @@ This method is called inside the catch block of updatePost(), meaning it only ru
 
 - Evidence for Edit Product:
 
-When the seller taps "Save Changes", the app needs to do several things before it can send the request: get the authentication token, build the HTTP request, add the form fields, and attach the photo if the seller changed it. These steps must happen one at a time and in order, you cannot attach a photo before building the request, a
-- Evidence for Edit Product:
-
 When the seller taps "Save Changes", the app needs to do several things before it can send the request: get the authentication token, build the HTTP request, add the form fields, and attach the photo if the seller changed it. These steps must happen one at a time and in order, you cannot attach a photo before building the request, and you cannot build the request before having the token. async/await is used here because it makes that sequential dependency explicit and safe: if any step fails, the code stops immediately and never reaches the next line.
 
 <img width="771" height="772" alt="image" src="https://github.com/user-attachments/assets/43af8105-4dbf-4f0f-987e-ba653a424c62" />
