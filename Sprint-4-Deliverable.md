@@ -479,17 +479,19 @@ Performance: 50 fps (Average)
 
 ### Kotlin
 
-### 10.1 Selected Feature or Component for Micro-optimization
+#### 10.1 Selected Feature or Component for Micro-optimization
 
 | Platform | Feature / Component | Reason for optimization |
 |---|---|---|
-| Flutter / Kotlin | `<feature or component>` | `<justification>` |
+| Kotlin | Product creation image upload (`ProductRepository.kt - createProduct`) | The product creation flow was sending the original selected image during upload. When testing with an 8.5 MB image, the backend rejected the request with `HTTP 413 Payload Too Large`. Also, processing the original image caused high memory pressure during publication. Therefore, the upload process needed to be optimized by reducing the image size before creating the multipart request. |
 
+
+##### 1. Product creation image upload (`ProductRepository.kt - createProduct`)
 - **Profiling tool used:** `<tool>`
 - **Initial results:** `<screenshots / metrics>`
 
-#### 10.2 Profiling Before Optimization
-### 10.3 Optimization Implementation
+#### - Profiling Before Optimization
+#### - Optimization Implementation
 
 
 
@@ -500,12 +502,12 @@ Performance: 50 fps (Average)
 // Insert relevant Kotlin code snippet
 ```
 
-### 10.4 Profiling After Optimization
+#### - Profiling After Optimization
 
 
 - **Final results:** `<screenshots / metrics>`
 
-### 10.5 Results Comparison
+### Results Comparison 
 
 | Platform | Before optimization | After optimization | Improvement |
 |---|---|---|---|
