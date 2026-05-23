@@ -547,6 +547,11 @@ catalog_view.dart
 
 3. In the product details, the global context.watch was reduced to a Selector that only repaints the core of the AppBar. 
 
+product_detail.dart
+
+<img alt="image" src="https://github.com/user-attachments/assets/c8cd143a-fb7c-4c22-9baf-02eef95564e6" />
+
+
 4. A RepaintBoundary in the IndexedStack isolates the tabs from the navbar repaints.
 
 #### 10.4 Profiling After Optimization
