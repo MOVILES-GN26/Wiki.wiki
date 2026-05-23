@@ -668,7 +668,7 @@ The Memory Profiler showed a more controlled memory behavior after the image com
 
 Evidence: 
 
-<img width="1826" height="785" alt="image" src="https://github.com/user-attachments/assets/d398e459-0567-4493-8f89-8227a3ff8b32" />
+<img width="921" height="396" alt="image" src="https://github.com/user-attachments/assets/d398e459-0567-4493-8f89-8227a3ff8b32" />
 Figure. Memory profiling after optimization.
 
 # Results Comparison 
