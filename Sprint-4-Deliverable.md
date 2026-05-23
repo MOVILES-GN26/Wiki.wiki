@@ -514,6 +514,17 @@ Performance: 50 fps (Average)
 <img width="569" height="138" alt="image" src="https://github.com/user-attachments/assets/1f700ad5-97c9-4e56-974c-cf678dbfc919" />
 
 #### 10.3 Optimization Implementation
+
+Four micro-optimizations were applied: 
+
+1. The Home hero and search bar were extracted as top-level widgets passed through the Consumer's child widget, preventing them from being rebuilt in each notifyListener.
+
+2. In the Catalog, the per-key setState was replaced with a ValueNotifier limited to the × icon. 
+
+3. In the product details, the global context.watch was reduced to a Selector that only repaints the core of the AppBar. 
+
+4. A RepaintBoundary in the IndexedStack isolates the tabs from the navbar repaints.
+
 #### 10.4 Profiling After Optimization
 
 Memory used: 126 MB
