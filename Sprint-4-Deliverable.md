@@ -246,7 +246,7 @@ Explain why the app provides value to its users and how the implemented features
 
 | Feature | Description | Responsible member | Requirement covered | Evidence |
 |---|---|---|---|---|
-| `<feature name>` | `<description>` | `<name>` | `<requirement>` | `<evidence>` |
+| Edit Product | Allows sellers to update their existing listings directly from their profile grid (pencil icon overlay) or from the product detail screen ("Edit Listing" button). The edit form mirrors the post-creation design and pre-populates all fields from the original listing. On save, a multipart PATCH request is built using a two-phase async pattern (setup with async/await, submission with .then()/.catchError()) in ApiService.updatePost. If the request fails due to no connectivity, the edit is persisted to a dedicated SQLite table (pending_edits) using INSERT OR REPLACE for automatic deduplication, the screen pops immediately with status queued so the seller is never blocked, and the edit is retried automatically when connectivity is restored via _flushAllQueues(). On a successful edit, the in-memory LRU cache (listingDetailCache) and the SQLite listings table are updated with the new values, and if the seller replaced the photo, the old image bytes are explicitly evicted from the AndesHubImageCacheManager disk cache so stale images are never served again. | Sofia | Multi-threading (Future async/await + Future handler combo); Local Storage – Relational DB / SQLite (pending_edits table); Eventual Connectivity (offline queue with auto-flush on reconnect); Caching - LRU in-memory cache + Network Image Cache disk eviction | `<evidence>` |
 
 ### 3.2 Kotlin Subgroup
 
