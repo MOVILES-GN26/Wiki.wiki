@@ -393,7 +393,7 @@ Describe what data is stored locally and why.
 
 | Feature | Data stored locally | Purpose | Technology used | Evidence |
 |---|---|---|---|---|
-| `<feature>` | `<data>` | `<purpose>` | `<technology>` | `<evidence>` |
+| Intelligent Draft & Media Manager | Product metadata (title, description, price, category, location, sync status) and processed image files/thumbnails. | To ensure data persistence for unfinished work, implement a data retention policy (limit of 10 items) to manage disk space, and provide high-performance UI loading. | Room Database (Metadata), Internal Storage (Binary images), and LruCache (Memory thumbnails). | ProductDraftEntity.kt, ProductDraftDao.kt (retention logic), and DraftImageCache.kt. |
 
 ---
 
