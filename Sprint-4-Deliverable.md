@@ -404,6 +404,7 @@ Describe the general strategy used for concurrency, multi-threading, or asynchro
 
 | Feature | Concurrency strategy | Reason for using it | Evidence |
 |---|---|---|---|
+| Product Activity Notification Settings | WorkManager CoroutineWorker with parallel async/await using Dispatchers.IO. For each seller product, two async coroutines are launched simultaneously, one fetching view stats (GET /products/:id/stats) and one fetching favorites count (GET /products/:id/favorites/count), and both are awaited before comparing with stored counts. DataStore reads and writes also run on Dispatchers.IO via viewModelScope.launch. | Network calls and DataStore operations are blocking I/O tasks that must not run on the main thread. Parallelizing the two API calls per product reduces total worker execution time significantly compared to sequential calls. WorkManager ensures the worker runs on a background thread automatically and retries on failure. | ProductActivityWorker.kt, NotificationPreferences.kt |
 | `<feature>` | `<strategy>` | `<justification>` | `<code / screenshot>` |
 
 ---
