@@ -19,7 +19,6 @@
    - [5.2 Sprint 2 Business Questions](#52-sprint-2-business-questions)
    - [5.3 Sprint 3 Business Questions](#53-sprint-3-business-questions)
    - [5.4 Sprint 4 Business Questions](#54-sprint-4-business-questions)
-   - [5.5 Business Questions Review Notes](#55-business-questions-review-notes)
 6. [Eventual Connectivity Strategy](#6-eventual-connectivity-strategy)
    - [6.1 Flutter Eventual Connectivity Strategy](#61-flutter-eventual-connectivity-strategy)
    - [6.2 Kotlin Eventual Connectivity Strategy](#62-kotlin-eventual-connectivity-strategy)
