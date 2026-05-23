@@ -675,6 +675,6 @@ Figure. Memory profiling after optimization.
 
 | Platform | Before optimization | After optimization | Improvement |
 |---|---|---|---|
-| Kotlin | The app processed the original image size directly during product publication. Large images generated visible memory increases during the multipart preparation stage. | The image is resized and compressed before creating the multipart request. The app processes a smaller image version during publication. | Reduced image payload size, improved memory stability during upload preparation, and better behavior on real mobile devices. |
+| Kotlin | The app processed the original 8.5 MB image directly, generating a visible memory peak during upload preparation. | The image was resized to a maximum dimension of 1200 px and compressed at 80% quality. Memory increased approximately from ~180 MB to ~210 MB and then remained stable. | The publication flow became more predictable, with a controlled memory increase of around ~30 MB and no continuous memory growth after processing. |
 
 
