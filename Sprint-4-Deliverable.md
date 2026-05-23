@@ -271,7 +271,7 @@ Explain why the app provides value to its users and how the implemented features
 ### 4.2 Kotlin Views
 
 | View | Description | Related feature | Responsible member | Evidence |
-|---|---|---|---|---|
+|---|---|---|---|-----|
 | EditProductScreen | Screen that allows sellers to edit their own published products. It is pre-filled with the current product data and includes form validation for title, description and price. Shows an offline banner when there is no internet connection and disables the save button. Automatically saves a local draft when the user exits without saving, and restores it when returning. | Edit Product | María Juliana Ballesteros | `<screenshot>` |
 | MyDraftScreen | Screen that allows sellers to manage multiple saved product drafts. Users can view their unfinished product posts, continue editing a selected draft, delete drafts, and publish them once the product information is complete. The drafts are stored locally, supporting offline usage and preventing users from losing partially completed product posts. | Product Drafts Manager | Ximena Lopez |<img width="184" height="380" alt="image" src="https://github.com/user-attachments/assets/ad5d1558-9510-4696-8afa-2b3a4f022578" />|
 
