@@ -396,6 +396,7 @@ This method is called inside the catch block of updatePost(), meaning it only ru
 |---|---|---|---|---|
 | Intelligent Draft & Media Manager | Product metadata (title, description, price, category, location, sync status) and processed image files/thumbnails. | To ensure data persistence for unfinished work, implement a data retention policy (limit of 10 items) to manage disk space, and provide high-performance UI loading. | Room Database (Metadata), Internal Storage (Binary images), and LruCache (Memory thumbnails). | ProductDraftEntity.kt, ProductDraftDao.kt (retention logic), and DraftImageCache.kt. |
 | Notification Preferences & Product Activity Counts | User notification toggle preferences (notify_views, notify_favorites) and last known view/favorite counts per product (stored as JSON maps). | To persist notification settings across sessions and enable the WorkManager to compare current activity counts against previous ones to detect new interactions. | DataStore (Preferences) | NotificationPreferences.kt |
+| Edit Product Draft | Product edit data including title, description, price, category, location and condition, stored as a JSON file named edit_product_draft_{productId}.json in internal storage | To ensure that unsaved changes are not lost when the user exits the edit screen without saving. When the user returns to edit the same product, the fields are automatically pre-filled with the saved draft. The draft is cleared when changes are saved successfully. | Internal Storage (JSON file) | EditProductLogger.kt EditProductScreen.kt |
 
 ---
 
