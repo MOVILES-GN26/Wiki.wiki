@@ -438,6 +438,7 @@ Describe what data is cached and why.
 | Feature | Cached data | Cache usage | Cache invalidation/update strategy | Evidence |
 |---|---|---|---|---|
 | `<feature>` | `<data>` | `<description>` | `<description>` | `<evidence>` |
+| Intelligent Draft & Media Manager | Bitmap thumbnails of product draft images. | Used in the "My Drafts" screen to display product previews instantly during list scrolling. | LRU (Least Recently Used) policy: The system automatically evicts the oldest thumbnails when the memory limit (1/8 of available RAM) is reached. | DraftImageCache.kt and MyDraftsScreen.kt. |
 
 ---
 
