@@ -575,8 +575,9 @@ The test scenario consisted of:
 2. Selecting a product image from the device gallery.
 3. Publishing the product.
 
+---
 
-#### Initial Implementation
+### Initial Implementation
 
 Before the optimization, the selected image was converted directly into a `ByteArray` using `readBytes()` before creating the multipart request.
 
@@ -585,9 +586,7 @@ This meant that:
 - the multipart payload used the original image size,
 - large images generated higher memory usage during publication.
 
----
-
-### Code Before Optimization
+#### Code Before Optimization
 
 <img width="921" height="460" alt="image" src="https://github.com/user-attachments/assets/09f9da60-4cd0-4d4b-b8ff-16adbd4b85b1" />
 
