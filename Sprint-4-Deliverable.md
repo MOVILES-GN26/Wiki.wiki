@@ -631,6 +631,9 @@ This approach significantly reduces the amount of image data processed during pu
 
 <img width="921" height="650" alt="image" src="https://github.com/user-attachments/assets/589effed-2ef6-4730-a249-d1022301286a" />
 
+<img width="921" height="521" alt="image" src="https://github.com/user-attachments/assets/fb031aa6-e87f-44b2-a622-a662da9c1406" />
+
+
 ---
 
 ### Why This Optimization Improves Performance
