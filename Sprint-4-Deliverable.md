@@ -252,7 +252,7 @@ Explain why the app provides value to its users and how the implemented features
 
 | Feature | Description | Responsible member | Requirement covered | Evidence |
 |---|---|---|---|---|
-| `<feature name>` | `<description>` | `<name>` | `<requirement>` | `<evidence>` |
+| Edit Product | Allows sellers to edit their own published products. The screen is pre-filled with current product data and validates all fields before saving. When opening the screen, product data and user stores are loaded simultaneously using two parallel async(Dispatchers.IO) coroutines. If the user exits without saving, changes are automatically saved as a local JSON draft and restored when returning to edit. Includes offline banner when there is no internet connection. | María Juliana Ballesteros | New feature - Sprint 4 view, Multithreading strategy, Local storage strategy | `<evidence>` |
 
 ---
 
