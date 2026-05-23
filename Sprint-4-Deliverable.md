@@ -448,6 +448,7 @@ Evidence for Product Interaction Notification Settings:
 
 - ProductRepository.kt
 <img width="822" height="461" alt="image" src="https://github.com/user-attachments/assets/3c2d6f9e-53d4-490c-8c85-662d4e58b314" />
+
 This fragment runs the image processing task using async(Dispatchers.Default). This dispatcher is used for CPU-related work, such as preparing or compressing an image before saving it locally.
 
 By using async, the image task can run in parallel while the rest of the draft saving logic continues. This prevents the UI from freezing when the user saves a draft with an image.
