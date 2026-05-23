@@ -273,7 +273,7 @@ The collected analytics and Business Questions demonstrate that the platform is 
 | Edit Listing Screen | Form screen that mirrors the post-creation design with all fields pre-populated from the existing listing (title, description, category, building location, price, condition). Includes a photo section with three states: new locally-picked image, existing network image with a "Change Photo" overlay, and an empty placeholder. Accessible via a pencil icon overlay on each card in the seller's profile grid and via an "Edit Listing" button in the product detail screen. On save, navigates back immediately whether the request succeeded or was queued offline. | Edit Product | Sofia Rozo| <img width="1000" alt="image" src="https://github.com/user-attachments/assets/9396632e-783b-45e9-8df2-5ef99eb061c1" /> <img width="1000" alt="image" src="https://github.com/user-attachments/assets/68509e8e-2518-45f3-b7b4-09d03587925d" />|
 |Chat View|In this view, sellers and buyers can get in touch by sending text messagges. The new vieww is accesible via the main navbar showing a list of chats available and then showing all the messages in the selected chat. It is Possible to start a new chat with a seller via the product detail view|Chat Feature|Nicolás Murillo|
 <img width="608" height="1344" alt="image" src="https://github.com/user-attachments/assets/02625f02-d24a-4292-8d57-1c4823dd20b3" /> 
-<img width="1216" height="2688" alt="image" src="https://github.com/user-attachments/assets/bd58a7b2-6c44-433d-ab9e-b7b1e32a075d" /> |
+<img width="1216" height="2688" alt="image" src="https://github.com/user-attachments/assets/bd58a7b2-6c44-433d-ab9e-b7b1e32a075d" />|
 
 
 ### 4.2 Kotlin Views
