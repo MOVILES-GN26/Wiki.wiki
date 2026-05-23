@@ -394,6 +394,7 @@ Describe what data is stored locally and why.
 | Feature | Data stored locally | Purpose | Technology used | Evidence |
 |---|---|---|---|---|
 | Intelligent Draft & Media Manager | Product metadata (title, description, price, category, location, sync status) and processed image files/thumbnails. | To ensure data persistence for unfinished work, implement a data retention policy (limit of 10 items) to manage disk space, and provide high-performance UI loading. | Room Database (Metadata), Internal Storage (Binary images), and LruCache (Memory thumbnails). | ProductDraftEntity.kt, ProductDraftDao.kt (retention logic), and DraftImageCache.kt. |
+| Notification Preferences & Product Activity Counts | User notification toggle preferences (notify_views, notify_favorites) and last known view/favorite counts per product (stored as JSON maps). | To persist notification settings across sessions and enable the WorkManager to compare current activity counts against previous ones to detect new interactions. | DataStore (Preferences) | NotificationPreferences.kt |
 
 ---
 
