@@ -744,11 +744,6 @@ The optimized implementation showed a controlled memory increase of approximatel
 
 This indicates that the optimization reduced the impact of large image processing during product publication and avoided unnecessary memory growth after the upload preparation stage.
 
-# Results Comparison 
-
-| Platform | Before optimization | After optimization | Improvement |
-|---|---|---|---|
-| Kotlin | The app processed the original 8.5 MB image directly, generating a visible memory peak during upload preparation. | The image was resized to a maximum dimension of 1200 px and compressed at 80% quality. Memory increased approximately from ~180 MB to ~210 MB and then remained stable. | The publication flow became more predictable, with a controlled memory increase of around ~30 MB and no continuous memory growth after processing. |
 
 ## 10.3 Micro-optimization 2 — Home Screen Data Loading Dispatcher Optimization
 
@@ -855,3 +850,10 @@ The same test was repeated:
 | CPU pattern | Irregular frequent spikes | Concentrated ordered spikes |
 
 The App CPU increasing from 0% to 13% after the optimization is the key indicator — it shows the Main thread is now correctly used only for UI rendering instead of being blocked by coroutine setup work. The more ordered CPU spike pattern also indicates that the IO work is properly isolated from the Main thread.
+
+# Results Comparison 
+
+| Platform | Before optimization | After optimization | Improvement |
+|---|---|---|---|
+| Kotlin | The app processed the original 8.5 MB image directly, generating a visible memory peak during upload preparation. | The image was resized to a maximum dimension of 1200 px and compressed at 80% quality. Memory increased approximately from ~180 MB to ~210 MB and then remained stable. | The publication flow became more predictable, with a controlled memory increase of around ~30 MB and no continuous memory growth after processing. |
+
