@@ -520,9 +520,12 @@ Four micro-optimizations were applied:
 1. The Home hero and search bar were extracted as top-level widgets passed through the Consumer's child widget, preventing them from being rebuilt in each notifyListener.
 
 ´home_view.dart´
-<img width="1523" height="310" alt="image" src="https://github.com/user-attachments/assets/fe996ad9-8b31-4886-a874-a939f705cf8a" />
+<img alt="image" src="https://github.com/user-attachments/assets/fe996ad9-8b31-4886-a874-a939f705cf8a" />
+
 <img width="1271" height="278" alt="image" src="https://github.com/user-attachments/assets/1d71a40a-4975-4993-91ff-369491006b7f" />
+
 <img width="1296" height="751" alt="image" src="https://github.com/user-attachments/assets/a5b31eda-8f50-475b-9e94-69790cb3109f" />
+
 <img width="1302" height="567" alt="image" src="https://github.com/user-attachments/assets/d9322d43-cb64-4a47-95b3-997d7879bf97" />
 
 2. In the Catalog, the per-key setState was replaced with a ValueNotifier limited to the × icon. 
