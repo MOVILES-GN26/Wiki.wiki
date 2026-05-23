@@ -602,9 +602,29 @@ Evidence
 Figure X. Memory profiling before optimization.
 Figure Y. Product publication flow before optimization.
 
+
+### Optimization Implementation
+
+#### Optimization Description
+
+The optimization was implemented in ProductRepository.kt, specifically inside the createProduct() method.
+
+Instead of uploading the original image directly, the new implementation preprocesses the image before creating the multipart request.
+
+The optimization performs the following steps:
+
+Reads only the image dimensions initially using BitmapFactory.Options.
+- Calculates an appropriate inSampleSize.
+- Resizes the image to a maximum dimension of 1200 px.
+- Compresses the image using JPEG compression at 80% quality.
+- Creates the multipart request using the compressed image.
+
+This approach significantly reduces the amount of image data processed during publication while maintaining acceptable image quality for marketplace products.
+
 #### Results Comparison 
 
 | Platform | Before optimization | After optimization | Improvement |
 |---|---|---|---|
 | Flutter | `<metric>` | `<metric>` | `<explanation>` |
 | Kotlin | `<metric>` | `<metric>` | `<explanation>` |
+
