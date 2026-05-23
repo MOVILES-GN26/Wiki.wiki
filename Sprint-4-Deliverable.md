@@ -788,7 +788,7 @@ Before the optimization, `loadData()` used `viewModelScope.launch(Dispatchers.Ma
 
 #### Initial Profiling Results
 
-<img width="1786" height="813" alt="Captura de pantalla 2026-05-23 005921" src="https://github.com/user-attachments/assets/e4f2c11d-dcf1-43ab-8da9-16515466d177" />
+<img width="921" height="400" alt="Captura de pantalla 2026-05-23 005921" src="https://github.com/user-attachments/assets/e4f2c11d-dcf1-43ab-8da9-16515466d177" />
 
 Observed metrics before optimization:
 
