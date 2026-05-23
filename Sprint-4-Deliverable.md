@@ -337,7 +337,7 @@ Explain why the app provides value to its users and how the implemented features
 
 | # | Type | Business question | Implemented by | Rationale |
 | --- | --- | --- | --- | --- |
-| 1 | `<type>` | `<business question>` | Ximena Lopez | `<rationale>` |
+| 1 | 3 | What percentage of the product drafts created is published? | Ximena Lopez | `<rationale>` |
 | 2 | `<type>` | `<business question>` | María Juliana Ballesteros | `<rationale>` |
 | 3 | `<type>` | `<business question>` | Santiago Pineda | `<rationale>` |
 
