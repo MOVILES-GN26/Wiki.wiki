@@ -367,6 +367,8 @@ Describe the general eventual connectivity strategy used by the team.
 | Functionality | Online behavior | Offline behavior | Synchronization behavior | Evidence |
 |---|---|---|---|---|
 | Draft Creation (Post Screen) | The draft is saved in Room and an analytics event (recordDraftCreated) is recorded on the server. | The draft and its processed image are saved in Room and internal storage. No error is shown to the user. | Drafts remain in a pending state until the user decides to sync them or a network is detected. | `<evidence>` |
+| Manual Draft Synchronization | By pressing the synchronization button, the app validates the connection. If it is stable, it uploads the data and the (optimized) image immediately to the server. | If there is no network, the button marks the draft with a visual state of "Ready to sync" (isReadyToSync = true). The draft remains safe in Room without attempting failed uploads that waste battery. | Manual and Reactive: The user activates the synchronization 'trigger.' If there is internet at that moment, triggerSync() is executed. If not, the app stays on hold and, upon detecting signal recovery (via ConnectivityManager), automatically processes all drafts previously marked by the user. | |
+
 
 
 ---
