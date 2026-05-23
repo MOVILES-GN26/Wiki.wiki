@@ -527,35 +527,33 @@ Performance: 50 fps (Average)
 - **Initial results:** `<screenshots / metrics>`
 
 #### Profiling Before Optimization
-- Scenario tested
 
-Publishing a product using the same image with a size of 8.5 MB.
+- **Scenario tested:** Publishing a product using the same image with a size of 8.5 MB.
 
-- Initial behavior
+- **Initial behavior:** Before the optimization, the app uploaded the original image directly to the backend. The image was converted into a ByteArray before creating the multipart request.
 
-Before the optimization, the app uploaded the original image directly to the backend. The image was converted into a ByteArray before creating the multipart request.
-
-This caused:
+- **This caused:**
 
 * increased memory pressure during publication,
 * larger request payloads,
 * backend rejection with HTTP 413 Payload Too Large.
-- Evidence
+
+- **Evidence**
 Figure X — Memory profiler before optimization
 Figure Y — HTTP 413 error during publication
+
 #### Optimization Implementation
-- Description of the optimization
 
-The optimization compresses and resizes images before upload.
+- **Description of the optimization** : The optimization compresses and resizes images before upload.
 
-- The implementation:
+- **The implementation:**
 
 * limits the maximum image dimension to 1200 px,
 * compresses the image as JPEG at 80% quality,
 * reduces the payload size before creating the multipart request,
 * releases bitmap memory after compression.
-
 This reduces memory pressure and prevents oversized upload requests.
+
 #### - Profiling After Optimization
 
 
