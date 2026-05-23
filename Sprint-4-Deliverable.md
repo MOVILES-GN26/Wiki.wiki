@@ -590,6 +590,18 @@ This meant that:
 
 #### Code Before Optimization
 
+<img width="921" height="460" alt="image" src="https://github.com/user-attachments/assets/09f9da60-4cd0-4d4b-b8ff-16adbd4b85b1" />
+
+#### Initial Profiling Results
+
+During the publication flow, the Memory Profiler showed a visible memory increase while the image was being processed.
+
+This behavior occurred because the app worked with the original image size throughout the upload preparation stage.
+
+Evidence
+Figure X. Memory profiling before optimization.
+Figure Y. Product publication flow before optimization.
+
 #### Results Comparison 
 
 | Platform | Before optimization | After optimization | Improvement |
