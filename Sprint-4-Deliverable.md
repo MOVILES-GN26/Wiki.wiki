@@ -518,22 +518,43 @@ Performance: 50 fps (Average)
 | Kotlin | Product creation image upload (`ProductRepository.kt - createProduct`) | The product creation flow was sending the original selected image during upload. When testing with an 8.5 MB image, the backend rejected the request with `HTTP 413 Payload Too Large`. Also, processing the original image caused high memory pressure during publication. Therefore, the upload process needed to be optimized by reducing the image size before creating the multipart request. |
 
 
-#### 1. Product creation image upload (`ProductRepository.kt - createProduct`)
-- **Profiling tool used:** `<tool>`
+### 10.2 Micro-optimization 1 — Product Creation Image Upload Optimization
+
+- Micro-optimization 1 — Product Creation Image Upload Optimization
+
+- **Profiling tool used:** Android Studio Profiler y Memory Profiler
 - **Initial results:** `<screenshots / metrics>`
 
-#### - Profiling Before Optimization
-#### - Optimization Implementation
+#### Profiling Before Optimization
+- Scenario tested
 
+Publishing a product using the same image with a size of 8.5 MB.
 
+- Initial behavior
 
-- **Description of the optimization:** `<description>`
-- **Code snippets:**
+Before the optimization, the app uploaded the original image directly to the backend. The image was converted into a ByteArray before creating the multipart request.
 
-```kotlin
-// Insert relevant Kotlin code snippet
-```
+This caused:
 
+* increased memory pressure during publication,
+* larger request payloads,
+* backend rejection with HTTP 413 Payload Too Large.
+- Evidence
+Figure X — Memory profiler before optimization
+Figure Y — HTTP 413 error during publication
+#### Optimization Implementation
+- Description of the optimization
+
+The optimization compresses and resizes images before upload.
+
+- The implementation:
+
+* limits the maximum image dimension to 1200 px,
+* compresses the image as JPEG at 80% quality,
+* reduces the payload size before creating the multipart request,
+* releases bitmap memory after compression.
+
+This reduces memory pressure and prevents oversized upload requests.
 #### - Profiling After Optimization
 
 
