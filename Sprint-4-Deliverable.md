@@ -508,7 +508,7 @@ The method insertWithLimit(draft, limit = 10) also works as a local storage stra
 | Feature | Cached data | Cache usage | Cache invalidation/update strategy | Evidence |
 |---|---|---|---|---|
 | Edit Product | Two layers: (1) the updated Listing object (title, description, category, building location, price, condition, image URLs, seller info) stored in the in-memory LRU cache keyed by product ID; (2) the same listing persisted to the SQLite listings table for offline access; (3) the old image's raw bytes stored on disk by CachedNetworkImage. | When the seller or any other user opens the product detail screen after an edit, the app hits the LRU cache first and gets the updated data instantly without making a network request. When browsing offline, the SQLite cache serves the updated listing with the new values. CachedNetworkImage serves image bytes from disk so the photo renders without downloading it again. | When an edit succeeds, the stale LRU entry is replaced immediately via listingDetailCache.put(id, updatedListing). The SQLite row is updated via LocalDbService.upsertListings([updatedListing]). If the seller replaced the photo, the old image URL's bytes are explicitly evicted from the disk cache via AndesHubImageCacheManager.instance.removeFile(oldUrl), without this, the device would keep showing the old photo even though the URL in the LRU already points to the new one. The new image URL caches itself automatically the first time any CachedNetworkImage widget renders it. | edit_post_viewmodel.dart, api_service.dart, local_db_service.dart, image_cache_manager.dart |
-
+| Chat |Three Hive layers: (1) a full list of conversations with a preview of the latest message, keyed 'all'; (2) up to 100 messages per conversation, keyed by conversation_id; (3) an offline outbox for pending messages, keyed by temp_id. All of these are Hive boxes opened in main() and available synchronously throughout the app. | When the chats tab is opened, ChatViewModel() reads the conversations from Hive in its constructor (without await) and sets _convStatus = ChatStatus.loaded—the UI never shows a spinner if there is a cache. When a room is opened, openRoom() reads the messages from Hive and calls notifyListeners() before making the HTTP call, rendering the local history in the same frame. PrefetchService.warmChatCaches() preloads the conversations into Hive 3 seconds after startup, even if the user never opens the tab. | Conversations: These are completely overwritten (putChatConversations) each time the API returns a fresh list, and also after each successful sendMessage (to update the preview). Messages: putChatMessages trims the 100 most recent messages before saving—it never grows indefinitely. The cache is updated with the API response in openRoom without deleting the previous entry; it simply overwrites it. Outbox: Each entry is removed individually (removePendingChatMessage(tempId)) only when the server confirms delivery in flushPendingMessages(), guaranteeing exactly-once removal under retries. Wipe: All three boxes are included in HiveService.wipeUserScoped(), which is called on logout. | hive_service.dart, chat_viewmodel.dart, prefetch_service.dart
 
 - Evidence for Post Product:
 
@@ -524,6 +524,16 @@ This method saves a list of listings to the local SQLite database. The key decis
 
 
 <img width="701" height="417" alt="image" src="https://github.com/user-attachments/assets/b96c8e69-a0cd-422b-bce8-3527e4eec8e3" />
+
+- Evidence for chat
+
+Trim to 100 messages when writing at Hive 
+
+<img width="703" height="198" alt="image" src="https://github.com/user-attachments/assets/55cf98a6-062b-4de1-a11b-408eb927986c" />
+
+Stale-while-revalidate at openRoom
+
+<img width="635" height="504" alt="image" src="https://github.com/user-attachments/assets/656977f2-4d17-4a9b-b01a-3cca21047439" />
 
 
 ### 9.2 Kotlin Caching Strategy
