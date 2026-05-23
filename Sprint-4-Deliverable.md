@@ -449,8 +449,10 @@ Describe what data is cached and why.
 
 #### Flutter
 
-- **Profiling tool used:** `<tool>`
-- **Initial results:** `<screenshots / metrics>`
+- **Profiling tool used:** `Dart Dev Tools`
+- **Initial results:** `
+<img width="533" height="429" alt="image" src="https://github.com/user-attachments/assets/abe06130-53cc-411b-8ed8-e45ef691c0f8" />
+`
 
 #### Kotlin
 
