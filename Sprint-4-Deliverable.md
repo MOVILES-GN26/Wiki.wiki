@@ -1,4 +1,4 @@
-[Ethics Video]()
+[Ethics Video](https://youtu.be/dQtxoCVQnIo?si=6xsy14jM-QTp0x29)
 
 ## Table of Contents
 
