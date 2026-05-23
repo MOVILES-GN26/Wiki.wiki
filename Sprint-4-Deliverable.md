@@ -487,8 +487,9 @@ Describe what data is cached and why.
 
 | Platform | Feature / Component | Reason for optimization |
 |---|---|---|
-| Flutter | `Home View` | `<justification>` |
+| Flutter | `Home View`, `Catalog View`, `Product Detail View` | `There are four potential problems that can be solved with render micro-optimizations: the Home hero and search bar can be extracted as top-level widgets passed through the Consumer's child widget, preventing them from being rebuilt in each notifyListener. In the Catalog, the per-key setState can be replaced with a ValueNotifier limited to the × icon. In the product details, the global context.watch can be reduced to a Selector that only repaints the core of the AppBar. Finally, a RepaintBoundary in the IndexedStack isolates the tabs from the navbar repaints.` |
 | Kotlin | `<feature or component>` | `<justification>` |
+
 
 #### 10.2 Profiling Before Optimization
 - **Profiling tool used:** `Dart Dev Tools`
